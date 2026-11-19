@@ -1,0 +1,68 @@
+u101|usc35|§ 101|101|any new and useful process, machine, manufacture, or composition of matter|美国可专利客体的法定类型包括新的有用方法、机器、制品或物质组合，也包括相应改进。
+alice|custom|573 U.S. 208, 223 (2014)|https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf|the mere recitation of a generic computer cannot transform a patent-ineligible abstract idea|仅仅在抽象思想上泛称用通用计算机实现，不能使其成为适格的专利客体。|Alice Corp. v. CLS Bank|US|公开裁判
+e52|epca|Art. 52(3)|52|only to the extent to which a European patent application or European patent relates to such subject-matter or activities as such|EPC 对第 52(2) 款所列事项的排除适用于其本身。
+e53|epca|Art. 53(c)|53|methods for treatment of the human or animal body by surgery or therapy|EPC 对人体或动物体的手术或治疗方法有特定排除，须区别用于这些方法的产品。
+u102a|usc35|§ 102(a)(1)|102|in public use, on sale, or otherwise available to the public|在先使用、销售或其他可由公众取得的披露可能进入美国 AIA 新颖性分析。
+m2131|mpep|§ 2131 · Anticipation|s2131|each and every element as set forth in the claim is found|美国 anticipation 要查一项引证是否明确或固有地公开全部权项限定及其组合。
+e54n|epca|Art. 54(1)|54|shall be considered to be new if it does not form part of the state of the art|发明不构成现有技术的一部分时符合 EPC 的新颖性定义。
+e55|epca|Art. 55(1)(a)|55|an evident abuse in relation to the applicant or his legal predecessor|EPC 某些不影响申请的披露有狭窄条件，例如与申请人或前权利人有关的明显滥用。
+ksr|custom|550 U.S. 398, 416 (2007)|https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf|a combination of familiar elements according to known methods is likely to be obvious|熟知要素依已知方法组合而结果可预见，可能支持显而易见性。仍须结合实际论证。|KSR v. Teleflex|US|公开裁判
+e56|epca|Art. 56|56|having regard to the state of the art, it is not obvious to a person skilled in the art|根据现有技术对本领域技术人员而言不显而易见，符合创造性定义。
+epgl5|epgl|G‑VII, 5 · Problem-solution approach|g_vii_5|establishing the objective technical problem to be solved|问题解决法包含确定客观技术问题，是在合适的现有技术出发点之后的一步。
+amgen|custom|598 U.S. 594, 610 (2023)|https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf|The more one claims, the more one must enable.|权项主张的范围越广，说明书需要使技术人员能够实施的范围也越广。|Amgen v. Sanofi|US|公开裁判
+e83|epca|Art. 83|83|in a manner sufficiently clear and complete for it to be carried out by a person skilled in the art|欧洲申请应作足够清楚且完整的公开，使本领域技术人员得以实施。
+g124|custom|G 1/24 · Order, items 1–2 (2025)|https://www.epo.org/en/boards-of-appeal/decisions/g240001ex1|The description and drawings shall always be consulted to interpret the claims when assessing the patentability of an invention|EPO 判断 EPC 52–57 条的可专利性时以权利要求为起点，并始终查阅说明书及附图来解释权项。|EPO 扩大上诉委员会 · G 1/24|EP|公开裁判
+glinterp|epgl|F‑IV, 4.2 · Interpretation|f_iv_4_2|always referred to when interpreting the claims|EPO 指南将 G 1/24 的解释方法体现为解释权项时查阅说明书和附图。
+u134|usc35|§ 134(a)|134|any of whose claims has been twice rejected|美国申请中已有权项两次被驳回，是申请人可上诉 PTAB 的法定条件之一。
+c4131|cfr|§ 41.31(a)(1)|part-41/section-41.31|filing a notice of appeal accompanied by the fee|按条件提交上诉通知并支付适用费用，可启动美国申请上诉。
+c4137|cfr|§ 41.37(a)|part-41/section-41.37|within two months from the date of filing the notice of appeal|美国申请上诉理由书通常从提交上诉通知日起两个月内提交，延展问题另查规则。
+c4139|cfr|§ 41.39(b)(1)|part-41/section-41.39|Request that prosecution be reopened|审查员答复指定新驳回理由时，规则为请求重新开启审查或维持上诉提供相应程序。
+c4141|cfr|§ 41.41(b)(2)|part-41/section-41.41|Any argument raised in the reply brief which was not raised in the appeal brief|新论点在回复书阶段通常受限制，须核对它是否回应审查员答复中的内容或具备正当理由。
+c4147|cfr|§ 41.47(a)|part-41/section-41.47|An appeal decided on the briefs without an oral hearing will receive the same consideration|美国申请上诉通常根据书面材料审理，当事人可依规则请求口头听证。
+c4150|cfr|§ 41.50(b)|part-41/section-41.50|shall not be considered final for judicial review|PTAB 新驳回理由所指部分不作为可司法复核的终局决定，须走规则规定的后续选项。
+e106|epca|Art. 106(1)|106|An appeal shall lie from decisions of the Receiving Section, Examining Divisions, Opposition Divisions and the Legal Division.|EPO 指定部门的决定可以在公约规定的条件下上诉。
+e107|epca|Art. 107|107|Any party to proceedings adversely affected by a decision may appeal.|因决定受到不利影响的程序当事人可以上诉。
+e108|epca|Art. 108|108|Within four months of notification of the decision, a statement setting out the grounds of appeal shall be filed|EPO 上诉理由书从决定通知起四个月，通知书和费用对应的是另一个期限。
+e109|epca|Art. 109(1)|109|considers the appeal to be admissible and well founded, it shall rectify its decision|一方程序中原部门可在上诉可受理且有理由时自行更正决定，另有对方当事人时除外。
+rp12|rpba|Art. 12(2)|12|the primary object of the appeal proceedings to review the decision under appeal in a judicial manner|EPO 诉讼式复核的首要对象是被上诉决定。
+rp13|rpba|Art. 13(2)|13|unless there are exceptional circumstances, which have been justified with cogent reasons by the party concerned|到了规则所述的后期，变更上诉主张原则上不被考虑，除非论证有例外情形。
+e116|epca|Art. 116(1)|116|at the request of any party to the proceedings|EPO 程序当事人可按条文请求口头审理；同部门重复开庭有例外。
+e111|epca|Art. 111(1)|111|remit the case to that department for further prosecution|EPO 上诉委员会可依条文自行行使权限或发回原部门处理。
+u311a|usc35|§ 311(a)|311|a person who is not the owner of a patent|IPR 可由非该专利权人的人按规定提出。
+u311b|usc35|§ 311(b)|311|only on the basis of prior art consisting of patents or printed publications|IPR 仅能以专利或印刷出版物为在先技术基础，理由限第 102 或 103 条。
+u311c|usc35|§ 311(c)|311|after the later of either … the date of the termination of such post-grant review|IPR 的一般开始时点看授权等九个月与已启动 PGR 的结束，两者取较晚。
+u315b|usc35|§ 315(b)|315|more than 1 year after the date on which the petitioner|IPR 的一年限制以请求方、真实利益方或关系人被送达侵权起诉状为触发，加入请求有条文例外。
+u312|usc35|§ 312(a)(3)|312|identifies, in writing and with particularity, each claim challenged|IPR 请求应具体指出被挑战权项、理由及支持证据。
+u313|usc35|§ 313|313|the right to file a preliminary response to the petition|权利人可在 IPR 立案前对请求提交初步答复。
+tpg|custom|Statutory Requirements · December 2025|https://www.uspto.gov/patents/ptab/trial-practice-guide|Proceedings begin with the filing of a petition to institute a trial.|USPTO 的实务指南按请求、立案、案件审理和裁决组织 AIA 程序。|USPTO PTAB Trial Practice Guide|US|官方指南
+u314|usc35|§ 314(a)|314|a reasonable likelihood that the petitioner would prevail with respect to at least 1 of the claims|IPR 法定立案门槛之一是请求方至少就一项被挑战权项具有合理的胜诉可能。
+u318|usc35|§ 318(a)|318|issue a final written decision with respect to the patentability|已立案且未被驳回的 IPR，PTAB 对有关权项作出最终书面决定。
+u321b|usc35|§ 321(b)|321|any ground that could be raised under paragraph (2) or (3) of section 282(b)|PGR 的法定理由比 IPR 更广，需核对第 282(b) 条及适用例外。
+u321c|usc35|§ 321(c)|321|not later than the date that is 9 months after the date of the grant|PGR 一般在授权或再颁发后不晚于九个月提出，并应先确认专利可适用 PGR。
+u324|usc35|§ 324(a)|324|it is more likely than not that at least 1 of the claims challenged|PGR 实体立案门槛之一用更可能不具可专利性来表述，另有重要法律问题的条文路径。
+u328|usc35|§ 328(a)|328|with respect to the patentability of any patent claim challenged by the petitioner|未被驳回的已立案 PGR 进入最终书面决定，决定被挑战权项等的可专利性。
+u301|usc35|§ 301(a)(1)|301|prior art consisting of patents or printed publications|可向 USPTO 提交和授权专利可专利性相关的专利或印刷出版物等资料。
+u302|usc35|§ 302|302|any person at any time may file a request for reexamination|任何人可按法规提出单方再审查请求，依据限法定类别。
+u303|usc35|§ 303(a)|303|a substantial new question of patentability|单方再审查启动审查是否存在实质性的新的可专利性问题。
+u307|usc35|§ 307(a)|307|a certificate canceling any claim of the patent finally determined to be unpatentable|单方再审查在法定终结时通过证书反映撤销、确认或加入权项等结果。
+u316a|usc35|§ 316(a)(5)(A)|316|the deposition of witnesses submitting affidavits or declarations|IPR 的证据开示包含合格情形下对提交宣誓书或声明证人的询问，并受规则限制。
+u316d|usc35|§ 316(d)(1)|316|For each challenged claim, propose a reasonable number of substitute claims.|IPR 中权利人可按规则动议提出合理数量的替代权项，范围和新事项另有约束。
+u317|usc35|§ 317(a)|317|upon the joint request of the petitioner and the patent owner|符合 § 317 条件的共同请求可使 IPR 对请求方终结；无请求方时法条仍考虑 Office 是否继续。
+u319|usc35|§ 319|319|A party dissatisfied with the final written decision|对 IPR 最终书面决定不服的一方可依规定上诉，司法上诉资格另行判断。
+e99|epca|Art. 99(1)|99|Within nine months of the publication of the mention of the grant|EPO 异议的九个月从欧洲专利公报刊登授权提及起算，另需符合缴费等要求。
+e100|epca|Art. 100|100|Opposition may only be filed on the grounds that|EPO 异议理由限于列明类别，包括不可专利、公开不足和超出原披露。
+r76|epcr|Rule 76(2)(c)|76|an indication of the facts and evidence presented in support of these grounds|异议通知应交代挑战范围、理由及支持这些理由的事实和证据。
+r77|epcr|Rule 77(1)|77|the Opposition Division shall reject the opposition as inadmissible|异议通知存在规则所列的缺陷且没有按规定期限补正时，异议部可作不予受理处理。
+e542|epca|Art. 54(2)|54|by means of a written or oral description, by use, or in any other way|欧洲现有技术的公开形式包括书面、口头、使用等。关键是相关日期前公众可获得。
+e117|epca|Art. 117(1)|117|production of documents … hearing witnesses|EPO 可用文书和证人等多种取证手段。
+e113|epca|Art. 113(1)|113|on which the parties concerned have had an opportunity to present their comments|EPO 作决定只能依据已给相关当事人陈述机会的理由或证据。
+r116|epcr|Rule 116(1)|116|a final date for making written submissions in preparation for the oral proceedings|EPO 发口审传票时指定准备口审的书面材料最终提交日期，逾期材料受规则约束。
+e101|epca|Art. 101(2)–(3)|101|it shall decide to maintain the patent as amended|欧洲异议阶段可依具体条件驳回异议、撤销专利，或将专利修改后维持。
+r82|epcr|Rule 82(1)|82|inform the parties of the text in which it intends to maintain the patent|EPO 在决定按修改文本维持专利之前，会告知当事人拟维持的文本。
+e68|epca|Art. 68|68|deemed not to have had, from the outset, the effects specified in Articles 64 and 67|专利被撤销或限制的部分，视为自始不发生规定效果。
+e105|epca|Art. 105(1)(a)|105|proceedings for infringement of the same patent have been instituted against him|异议期后，受同一专利侵权程序针对的第三人在符合规定时可介入既有 EPO 异议。
+e1233|epca|Art. 123(3)|123|may not be amended in such a way as to extend the protection it confers|授权后的欧洲专利修改不得扩大其保护范围。
+g314|custom|G 3/14 · Order (2015)|https://www.epo.org/en/legal/official-journal/2015/11/a102|only when, and then only to the extent that, the amendment introduces non-compliance with Article 84 EPC|异议中的 Art. 84 审查仅在修改引入清楚性等不合规时、且限于该修改所引入的范围。|EPO 扩大上诉委员会 · G 3/14|EP|公开裁判
+e105a|epca|Art. 105a(1)|105a|At the request of the proprietor, the European patent may be revoked or be limited|欧洲专利权人可依法请求集中撤销或限制其欧洲专利。
+e112|epca|Art. 112(1)|112|to ensure uniform application of the law, or if a point of law of fundamental importance arises|EPO 扩大上诉委员会的法律问题移送用于法律统一或基本重要的法律问题。
+e112a|epca|Art. 112a(2)(d)|112a|any other fundamental procedural defect defined in the Implementing Regulations|扩大上诉委员会复审请愿仅开放给法定的有限事由，包括规定的重大程序缺陷。

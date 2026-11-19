@@ -1,0 +1,63 @@
+j1338|usc28|§ 1338(a)|1338|original jurisdiction of any civil action arising under any Act of Congress relating to patents|美国联邦地区法院对依联邦专利法产生的民事案件有原始管辖权。
+j1400|usc28|§ 1400(b)|1400|where the defendant has committed acts of infringement and has a regular and established place of business|美国专利侵权起诉地规则还允许在被告有侵权行为且有固定营业场所的地区提起。
+fr8|frcp|Rule 8(a)(2)|8|a short and plain statement of the claim showing that the pleader is entitled to relief|美国联邦诉状应简明陈述请求和支持救济的依据。
+fr13|frcp|Rule 13(a)(1)|13|arises out of the transaction or occurrence that is the subject matter of the opposing party's claim|符合规定且源自同一交易或事件的反诉一般是强制反诉。
+markman|custom|517 U.S. 370, 372 (1996)|https://www.govinfo.gov/content/pkg/USREPORTS-517/pdf/USREPORTS-517-370.pdf|is exclusively within the province of the court|美国专利权利要求的解释由法院完成。|Markman v. Westview Instruments|US|公开裁判
+phillips|custom|415 F.3d 1303, 1315 (Fed. Cir. 2005, en banc)|https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf|the specification is always highly relevant to the claim construction analysis|联邦巡回法院认为说明书是理解争议权项术语的核心内在证据。|Phillips v. AWH Corp.|US|公开裁判
+cal31|cand|Patent L.R. 3-1 · Infringement Contentions (2026)|3-1|where and how each limitation of each asserted claim is found|加州北区地方规则的侵权主张通常按权项限定逐项列出被控对象的对应内容。
+cal41|cand|Patent L.R. 4-1 · Proposed Terms for Construction (2026)|4-1|a list of claim terms which that party contends should be construed|加州北区的权项解释程序要求相关当事人交换提请法院解释的术语。
+fr26|frcp|Rule 26(b)(1)|26|relevant to any party's claim or defense and proportional to the needs of the case|美国联邦开示范围以争点相关性及案件所需比例为基本限制，并排除特权材料。
+fr34|frcp|Rule 34(a)(1)|34|any designated documents or electronically stored information|美国联邦文件开示可指定要求对方提交文件或电子存储信息等。
+fr56|frcp|Rule 56(a)|56|there is no genuine dispute as to any material fact|美国简易判决要求重要事实无真实争议且申请方依法应获判决。
+u282b|usc35|§ 282(b)|282|Noninfringement, absence of liability for infringement or unenforceability|不侵权、无侵权责任或不可执行性等可以构成美国专利侵权诉讼中的抗辩。
+u282a|usc35|§ 282(a)|282|The burden of establishing invalidity of a patent or any claim thereof shall rest on the party asserting such invalidity.|美国专利推定有效，主张无效的一方对无效负举证责任。
+u271a|usc35|§ 271(a)|271|without authority makes, uses, offers to sell, or sells any patented invention|未经授权从事规定的制造、使用、许诺销售或销售等行为可构成美国直接侵权。
+u271b|usc35|§ 271(b)|271|actively induces infringement|积极诱导侵权可产生美国专利侵权责任，须按相关判例核对要件。
+ebay|custom|547 U.S. 388, 391 (2006)|https://www.govinfo.gov/content/pkg/USREPORTS-547/pdf/USREPORTS-547-388.pdf|A plaintiff must demonstrate: (1) that it has suffered an irreparable injury|eBay 案要求审查永久禁令的传统衡平四要素，包括不可弥补损害。|eBay v. MercExchange|US|公开裁判
+u284|usc35|§ 284|284|in no event less than a reasonable royalty for the use made of the invention by the infringer|美国专利侵权赔偿用于补偿侵权，法定下限为就相关使用的合理许可费。
+up3|upca|Art. 3|3|any European patent with unitary effect|UPCA 的对象范围包括具单一效力的欧洲专利，也包括符合规定的其他欧洲专利与申请。
+up32|upca|Art. 32(1)(a)、(d)、(e)|32|actions for revocation of patents|UPC 的事项管辖包括规定的侵权、撤销和撤销反诉等。
+up334|upca|Art. 33(4)|33|Actions referred to in Article 32(1)(b) and (d) shall be brought before the central division|符合一般分配规则的独立撤销诉讼通常向中央分庭提出，已在其他分庭审理的同方同专利侵权案可能改变路径。
+up83|upca|Art. 83(3)|83|opt out from the exclusive competence of the Court|过渡期内符合条件的传统欧洲专利或申请可申请退出 UPC 管辖安排，适用条件必须单独核对。
+up52|upca|Art. 52(1)|52|a written, an interim and an oral procedure|UPC 程序原则上包括书面、中间和口头阶段。
+up53|upca|Art. 53(1)(d)|53|hearing witnesses|听取证人等属于 UPC 协定列举的程序证据手段。
+up58|upca|Art. 58|58|access to such evidence be restricted to specific persons|UPC 可为保护商业秘密等依法限制使用资料或将查阅限于特定人士。
+up59|upca|Art. 59(1)|59|specified evidence which lies in the control of the opposing party or a third party|申请制作证据命令时可指明由对方或第三人控制的具体证据，并应满足其他法定条件。
+up25|upca|Art. 25(a)|25|making, offering, placing on the market or using a product|UPC 协定列举可禁止的直接实施行为，包括制造、许诺、投放市场和使用。
+up26|upca|Art. 26(1)|26|means, relating to an essential element of that invention|UPC 间接实施条款涉及为实现发明提供与发明必要要素有关的手段，以及知识、地域等条件。
+up27|upca|Art. 27(b)|27|acts done for experimental purposes relating to the subject matter of the patented invention|UPC 协定排除与专利发明主题有关的实验行为，须核对实际目的。
+up65|upca|Art. 65(2)–(3)|65|the patent shall be limited by a corresponding amendment of the claims|仅部分权项不符有效性时，UPC 可按规定作部分撤销并相应限制其范围。
+de9|patg|§ 9|9|the proprietor of the patent alone is entitled to use the patented invention|德国法第 9 条规定专利权利人的专有使用与阻止特定第三方行为的基本效果。
+de81|patg|§ 81(2)|81|as long as a notice of opposition can still be filed or opposition proceedings are still pending|德国无效之诉受异议期及进行中的异议程序等可诉性限制。
+de139|patg|§ 139(1)|139|in the event of the risk of recurrent infringement|德国专利侵权停止请求关注重复侵害风险。规则还处理首次侵害威胁和不相称等情况。
+de110|patg|§ 110(1)|110|An appeal on points of fact and law (Berufung) from judgments of the nullity boards|德国联邦专利法院的规定判决可向德国联邦最高法院提起事实及法律方面的上诉。
+depath|custom|Nullity proceedings · pp. 16–17|https://www.bundespatentgericht.de/SharedDocs/Downloads/EN/Infobrochures/Infobrochure_English_2023_download.pdf?__blob=publicationFile&v=2|An action for the declaration of a patent’s nullity at the Federal Patent Court|典型德国国内路径中，地区法院审理侵权，联邦专利法院处理专利无效之诉。|德国联邦专利法院 · 职能介绍|EP|官方指南
+j1295pt|usc28|§ 1295(a)(4)(A)|1295|the Patent Trial and Appeal Board of the United States Patent and Trademark Office|美国联邦巡回上诉法院有复核规定 PTAB 决定的管辖权。
+u141a|usc35|§ 141(a)|141|may appeal the Board's decision to the United States Court of Appeals for the Federal Circuit|美国申请人对规定申请上诉中的 PTAB 决定不服，可依法直接向联邦巡回上诉法院上诉。
+u144|usc35|§ 144|144|on the record before the Patent and Trademark Office|直接上诉到美国联邦巡回上诉法院时以 USPTO 的案卷记录为审查基础。
+u145|usc35|§ 145|145|civil action against the Director in the United States District Court for the Eastern District of Virginia|对规定的申请上诉决定，还存在符合法定条件而在弗吉尼亚东区联邦地区法院提起民事诉讼的替代路径。
+j1295dc|usc28|§ 1295(a)(1)|1295|from a final decision of a district court of the United States|美国联邦巡回上诉法院对规定专利案件的联邦地区法院终局决定有上诉管辖权。
+fa4|frap|Rule 4(a)(1)(A)|4|within 30 days after entry of the judgment or order appealed from|美国一般民事上诉通知以判决或命令登记日起三十天为规则基准，另有政府方等例外及动议影响。
+fa28|frap|Rule 28(a)(8)(B)|28|for each issue, a concise statement of the applicable standard of review|美国上诉理由书要为每个争点说明适用的审查标准。
+teva|custom|574 U.S. 318, 331–332 (2015)|https://www.govinfo.gov/content/pkg/USREPORTS-574/pdf/USREPORTS-574-318.pdf|this subsidiary factfinding must be reviewed for clear error on appeal|权项解释的最终法律结论由上诉法院重新审查，地区法院对外在证据的基础事实认定适用明显错误审查。|Teva v. Sandoz|US|公开裁判
+up731|upca|Art. 73(1)|73|within two months of the date of the notification of the decision|UPC 受一审决定不利影响的一方可上诉，条文一般从决定通知日起算两个月。
+up734|upca|Art. 73(4)|73|on points of law and matters of fact|UPC 上诉可以基于法律及事实问题，新材料能否纳入另受限制。
+up74|upca|Art. 74(1)–(2)|74|An appeal shall not have suspensive effect|UPC 上诉一般不中止效力，法院可依法另作决定，撤销诉或撤销反诉等有法定例外。
+up75|upca|Art. 75(1)|75|The Court of Appeal may in exceptional cases and in accordance with the Rules of Procedure refer the case back|UPC 上诉成立时，上诉法院原则上撤销一审决定并作终局决定，例外可发回。
+brand|custom|Fed. Cir. No. 2006-1419 · Standard of Review (2007)|https://www.cafc.uscourts.gov/opinions-orders/06-1419.pdf|findings of fact by the Board must in all cases be supported by substantial evidence in the record|美国联邦巡回上诉法院对 Board 的案卷事实认定使用实质性证据标准。|Brand v. Miller|US|公开裁判
+fr52|frcp|Rule 52(a)(6)|52|Findings of fact, whether based on oral or other evidence, must not be set aside unless clearly erroneous|对美国地区法院的通常事实认定，上诉采用明显错误审查标准。
+u315a1|usc35|§ 315(a)(1)、(3)|315|the petitioner or real party in interest filed a civil action challenging the validity|请求方或真实利益方先提起挑战有效性的民事诉讼可能阻止 IPR 立案。有效性反诉依法排除在该款所指民事诉讼之外。
+u315a2|usc35|§ 315(a)(2)|315|that civil action shall be automatically stayed|请求日当天或之后该主体提起的指定民事有效性诉讼适用专门自动中止规则，直至条文规定事件。
+u315e|usc35|§ 315(e)(2)|315|raised or reasonably could have raised|IPR 最终书面决定可在规定后续诉讼中产生禁止反言，覆盖请求方等已提出或可合理提出的理由。
+u315d|usc35|§ 315(d)|315|stay, transfer, consolidation, or termination|同一专利在 USPTO 的其他案件可按条文协调，包括中止、移送、合并或终结。
+up333|upca|Art. 33(3)|33|proceed with both the action for infringement and with the counterclaim for revocation|UPC 地方或地区分庭收到撤销反诉时有多种程序选择，包括一并审理。
+up3310|upca|Art. 33(10)|33|when a rapid decision may be expected from the European Patent Office|有 EPO 并行程序时须按协定告知 UPC，预期 EPO 会快速作决定时 UPC 可中止。
+up831|upca|Art. 83(1)|83|may still be brought before national courts|过渡期内，符合条文的传统欧洲专利侵权或撤销等诉讼仍可能在国家法院提起。
+up34|upca|Art. 34|34|Contracting Member States for which the European patent has effect|UPC 对欧洲专利作出的决定，其地域范围联系相关缔约成员国中该专利的实际生效范围。
+e643|epca|Art. 64(3)|64|Any infringement of a European patent shall be dealt with by national law.|EPC 对侵权问题规定以国内法处理，具体案件再判断 UPC 条约及其适用。
+u271f|usc35|§ 271(f)(1)|271|supplies or causes to be supplied in or from the United States|源自美国的规定供货行为可能触发第 271(f) 条，不能只看成品的组装地点。
+up60|upca|Art. 60(1)|60|provisional measures to preserve relevant evidence|UPC 在规定条件下可以作出保全相关证据的临时措施，包括在实体诉讼之前。
+up62|upca|Art. 62(1)|62|prevent any imminent infringement|UPC 可依法授予临时禁令，用于预防迫近的侵权或禁止持续的被控侵权，另须满足条件。
+upsyngenta|custom|UPC_CFI_201/2024 · p. 20 (2024)|https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf#page=20|Such "sufficient certainty" is lacking if the court considers it more likely than not that the patent in suit is invalid|慕尼黑地方分庭在临时措施的审查中援引 Art. 62(4) 和 Rule 211.2，讨论怎样以足够确定性看待专利有效性。|UPC 慕尼黑地方分庭 · Syngenta v. Sumi Agro|EP|公开裁判
+up67|upca|Art. 67(1)|67|the origin and distribution channels of the infringing products or processes|符合条件时 UPC 可命令提供侵权产品的来源、销售渠道等信息。
+up68|upca|Art. 68(2)|68|However, damages shall not be punitive.|UPC 损害赔偿以补偿为目的，不具有惩罚性。

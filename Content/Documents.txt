@@ -1,0 +1,35 @@
+# ID | 文件名 | 发布机构 | 原件版本 | 官方下载地址（可用 ~ 分隔同一文件的备用地址）
+mpep-intro|MPEP · Introduction|USPTO|9th ed., Rev. 01.2024|https://www.uspto.gov/web/offices/pac/mpep/mpep-0020-introduction.pdf
+mpep-200|MPEP · Chapter 200 · Applications, Benefit and Priority|USPTO|9th ed., Rev. 01.2024|https://www.uspto.gov/web/offices/pac/mpep/mpep-0200.pdf
+mpep-700|MPEP · Chapter 700 · Examination of Applications|USPTO|9th ed., Rev. 01.2024|https://www.uspto.gov/web/offices/pac/mpep/mpep-0700.pdf
+mpep-2100|MPEP · Chapter 2100 · Patentability|USPTO|9th ed., Rev. 01.2024|https://www.uspto.gov/web/offices/pac/mpep/mpep-2100.pdf
+usc35|United States Code · Title 35 · Patents|U.S. House Office of the Law Revision Counsel|Release point 119-142|https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc35%40119-142.zip
+usc28|United States Code · Title 28 · Judiciary and Judicial Procedure|U.S. House Office of the Law Revision Counsel|Release point 119-142|https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc28%40119-142.zip
+cfr|37 C.F.R. · Consolidated Patent Rules|USPTO|July 20, 2026|https://www.uspto.gov/web/offices/pac/mpep/consolidated_rules.pdf
+epc|European Patent Convention · Articles|EPO|June 2026|https://www.epo.org/en/legal/epc/2020/EPC_conv_20260401_en_20260326.pdf
+epc-rules|European Patent Convention · Implementing Regulations|EPO|June 2026|https://www.epo.org/en/legal/epc/2020/EPC_reg_20260401_en_20260326.pdf
+epo-guidelines|Guidelines for Examination in the EPO|EPO|April 2026|https://link.epo.org/web/legal/guidelines-epc/en-epc-guidelines-2026-hyperlinked.pdf
+epo-case-law|Case Law of the Boards of Appeal|EPO|11th edition, 2026 revision (decisions through 2025-12-31)|https://link.epo.org/web/legal/case-law/en-case-law-of-the-boards-of-appeal-2025-2026.pdf
+rpba|Rules of Procedure of the Boards of Appeal|EPO Official Journal|OJ EPO 2024, A15|https://www.epo.org/en/legal/attachments/official-journal/2024/01/a15/2024-a15.pdf
+unitary|Legal texts relating to the Unitary Patent system|EPO|May 2023 collection|https://link.epo.org/web/legal_texts_relation_to_the_unitary_patent_system_2023_en.pdf
+upr|Rules relating to Unitary Patent Protection|EPO|As last amended October 9, 2025|https://www.epo.org/xx/legal/up-upc/2022/en/up_rules_2022_20221201_en.pdf
+pct|Patent Cooperation Treaty · Treaty text|WIPO|English official treaty text|https://www.wipo.int/documents/d/pct-system/docs-en-texts-pct.pdf
+wiposcope|PATENTSCOPE User’s Guide|WIPO|May 2020 edition|https://www.wipo.int/documents/d/patentscope/docs-en-patentscope_user_guide.pdf
+paris|Paris Convention for the Protection of Industrial Property|WIPO|WIPO Publication No. 201|https://www.wipo.int/edocs/pubdocs/en/wipo_pub_201.pdf
+frcp|Federal Rules of Civil Procedure|Administrative Office of the U.S. Courts|December 1, 2025|https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf
+frap|Federal Rules of Appellate Procedure · Federal Circuit Rules of Practice|U.S. Court of Appeals for the Federal Circuit|October 6, 2026|https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FederalCircuitRules/FederalCircuitRulesofPractice.pdf
+cand|Patent Local Rules · Northern District of California|U.S. District Court, Northern District of California|August 11, 2026|https://cand.uscourts.gov/sites/default/files/local-rules/Patent_Local_Rules_08-11-2026.pdf
+patg|German Patent Act · PatG|German Federal Ministry of Justice / Federal Office of Justice|Official English translation covering the October 23, 2024 amendment|https://www.gesetze-im-internet.de/englisch_patg/englisch_patg.pdf
+depath|Federal Patent Court · Tasks and Organisation|Bundespatentgericht|Official English brochure|https://www.bundespatentgericht.de/SharedDocs/Downloads/EN/Infobrochures/Infobrochure_English_2023_download.pdf?__blob=publicationFile&v=2
+frye|Ex parte Frye|USPTO Board of Patent Appeals and Interferences|Appeal 2009-006013, 2010|https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf
+alice|Alice Corp. v. CLS Bank International|U.S. Supreme Court / GovInfo|573 U.S. 208 (2014)|https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf
+ksr|KSR International Co. v. Teleflex Inc.|U.S. Supreme Court / GovInfo|550 U.S. 398 (2007)|https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf
+amgen|Amgen Inc. v. Sanofi|U.S. Supreme Court|No. 21-757 (2023)|https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf
+g124|EPO Enlarged Board of Appeal · G 1/24|EPO|Decision of June 18, 2025|https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf
+g314|EPO Enlarged Board of Appeal · G 3/14|EPO|Decision of March 24, 2015|https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf
+markman|Markman v. Westview Instruments|U.S. Supreme Court / GovInfo|517 U.S. 370 (1996)|https://www.govinfo.gov/content/pkg/USREPORTS-517/pdf/USREPORTS-517-370.pdf
+phillips|Phillips v. AWH Corp.|U.S. Court of Appeals for the Federal Circuit|En banc, Nos. 03-1269, 03-1286 (2005)|https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf
+ebay|eBay Inc. v. MercExchange|U.S. Supreme Court / GovInfo|547 U.S. 388 (2006)|https://www.govinfo.gov/content/pkg/USREPORTS-547/pdf/USREPORTS-547-388.pdf
+teva|Teva Pharmaceuticals USA v. Sandoz|U.S. Supreme Court / GovInfo|574 U.S. 318 (2015)|https://www.govinfo.gov/content/pkg/USREPORTS-574/pdf/USREPORTS-574-318.pdf
+brand|Brand v. Miller|U.S. Court of Appeals for the Federal Circuit|No. 2006-1419 (2007)|https://www.cafc.uscourts.gov/opinions-orders/06-1419.pdf
+upsyngenta|Syngenta v. Sumi Agro · UPC_CFI_201/2024|Unified Patent Court, Munich Local Division|Court-published English version, 2024|https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf

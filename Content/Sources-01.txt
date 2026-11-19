@@ -1,0 +1,52 @@
+# ID | 资料系列 | 精确定位 | 网页路径或完整网址 | 英文原文短摘 | 中文阅读提示
+mintro|mpep|Introduction · Title 35|mpep-0020-introduction|the Public Laws are the authoritative source|美国审查手册明确将正式法律文本作为权威来源。
+u103|usc35|§ 103|103|would have been obvious before the effective filing date of the claimed invention|显而易见性针对所要求保护的发明，在其有效申请日前判断。
+frye|custom|Appeal 2009-006013, pp. 4–5 (2010)|https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf|reviews the obviousness rejection for error based upon the issues identified by appellant|该先例性决定把复核重点放在上诉人指出的驳回错误。|Ex parte Frye|US|公开裁判
+e164|epca|Art. 164(2)|164|the provisions of this Convention shall prevail|EPC 正文与实施细则冲突时，EPC 正文优先。
+u6|usc35|§ 6(b)(1)|6|review adverse decisions of examiners upon applications for patents|美国 PTAB 可依法复核审查员在专利申请中作出的不利决定。
+e18|epca|Art. 18(1)|18|responsible for the examination of European patent applications|EPO 审查部负责欧洲专利申请的审查。
+e19|epca|Art. 19(1)|19|responsible for the examination of oppositions against any European patent|EPO 异议部审查针对欧洲专利的异议。
+e21|epca|Art. 21(1)|21|for the examination of appeals from decisions of the Receiving Section|EPO 上诉委员会复核规定的 EPO 部门作出的决定。
+paris4|custom|Art. 4 C(1)|https://www.wipo.int/wipolex/en/text/288514|twelve months for patents and utility models|巴黎公约的专利和实用新型优先权期限为十二个月。|巴黎公约|INT|公约
+pct3|custom|Art. 3(1)|https://www.wipo.int/en/web/pct-system/texts/articles/a3|may be filed as international applications under this Treaty|PCT 允许以国际申请的方式提交寻求保护的申请。|专利合作条约 · PCT|INT|公约
+pct22|custom|Art. 22(1)|https://www.wipo.int/en/web/pct-system/texts/articles/a22|at the expiration of 30 months from the priority date|PCT 第 22 条用优先权日起三十个月作为条约中的一般参照。应另外核对各指定局适用的要求。|专利合作条约 · PCT|INT|公约
+e87|epca|Art. 87(1)|87|for the purpose of filing a European patent application in respect of the same invention|欧洲同一发明的优先权以符合规定的在先申请为基础。
+u154|usc35|§ 154(a)(1)|154|the right to exclude others from making, using, offering for sale, or selling|美国专利授予的是排除他人实施特定行为的权利。
+u261|usc35|§ 261|261|shall be assignable in law by an instrument in writing|美国专利和申请中的权益可以用书面文书转让。
+e64|epca|Art. 64(1)|64|the same rights as would be conferred by a national patent granted in that State|欧洲专利在其获授权的缔约国原则上产生相当于该国国家专利的权利。
+uni3|unipat|Art. 3(2)|3|It shall provide uniform protection and shall have equal effect|具单一效力的欧洲专利在适用范围内提供统一保护。
+u111a|usc35|§ 111(a)(2)|111|a specification as prescribed by section 112|美国正式申请的内容包括满足第 112 条的说明书。
+u111b|usc35|§ 111(b)(2)|111|A claim, as required by subsections (b) through (e) of section 112, shall not be required|美国临时申请无需包含正式权利要求，但仍需提交规定的说明书等材料。
+u112a|usc35|§ 112(a)|112|to make and use the same|充分公开要求使所属领域技术人员能够制造并使用发明。
+u119e|usc35|§ 119(e)(1)|119|not later than 12 months after the date on which the provisional application was filed|依赖美国临时申请日期的通常期限从临时申请日计算，同时还要满足披露等条件。
+u120|usc35|§ 120|120|a specific reference to the earlier filed application|主张美国在先申请日利益要求对在先申请作明确引用，并满足共同发明人、披露、连续性等条件。
+u121|usc35|§ 121|121|two or more independent and distinct inventions are claimed in one application|美国审查员可在一件申请包含两个或多个独立且不同的发明时提出限制要求。
+m201|mpep|§ 201.08 · Continuation-in-Part|s201|adding matter not disclosed in the prior-filed application|部分继续申请在承接原内容的同时加入原申请没有披露的内容。
+u122b|usc35|§ 122(b)(1)(A)|122|promptly after the expiration of a period of 18 months|美国申请通常在所主张权益的最早申请日后十八个月期满后尽快公布，并有法定例外。
+m707|mpep|§ 707 · Examiner’s Letter or Action|s707|reasons for any adverse action|审查意见需要交代不利处理的理由和权利要求状态。
+c111|cfr|§ 1.111(b)|part-1/section-1.111|must reply to every ground of objection and rejection|针对美国非终局审查意见的书面答复应逐项回应 objection 和 rejection。
+u112b|usc35|§ 112(b)|112|particularly pointing out and distinctly claiming the subject matter|美国权利要求应具体指出并清楚界定发明人视为发明的主题。
+u132|usc35|§ 132(a)|132|No amendment shall introduce new matter into the disclosure of the invention.|美国申请的修改不得将新事项引入发明披露。
+c121|cfr|§ 1.121(c)|part-1/section-1.121|the status of every claim must be indicated after its claim number|权利要求修改的清单有完整文本及状态标记等形式要求。
+c113|cfr|§ 1.113(a)|part-1/section-1.113|the rejection or other action may be made final|美国审查员在第二次或以后的审查中可依法将审查意见作成终局。
+c114|cfr|§ 1.114(a)|part-1/section-1.114|filing a submission and the fee set forth in § 1.17(e)|符合条件的继续审查请求需要提交材料并支付规定费用。
+e58|epca|Art. 58|58|any natural or legal person, or any body equivalent to a legal person|法人或依法等同法人的组织可提交欧洲专利申请。
+e78|epca|Art. 78(1)(c)|78|one or more claims|欧洲专利申请应包括一项或多项权利要求。
+e153|epca|Art. 153(2)|153|shall be equivalent to a regular European application|指定 EPO 且符合条件的国际申请具有正规欧洲申请的等同地位。
+r159|epcr|Rule 159(1)|159|within thirty-one months from the date of filing of the application|进入欧洲阶段的期限是申请日后 31 个月，有优先权时依条文从优先权日起算。
+e92|epca|Art. 92|92|draw up and publish a European search report|EPO 按权利要求并考虑说明书和附图编制欧洲检索报告。
+e94|epca|Art. 94(1)|94|on request, whether the European patent application and the invention to which it relates meet the requirements|EPO 依审查请求审查欧洲专利申请和发明是否符合公约要求。
+r70a|epcr|Rule 70a(1)|70a|the European Patent Office shall give the applicant the opportunity to comment|EPO 就扩展欧洲检索报告的意见给申请人发表评论及纠正的机会。
+r137|epcr|Rule 137(3)|137|No further amendment may be made without the consent of the Examining Division.|规定阶段后的进一步修改需要 EPO 审查部同意。
+e1232|epca|Art. 123(2)|123|subject-matter which extends beyond the content of the application as filed|欧洲申请或欧洲专利的修改不得增加超出原申请内容的主题。
+r71|epcr|Rule 71(3)|71|inform the applicant of the text in which it intends to grant it|EPO 拟授权时通知申请人所拟授权的文本。
+e97|epca|Art. 97(2)|97|it shall refuse the application unless this Convention provides for a different legal consequence|审查部认定不符合 EPC 要求时，原则上驳回申请，但公约另有后果的除外。
+e84|epca|Art. 84|84|They shall be clear and concise and be supported by the description.|欧洲权利要求应清楚、简明，并得到说明书支持。
+e65|epca|Art. 65(1)|65|prescribe that the proprietor of the patent shall supply to its central industrial property office a translation|EPC 允许各缔约国在规定情形下要求提交译文。
+upr6|custom|Rule 6(1)|https://www.epo.org/en/legal/official-journal/2016/05/a39|no later than one month after publication of the mention of grant|单一效力请求期限以《欧洲专利公报》刊登授权提及为起算点。|单一专利保护规则 · UPR|EP|实施规则
+uni4|unipat|Art. 4(1)|4|on the date of publication of the mention of the grant|在单一效力依法登记的前提下，生效日是欧洲专利授权提及的公告日。
+e69|epca|Art. 69(1)|69|shall be determined by the claims|以权利要求确定保护范围，并使用说明书和附图解释权利要求。
+e93|epca|Art. 93(1)(a)|93|after the expiry of a period of eighteen months from the date of filing|欧洲申请一般在申请日或优先权日后十八个月期满后尽快公开。
+e128|epca|Art. 128(4)|128|may be inspected on request, subject to the restrictions laid down|欧洲申请公开后，可以按规则查阅相关案卷。
+wiposcope|custom|PATENTSCOPE User’s Guide · Search Results, Documents|https://www.wipo.int/en/web/patentscope/db/content|This service provides access to published PCT international applications|PATENTSCOPE 可查公开的 PCT 国际申请及案卷材料。|WIPO PATENTSCOPE|INT|公开案卷
+u122a|usc35|§ 122(a)|122|applications for patents shall be kept in confidence by the Patent and Trademark Office|除法规规定等例外，USPTO 对未公开申请负保密义务。

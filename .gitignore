@@ -1,0 +1,20 @@
+/.build/
+/美欧专利实务英语.app/
+/美欧专利法规与判例库.app/
+__pycache__/
+.DS_Store
+/Content/Originals/*.pdf
+/Content/Originals/.*.download
+/Content/Originals/Search.json
+
+# Local files from the former learning app
+/Content/Weeks-*.txt
+/Scripts/build_course.py
+/Sources/PatentPractice/Models.swift
+/Sources/PatentPractice/Progress.swift
+/Sources/PatentPractice/Quiz.swift
+/Sources/PatentPractice/Screens.swift
+/Sources/PatentPractice/Resources/Course.json
+
+# Generated at build time
+/Sources/PatentPractice/Resources/References.json

@@ -719,7 +719,7 @@ def catalog_case(record, jurisdiction, authority, procedure):
             "decisionDate": record.get("decisionDate") or record.get("caseYear"),
             "status": record.get("status") or "Catalog record",
             "topics": record.get("topics") or ["ex-parte-appeal"],
-            "legalBasis": record.get("legalBasis") or ["See official decision"],
+            "legalBasis": record["legalBasis"] if "legalBasis" in record else [],
             "summaryZh": record.get("summaryZh") or "本条由批量目录导入。决定日如仅有年份，表示来源未提供完整决定日。权威文本以官方原文为准。",
             "headnoteOrig": headnote if str(headnote).strip() else "Headnote not included in the source extract.",
             "officialUrl": record["officialUrl"],

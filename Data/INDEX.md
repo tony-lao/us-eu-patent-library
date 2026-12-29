@@ -20,7 +20,7 @@
 - 规范化案号重复：0
 - 与 PTAB 目录或 Precedents.json 重叠：13
 - EPO 扩大委员会目录决定数：145
-- 合并主库记录数：3486
+- 合并主库记录数：3779
 - 合并导出：[`exports/all_cases_merged.csv`](exports/all_cases_merged.csv)、[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)
 
 ## 按法域

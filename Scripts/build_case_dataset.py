@@ -53,6 +53,7 @@ DATASETS_PATH = CATALOGS_DIR / "open_datasets.json"
 EPO_CATALOG_PATH = CATALOGS_DIR / "epo_enlarged_board.json"
 CN_DECISION_POINTS_PATH = CATALOGS_DIR / "cn_decision_points.json"
 CN_PENDING_PATH = CATALOGS_DIR / "cn_pending.json"
+CN_OFFICIAL_PATH = CATALOGS_DIR / "cn_official_cases.json"
 UPC_CATALOG_PATH = CATALOGS_DIR / "upc_revocation_catalog.json"
 BATCH_BASELINE = {
     "CN": 25,
@@ -215,11 +216,14 @@ def validate_record(record, location, topic_ids, taxonomy=None, curated=True):
     ):
         require_nonempty_string(record[field], f"{location}.{field}")
 
-    require_iso_date(record["decisionDate"], f"{location}.decisionDate", True)
+    if record["decisionDate"]:
+        require_iso_date(record["decisionDate"], f"{location}.decisionDate", True)
+    elif curated:
+        raise DatasetError(f"{location}.decisionDate 精选案件不能为空")
     require_iso_date(record["verifiedOn"], f"{location}.verifiedOn", False)
     require_url(record["officialUrl"], f"{location}.officialUrl")
-    require_string_list(record["topics"], f"{location}.topics", False)
-    require_string_list(record["legalBasis"], f"{location}.legalBasis", False)
+    require_string_list(record["topics"], f"{location}.topics", not curated)
+    require_string_list(record["legalBasis"], f"{location}.legalBasis", not curated)
     require_string_list(record["relatedIds"], f"{location}.relatedIds", True)
 
     unknown_topics = [topic for topic in record["topics"] if topic not in topic_ids]
@@ -756,7 +760,29 @@ def load_bulk_catalogs():
     return ptab, epo_rows, upc, decision_points, pending
 
 
-def merge_master(curated, ptab, epo_rows, upc):
+def cn_catalog_record(item_id, title, case_number, official_url, summary, headnote, procedure, status, decision_date, legal_basis, topics, related_ids):
+    record = {
+        "id": item_id,
+        "jurisdiction": "CN",
+        "authority": "国家知识产权局专利局复审和无效审理部",
+        "procedure": procedure or "复审或无效",
+        "caseNumber": case_number or item_id,
+        "titleZh": title,
+        "titleOrig": title,
+        "decisionDate": decision_date or "",
+        "status": status,
+        "topics": topics or [],
+        "legalBasis": legal_basis or [],
+        "summaryZh": summary,
+        "headnoteOrig": headnote or summary,
+        "officialUrl": official_url,
+        "verifiedOn": "2026-12-29",
+        "relatedIds": related_ids or [],
+    }
+    return classify_catalog(record)
+
+
+def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, official_cases):
     merged = []
     occupied = {}
     stats = {
@@ -772,6 +798,11 @@ def merge_master(curated, ptab, epo_rows, upc):
         "upcCatalog": len(upc.get("records") or []),
         "upcMerged": 0,
         "upcOverlap": 0,
+        "cnDecisionPoints": len(decision_points.get("items") or []),
+        "cnPending": len(pending.get("items") or []),
+        "cnOfficial": len(official_cases.get("items") or []),
+        "cnMerged": 0,
+        "cnOverlap": 0,
     }
 
     def keys_for(record):
@@ -841,6 +872,91 @@ def merge_master(curated, ptab, epo_rows, upc):
             item.get("procedure") or "Revocation",
         )
         absorb(record, "upcOverlap", "upcMerged")
+
+    curated_by_number = {}
+    for record in curated:
+        if record["jurisdiction"] != "CN":
+            continue
+        for key in keys_for(record):
+            curated_by_number[key] = record["id"]
+        for token in re.findall(r"[1456][FW]\d{6}|\d{4,}", record["caseNumber"]):
+            curated_by_number[token] = record["id"]
+
+    def related_for(tokens):
+        related = []
+        for token in tokens:
+            match = curated_by_number.get(token)
+            if match and match not in related:
+                related.append(match)
+        return related
+
+    for item in decision_points.get("items") or []:
+        file_number = item.get("caseFileNumber") or ""
+        procedure = "发明专利申请复审" if file_number.startswith("1F") else "专利权无效宣告"
+        related = related_for([file_number] + ([item["curatedCaseId"]] if item.get("curatedCaseId") else []))
+        if item.get("curatedCaseId"):
+            related = [item["curatedCaseId"]]
+        record = cn_catalog_record(
+            item["id"],
+            item.get("titleZh") or item.get("caseTitle") or item["id"],
+            file_number or item["id"],
+            item["officialUrl"],
+            item.get("decisionPoint") or item.get("titleZh"),
+            item.get("decisionPoint") or item.get("titleZh"),
+            procedure,
+            "待核验",
+            "",
+            [],
+            item.get("topics") or [],
+            related,
+        )
+        if record["id"] not in {existing["id"] for existing in merged}:
+            merged.append(record)
+            stats["cnMerged"] += 1
+
+    for item in pending.get("items") or []:
+        numbers = item.get("decisionNumbers") or []
+        related = related_for(numbers)
+        title = item.get("titleZh") or item["id"]
+        procedure = "发明专利申请复审" if "复审" in title else "专利权无效宣告" if "无效" in title else "复审或无效"
+        record = cn_catalog_record(
+            item["id"],
+            title,
+            "；".join(numbers) if numbers else item["id"],
+            item["officialUrl"],
+            item.get("reasonZh") or title,
+            item.get("reasonZh") or title,
+            procedure,
+            "待核验",
+            "",
+            [],
+            [],
+            related,
+        )
+        absorb(record, "cnOverlap", "cnMerged")
+
+    for item in official_cases.get("items") or []:
+        numbers = item.get("decisionNumbers") or []
+        related = related_for(numbers)
+        if related and item.get("decisionDate"):
+            stats["cnOverlap"] += 1
+            continue
+        record = cn_catalog_record(
+            item["id"],
+            item.get("titleZh") or item["id"],
+            "；".join(numbers) if numbers else item["id"],
+            item["officialUrl"],
+            item.get("summaryZh") or item.get("titleZh"),
+            item.get("headnoteOrig") or item.get("summaryZh") or item.get("titleZh"),
+            item.get("procedure") or "复审或无效",
+            item.get("status") or "待核验",
+            item.get("decisionDate") or "",
+            item.get("legalBasis") or [],
+            [],
+            related,
+        )
+        absorb(record, "cnOverlap", "cnMerged")
+
     stats["final"] = len(merged)
     return merged, stats
 
@@ -922,7 +1038,8 @@ def main(argv=None):
         "epo": load_epo_catalog(),
     }
     ptab_catalog, epo_rows, upc_catalog, decision_points, pending = load_bulk_catalogs()
-    merged, stats = merge_master(cases, ptab_catalog, epo_rows, upc_catalog)
+    official_cases = load_json(CN_OFFICIAL_PATH) if CN_OFFICIAL_PATH.is_file() else {"items": []}
+    merged, stats = merge_master(cases, ptab_catalog, epo_rows, upc_catalog, decision_points, pending, official_cases)
     stats["epoRaw"] = catalogs["epo"]["sourceRowCount"]
     known_document_urls = document_urls()
     for item in catalogs["guidance"]["items"]:

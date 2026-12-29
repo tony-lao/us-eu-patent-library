@@ -1,6 +1,6 @@
 {
   "noteZh": "全文只保存在 Data/fulltext/*.js。文本已去掉排版空格，页码为〔p.12〕。超过 5 MB 的文档按页拆分。OCR 文本标注“OCR识别，以原文为准”。阅读页通过脚本加载同一份文件。",
-  "documentCount": 1348,
+  "documentCount": 1729,
   "skipped": [
     {
       "id": "cn-invalidation-581892-cmet-polymorph",
@@ -113,7 +113,7 @@
       "source": "https://www.cnipa.gov.cn/art/2022/5/27/art_2648_175770.html"
     }
   ],
-  "totalSize": 65211343,
+  "totalSize": 76490611,
   "methods": {
     "pdftotext": 529,
     "mixed": 50,
@@ -23295,6 +23295,6483 @@
         }
       ],
       "size": 75891
+    },
+    {
+      "id": "epo-t-51-1993",
+      "title": "T 51/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930051eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-51-1993.js",
+          "size": 21392,
+          "sha256": "f2e72f318b7064ab493cc3a2b98ca939d10f2e70f3f37f1cb77c1de30f27e868"
+        }
+      ],
+      "size": 21392
+    },
+    {
+      "id": "epo-t-63-1993",
+      "title": "T 63/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930063eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-63-1993.js",
+          "size": 9110,
+          "sha256": "8d474338ca29504effaf9d0208788c14b3e3c21a2ed363df1d55a76c4f98f9c9"
+        }
+      ],
+      "size": 9110
+    },
+    {
+      "id": "epo-t-71-1993",
+      "title": "T 71/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930071eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-71-1993.js",
+          "size": 18429,
+          "sha256": "7427a9e49291dd5169938a44c38c74932eb4e61d70ce24354ace032e647ec2f7"
+        }
+      ],
+      "size": 18429
+    },
+    {
+      "id": "epo-t-74-1993",
+      "title": "T 74/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930074ex1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-74-1993.js",
+          "size": 19387,
+          "sha256": "b77711d5e9d574885df37a3d9f86b64a4c86241029667e23b42e3aa5b951706c"
+        }
+      ],
+      "size": 19387
+    },
+    {
+      "id": "epo-t-82-1993",
+      "title": "T 82/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930082ex1.pdf",
+      "pages": 28,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-82-1993.js",
+          "size": 41322,
+          "sha256": "b6763ed6e75f7b6396866f5a9946507127149873a75bd8b90afeb7a87e279518"
+        }
+      ],
+      "size": 41322
+    },
+    {
+      "id": "epo-t-85-1993",
+      "title": "T 85/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930085ex1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-85-1993.js",
+          "size": 32538,
+          "sha256": "3df4e52ba858857a3cfc9a4ac9035023260c197c0388b55582a2aa4beb40b350"
+        }
+      ],
+      "size": 32538
+    },
+    {
+      "id": "epo-t-89-1993",
+      "title": "T 89/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930089fu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-89-1993.js",
+          "size": 21904,
+          "sha256": "3712536f87206f6477430414843c93c5a0d310ad23921c325ad8631e4fd20202"
+        }
+      ],
+      "size": 21904
+    },
+    {
+      "id": "epo-t-104-1993",
+      "title": "T 104/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930104du1.pdf",
+      "pages": 10,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-104-1993.js",
+          "size": 11889,
+          "sha256": "ddf44ab05d5137e5349d32e7766a14ea431eb5c97208a23770e4fcbad90cb1a8"
+        }
+      ],
+      "size": 11889
+    },
+    {
+      "id": "epo-t-105-1993",
+      "title": "T 105/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930105eu1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-105-1993.js",
+          "size": 34947,
+          "sha256": "cbed851291ecb8bcd45f8e9f73cdb523679a60ec762e3044bc1fd3d36da0d4ca"
+        }
+      ],
+      "size": 34947
+    },
+    {
+      "id": "epo-t-109-1993",
+      "title": "T 109/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930109du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-109-1993.js",
+          "size": 18729,
+          "sha256": "24c40916fa71d445f867260a52a64cc4980f26749e77142d02a5e51a7d3c9b0f"
+        }
+      ],
+      "size": 18729
+    },
+    {
+      "id": "epo-t-125-1993",
+      "title": "T 125/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930125eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-125-1993.js",
+          "size": 8858,
+          "sha256": "a94912068eeadf48a9b03215c6ec634e0b686647cee020214adb293ead813105"
+        }
+      ],
+      "size": 8858
+    },
+    {
+      "id": "epo-t-134-1993",
+      "title": "T 134/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930134eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-134-1993.js",
+          "size": 25663,
+          "sha256": "d09d0390f31445c01c7d675298ffcf4050a9ab90b9015da1508511fddedc9eb8"
+        }
+      ],
+      "size": 25663
+    },
+    {
+      "id": "epo-t-165-1993",
+      "title": "T 165/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930165eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-165-1993.js",
+          "size": 23117,
+          "sha256": "4099e18d1b89622fdfd767a4cc244919f09f925ef6eee0580fb893bcd86074c6"
+        }
+      ],
+      "size": 23117
+    },
+    {
+      "id": "epo-t-167-1993",
+      "title": "T 167/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930167ex1.pdf",
+      "pages": 34,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-167-1993.js",
+          "size": 54623,
+          "sha256": "f08a63af22f7ce92bb863ff0693dcf5de8780de8a49a2097d943395f06e42e01"
+        }
+      ],
+      "size": 54623
+    },
+    {
+      "id": "epo-t-184-1993",
+      "title": "T 184/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930184eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-184-1993.js",
+          "size": 24998,
+          "sha256": "03416d65d9602ae780accbc29ba07c13f115d165ff0e569041d6fe5abdf179b6"
+        }
+      ],
+      "size": 24998
+    },
+    {
+      "id": "epo-t-187-1993",
+      "title": "T 187/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930187eu1.pdf",
+      "pages": 43,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-187-1993.js",
+          "size": 69397,
+          "sha256": "6227b4bd04f0ffc3667391fdac31691c53beeb225c589c11b8279c4e53e2bd96"
+        }
+      ],
+      "size": 69397
+    },
+    {
+      "id": "epo-t-191-1993",
+      "title": "T 191/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930191eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-191-1993.js",
+          "size": 28932,
+          "sha256": "0e0937e14f0b05d91b340f78782bb1cf57774d666b4ca38536057e4f40d33440"
+        }
+      ],
+      "size": 28932
+    },
+    {
+      "id": "epo-t-203-1993",
+      "title": "T 203/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930203eu1.pdf",
+      "pages": 29,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-203-1993.js",
+          "size": 45193,
+          "sha256": "2e4dce768ee6da34d513609a34bcb0afd793a720465b0a665805763e751eade3"
+        }
+      ],
+      "size": 45193
+    },
+    {
+      "id": "epo-t-204-1993",
+      "title": "T 204/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930204eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-204-1993.js",
+          "size": 25604,
+          "sha256": "f9ebda2f5d876b7d688fc949e52558ff044f2aec78a856b13e2b4d640cd6e03f"
+        }
+      ],
+      "size": 25604
+    },
+    {
+      "id": "epo-t-206-1993",
+      "title": "T 206/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930206eu1.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-206-1993.js",
+          "size": 30399,
+          "sha256": "e34dc44a3f1ce0e8631572501e76517cfe41dff126ac7eacd0f65b8a992adc1f"
+        }
+      ],
+      "size": 30399
+    },
+    {
+      "id": "epo-t-218-1993",
+      "title": "T 218/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930218du1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-218-1993.js",
+          "size": 8700,
+          "sha256": "9c8f5c8bf7bf2806528dbf1a9a9e50a24e6931e6b614782f14422ad46d0a2e28"
+        }
+      ],
+      "size": 8700
+    },
+    {
+      "id": "epo-t-231-1993",
+      "title": "T 231/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930231du1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-231-1993.js",
+          "size": 25179,
+          "sha256": "939ab5ac50f390760a35c9121553ef3e137d80f5d80ac1f3760a7430a4a877bd"
+        }
+      ],
+      "size": 25179
+    },
+    {
+      "id": "epo-t-233-1993",
+      "title": "T 233/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930233eu1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-233-1993.js",
+          "size": 15380,
+          "sha256": "1c66dae36a3680ddfe20bcc05f91c2f1d3e6d75cb2e4c41922dc8c1feaee8d47"
+        }
+      ],
+      "size": 15380
+    },
+    {
+      "id": "epo-t-254-1993",
+      "title": "T 254/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930254ex1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-254-1993.js",
+          "size": 24669,
+          "sha256": "328da8737a609c4c105aaec45a4bce3093fa525e0cfc32c64261bc7a8a064abc"
+        }
+      ],
+      "size": 24669
+    },
+    {
+      "id": "epo-t-263-1993",
+      "title": "T 263/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930263eu1.pdf",
+      "pages": 11,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-263-1993.js",
+          "size": 14287,
+          "sha256": "e479aa911e2e0e8170b9a98473074ec828e546e0aeb479a9ec2c05241f19f48d"
+        }
+      ],
+      "size": 14287
+    },
+    {
+      "id": "epo-t-276-1993",
+      "title": "T 276/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930276ex1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-276-1993.js",
+          "size": 9616,
+          "sha256": "00c8b8b54365b91d61c353bf03c19a13806c659526061746c93d79181ea2f1f2"
+        }
+      ],
+      "size": 9616
+    },
+    {
+      "id": "epo-t-279-1993",
+      "title": "T 279/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930279eu1.pdf",
+      "pages": 13,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-279-1993.js",
+          "size": 16394,
+          "sha256": "7ce4adf39c5f82647dbac8f624461b05d813d9957c6457869ffbec7017a7c337"
+        }
+      ],
+      "size": 16394
+    },
+    {
+      "id": "epo-t-296-1993",
+      "title": "T 296/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930296ex1.pdf",
+      "pages": 42,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-296-1993.js",
+          "size": 62935,
+          "sha256": "5691d24e962b0c4347d28a3dbf66c0f1363ed65210df6d8af672d2f5145c65eb"
+        }
+      ],
+      "size": 62935
+    },
+    {
+      "id": "epo-t-339-1993",
+      "title": "T 339/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930339eu1.pdf",
+      "pages": 30,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-339-1993.js",
+          "size": 47709,
+          "sha256": "34d2d404193103cf2c8b33a798e209e3bda8563e9a0d0ec8de4b7511be0f1a6c"
+        }
+      ],
+      "size": 47709
+    },
+    {
+      "id": "epo-t-352-1993",
+      "title": "T 352/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930352du1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-352-1993.js",
+          "size": 25308,
+          "sha256": "f24170a1b086c10cad01075cdd1be558695312781c506e3c10eb6410c554ac36"
+        }
+      ],
+      "size": 25308
+    },
+    {
+      "id": "epo-t-356-1993",
+      "title": "T 356/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930356ex1.pdf",
+      "pages": 53,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-356-1993.js",
+          "size": 89333,
+          "sha256": "151e9e2b529c09e61eb6283ca344ee107b0106cf2bbb6dc54b903672e431ffbc"
+        }
+      ],
+      "size": 89333
+    },
+    {
+      "id": "epo-t-419-1993",
+      "title": "T 419/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930419du1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-419-1993.js",
+          "size": 22121,
+          "sha256": "1ebc9ab0b1ed5e27277ccbe6e0a0f9fc86edad63171edacc0e3a9b1d6e63f8d2"
+        }
+      ],
+      "size": 22121
+    },
+    {
+      "id": "epo-t-422-1993",
+      "title": "T 422/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930422ep1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-422-1993.js",
+          "size": 15819,
+          "sha256": "74337e4ad33fa2755cb3699e99d29b0334dcd903def2fb72c654824ca4946fb6"
+        }
+      ],
+      "size": 15819
+    },
+    {
+      "id": "epo-t-430-1993",
+      "title": "T 430/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930430du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-430-1993.js",
+          "size": 22719,
+          "sha256": "9316883c889f0f98d960b0cac4049f903af80ff0f243ea305d54fcc26af47cd5"
+        }
+      ],
+      "size": 22719
+    },
+    {
+      "id": "epo-t-433-1993",
+      "title": "T 433/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930433ex1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-433-1993.js",
+          "size": 22040,
+          "sha256": "900731a9c9bd36dc11787d95b06dba44f46a82a92bf4f7d09fd4b13612659511"
+        }
+      ],
+      "size": 22040
+    },
+    {
+      "id": "epo-t-441-1993",
+      "title": "T 441/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930441eu1.pdf",
+      "pages": 24,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-441-1993.js",
+          "size": 34425,
+          "sha256": "ac11f2f0bd3e45317aa7d4d84410405919b32b7125369761971684f88766ebc9"
+        }
+      ],
+      "size": 34425
+    },
+    {
+      "id": "epo-t-473-1993",
+      "title": "T 473/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930473du1.pdf",
+      "pages": 11,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-473-1993.js",
+          "size": 15228,
+          "sha256": "b8fd3396f4da251a309d68859bc6e0c8c3e8bae721e821fbbcc9c494dd4a5320"
+        }
+      ],
+      "size": 15228
+    },
+    {
+      "id": "epo-t-528-1993",
+      "title": "T 528/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930528du1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-528-1993.js",
+          "size": 34751,
+          "sha256": "805572003a152cb87216f64f12a2796ba72af30d619f4fc10103ad8700c0089f"
+        }
+      ],
+      "size": 34751
+    },
+    {
+      "id": "epo-t-583-1993",
+      "title": "T 583/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930583ex1.pdf",
+      "pages": 34,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-583-1993.js",
+          "size": 51638,
+          "sha256": "78eb19d35ccaf42e74af0dfcef8bbaa685dafe5711f6fc62018dbc0e4f5f8e3f"
+        }
+      ],
+      "size": 51638
+    },
+    {
+      "id": "epo-t-590-1993",
+      "title": "T 590/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930590ex1.pdf",
+      "pages": 11,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-590-1993.js",
+          "size": 17475,
+          "sha256": "958602637476e80d16c2a60a9d17c4239589ec0b59451c630a0bf8d808582824"
+        }
+      ],
+      "size": 17475
+    },
+    {
+      "id": "epo-t-607-1993",
+      "title": "T 607/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930607du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-607-1993.js",
+          "size": 17910,
+          "sha256": "1ca35e564506b953e78e28685815832d2b039aa64bd1dbde684809abd9ede651"
+        }
+      ],
+      "size": 17910
+    },
+    {
+      "id": "epo-t-647-1993",
+      "title": "T 647/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930647ex1.pdf",
+      "pages": 10,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-647-1993.js",
+          "size": 11241,
+          "sha256": "2f8569da68b9c0aa1c67ddf6d3ce6fc90314448fcbccce6422adf103eec4b5cf"
+        }
+      ],
+      "size": 11241
+    },
+    {
+      "id": "epo-t-659-1993",
+      "title": "T 659/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930659fu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-659-1993.js",
+          "size": 27878,
+          "sha256": "ea1827027668d2a97aec1c0c3e97f4d4294585a708036f41b2ab6aeaadb0a59c"
+        }
+      ],
+      "size": 27878
+    },
+    {
+      "id": "epo-t-726-1993",
+      "title": "T 726/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930726dx1.pdf",
+      "pages": 13,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-726-1993.js",
+          "size": 15020,
+          "sha256": "8075864c8bed9236d1f6666b21cb49b2f32417fa62bec8f6b4c6210d6aefebf4"
+        }
+      ],
+      "size": 15020
+    },
+    {
+      "id": "epo-t-736-1993",
+      "title": "T 736/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930736du1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-736-1993.js",
+          "size": 21251,
+          "sha256": "b21d44e9a68051b2eeb093b1ac0ccca2012ccae39aa8ef73c4c45561ace093bb"
+        }
+      ],
+      "size": 21251
+    },
+    {
+      "id": "epo-t-752-1993",
+      "title": "T 752/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930752du2.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-752-1993.js",
+          "size": 32355,
+          "sha256": "19384312f02d4e3fcc3d3f34710db926a23ad63622fe2865ea6cac6f9ec676c2"
+        }
+      ],
+      "size": 32355
+    },
+    {
+      "id": "epo-t-760-1993",
+      "title": "T 760/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930760eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-760-1993.js",
+          "size": 21250,
+          "sha256": "3226f61b891a0efb0c3157490cbcd96fdd573b7f7627061260695c02eafcc1e5"
+        }
+      ],
+      "size": 21250
+    },
+    {
+      "id": "epo-t-793-1993",
+      "title": "T 793/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930793eu1.pdf",
+      "pages": 29,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-793-1993.js",
+          "size": 46335,
+          "sha256": "4aace5a39213a3611be3326b3a6f60175db10a8a9d6e007f7914bd884ff463e4"
+        }
+      ],
+      "size": 46335
+    },
+    {
+      "id": "epo-t-795-1993",
+      "title": "T 795/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930795du1.pdf",
+      "pages": 26,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-795-1993.js",
+          "size": 41743,
+          "sha256": "1107a81a6e1b4a6ae6d8bc1ec81a982086112f84ddb2c8b650073d07e4a5c557"
+        }
+      ],
+      "size": 41743
+    },
+    {
+      "id": "epo-t-798-1993",
+      "title": "T 798/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t930798ep1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-798-1993.js",
+          "size": 25891,
+          "sha256": "9ee5d7c44883493610d385b4bf26de52f061ed2da7cebd4d77a1c78d5a1e3f04"
+        }
+      ],
+      "size": 25891
+    },
+    {
+      "id": "epo-t-803-1993",
+      "title": "T 803/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-803-1993.js",
+          "size": 22063,
+          "sha256": "b08dad8643745e9a0099ceb3124981238fecd028a8610bde79c3b5c38763be42"
+        }
+      ],
+      "size": 22063
+    },
+    {
+      "id": "epo-t-828-1993",
+      "title": "T 828/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-828-1993.js",
+          "size": 31445,
+          "sha256": "9b420f231d5c2f1f73056e07210bdb20e35490069d7181ddf05cbaf3ae51768d"
+        }
+      ],
+      "size": 31445
+    },
+    {
+      "id": "epo-t-829-1993",
+      "title": "T 829/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-829-1993.js",
+          "size": 24604,
+          "sha256": "0ae81d1e837f546870f15bc7f40240d1c046764d755a500976ee013a80a055fa"
+        }
+      ],
+      "size": 24604
+    },
+    {
+      "id": "epo-t-840-1993",
+      "title": "T 840/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-840-1993.js",
+          "size": 17746,
+          "sha256": "be79e7c937a7f7561379bcb6a6ac14ba4544ef326d0589a1daa56fb896265508"
+        }
+      ],
+      "size": 17746
+    },
+    {
+      "id": "epo-t-860-1993",
+      "title": "T 860/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-860-1993.js",
+          "size": 19292,
+          "sha256": "01c678320dc54273ec15022b6e3ea92831a33b7dd5b2cc2df83b6e3320222f38"
+        }
+      ],
+      "size": 19292
+    },
+    {
+      "id": "epo-t-926-1993",
+      "title": "T 926/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-926-1993.js",
+          "size": 33280,
+          "sha256": "63a6bc8ff7bc4571f166fe4b4057cd5e7cb33392b08cc33c43f6dcd591d5a573"
+        }
+      ],
+      "size": 33280
+    },
+    {
+      "id": "epo-t-928-1993",
+      "title": "T 928/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-928-1993.js",
+          "size": 18040,
+          "sha256": "1bc144375def1f77bd5f76129492a444a5140b9711c387b6ad6f40aabc6f5528"
+        }
+      ],
+      "size": 18040
+    },
+    {
+      "id": "epo-t-943-1993",
+      "title": "T 943/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-943-1993.js",
+          "size": 28541,
+          "sha256": "6d789666c9892d4489dc6aed06887999371ef09c51afa712d1a83cf271c7a2b0"
+        }
+      ],
+      "size": 28541
+    },
+    {
+      "id": "epo-t-970-1993",
+      "title": "T 970/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-970-1993.js",
+          "size": 32710,
+          "sha256": "4fe7140834271f3518c7f89e472aa606cb411d43151720a2acd2d7660e544a79"
+        }
+      ],
+      "size": 32710
+    },
+    {
+      "id": "epo-t-977-1993",
+      "title": "T 977/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 29,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-977-1993.js",
+          "size": 38881,
+          "sha256": "35cbb6595eccbb403b8b2b38a970b541f4345fe7512145ad5e7b8f511419d283"
+        }
+      ],
+      "size": 38881
+    },
+    {
+      "id": "epo-t-986-1993",
+      "title": "T 986/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-986-1993.js",
+          "size": 29532,
+          "sha256": "94660399a7b4c7e75b1143d1e48281918eb4a285925c61f2b5983ea945cce5a9"
+        }
+      ],
+      "size": 29532
+    },
+    {
+      "id": "epo-t-989-1993",
+      "title": "T 989/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-989-1993.js",
+          "size": 31285,
+          "sha256": "7544cbbbe1b8b694e5ac96c9b373eaf328bbca253fb31cf4e06d2c87854391dc"
+        }
+      ],
+      "size": 31285
+    },
+    {
+      "id": "epo-t-999-1993",
+      "title": "T 999/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-999-1993.js",
+          "size": 9219,
+          "sha256": "0c8ebe4557a5844949954eb02c8998c4e32937592ce0b061d02b6e9b401b7baf"
+        }
+      ],
+      "size": 9219
+    },
+    {
+      "id": "epo-t-1016-1993",
+      "title": "T 1016/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1016-1993.js",
+          "size": 20860,
+          "sha256": "25a668eb0678ac4e46982054b2d1afc19b033caa4ba777f37481c007eab355f9"
+        }
+      ],
+      "size": 20860
+    },
+    {
+      "id": "epo-t-1049-1993",
+      "title": "T 1049/93",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1049-1993.js",
+          "size": 31773,
+          "sha256": "c9df50ef841a622cdb60d8abdb5b3f069a80c8cefd6d82a4630aaef86c480321"
+        }
+      ],
+      "size": 31773
+    },
+    {
+      "id": "epo-t-20-1994",
+      "title": "T 20/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-20-1994.js",
+          "size": 50119,
+          "sha256": "a7ac5ec93f27080fe4c9746edf35056bb921f91ac6a7a2e4f85d2a5e7997cb2c"
+        }
+      ],
+      "size": 50119
+    },
+    {
+      "id": "epo-t-24-1994",
+      "title": "T 24/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940024eu1.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-24-1994.js",
+          "size": 31619,
+          "sha256": "b42da3d1ac4b10da997ba9e652eb82c283abd6ee23f251061cd38741b7b4eace"
+        }
+      ],
+      "size": 31619
+    },
+    {
+      "id": "epo-t-27-1994",
+      "title": "T 27/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940027du1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-27-1994.js",
+          "size": 30888,
+          "sha256": "3b4c1e2dad5cd344df2f94117c9363b846305c53abc77277acc60950a30e6d35"
+        }
+      ],
+      "size": 30888
+    },
+    {
+      "id": "epo-t-45-1994",
+      "title": "T 45/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940045du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-45-1994.js",
+          "size": 17348,
+          "sha256": "d462beb4107939fa85fffa4fde3e34990cd539c37f351055bdf91c36178d6cf9"
+        }
+      ],
+      "size": 17348
+    },
+    {
+      "id": "epo-t-97-1994",
+      "title": "T 97/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940097ep1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-97-1994.js",
+          "size": 25546,
+          "sha256": "14bf8a20f600035d812062f1edc61a1e65f0965410442a89ddf9acea9ad4590e"
+        }
+      ],
+      "size": 25546
+    },
+    {
+      "id": "epo-t-143-1994",
+      "title": "T 143/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940143dx1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-143-1994.js",
+          "size": 33559,
+          "sha256": "cd4404b6534b6d91bbf88e94d9424a5d26531dbafac557db5b60be5fa2d14ed7"
+        }
+      ],
+      "size": 33559
+    },
+    {
+      "id": "epo-t-207-1994",
+      "title": "T 207/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940207ex1.pdf",
+      "pages": 31,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-207-1994.js",
+          "size": 47879,
+          "sha256": "3b5d555c093ba7f1d8d1d44176450704939e99173e4191bed2c8bf6738834e98"
+        }
+      ],
+      "size": 47879
+    },
+    {
+      "id": "epo-t-284-1994",
+      "title": "T 284/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940284ex1.pdf",
+      "pages": 33,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-284-1994.js",
+          "size": 53075,
+          "sha256": "0f0a526e299d94bd843cb907901c02a9df7cecdff8660fec69c5d1028ebdb4a1"
+        }
+      ],
+      "size": 53075
+    },
+    {
+      "id": "epo-t-312-1994",
+      "title": "T 312/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940312eu1.pdf",
+      "pages": 13,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-312-1994.js",
+          "size": 16634,
+          "sha256": "372ec51c292253fd14045f05e74906f7585baa631de3e9c274d940233ab06b48"
+        }
+      ],
+      "size": 16634
+    },
+    {
+      "id": "epo-t-329-1994",
+      "title": "T 329/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940329ex1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-329-1994.js",
+          "size": 17795,
+          "sha256": "762ef5b53e422fddc64b35290c297ea2b2fc6a3afbc9034bc73a45ee9b00b723"
+        }
+      ],
+      "size": 17795
+    },
+    {
+      "id": "epo-t-353-1994",
+      "title": "T 353/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940353du1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-353-1994.js",
+          "size": 19529,
+          "sha256": "008bcd598923d75f90ccbd39023a328c3d27aff2a811de593410dd14ce13d7ca"
+        }
+      ],
+      "size": 19529
+    },
+    {
+      "id": "epo-t-356-1994",
+      "title": "T 356/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940356fu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-356-1994.js",
+          "size": 30764,
+          "sha256": "71aa4d20b1dfb01b271f2963a7ccfcb15e0aae88b1025501d6b3de2a57d72a42"
+        }
+      ],
+      "size": 30764
+    },
+    {
+      "id": "epo-t-382-1994",
+      "title": "T 382/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940382ep1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-382-1994.js",
+          "size": 15344,
+          "sha256": "6542b01d0ab228d69e72bd4197d9da7babdb8cc2495597f120d65e3d415e4ad3"
+        }
+      ],
+      "size": 15344
+    },
+    {
+      "id": "epo-t-386-1994",
+      "title": "T 386/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940386ex1.pdf",
+      "pages": 29,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-386-1994.js",
+          "size": 45652,
+          "sha256": "4ec465edc3216cdaa9f2bdbd6f8f9312cde4cc9441fc2f13ebab120654eb64ff"
+        }
+      ],
+      "size": 45652
+    },
+    {
+      "id": "epo-t-405-1994",
+      "title": "T 405/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940405eu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-405-1994.js",
+          "size": 32358,
+          "sha256": "5564243bf5e516053a22d4796a1706e15318e8d637b8b83f4768d3437bab6611"
+        }
+      ],
+      "size": 32358
+    },
+    {
+      "id": "epo-t-414-1994",
+      "title": "T 414/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940414eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-414-1994.js",
+          "size": 20457,
+          "sha256": "f2001cefa57956cea31875df200c0ef44f0d5ae2c79ae25433e94599a59e0f07"
+        }
+      ],
+      "size": 20457
+    },
+    {
+      "id": "epo-t-455-1994",
+      "title": "T 455/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940455du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-455-1994.js",
+          "size": 19195,
+          "sha256": "4a38ae0ebd6b42716a06fc6e29f09c34bb67f3caa872a2ba220aeea6d960a471"
+        }
+      ],
+      "size": 19195
+    },
+    {
+      "id": "epo-t-488-1994",
+      "title": "T 488/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940488eu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-488-1994.js",
+          "size": 28115,
+          "sha256": "0872d8c9b5aeb7263c7fb563bd1a93ea86fdb26e2cd0b8abe6e5c20ac4891bfa"
+        }
+      ],
+      "size": 28115
+    },
+    {
+      "id": "epo-t-501-1994",
+      "title": "T 501/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940501ep1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-501-1994.js",
+          "size": 23024,
+          "sha256": "20b72f4a576194ad32c0d8a51d77965d53a4e0253c32254577de63294a971077"
+        }
+      ],
+      "size": 23024
+    },
+    {
+      "id": "epo-t-522-1994",
+      "title": "T 522/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940522ex1.pdf",
+      "pages": 27,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-522-1994.js",
+          "size": 40255,
+          "sha256": "590cae486971dcdd237109a5fa76a56b5671914e8fa8f99a20915b0bc55d1ede"
+        }
+      ],
+      "size": 40255
+    },
+    {
+      "id": "epo-t-563-1994",
+      "title": "T 563/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940563eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-563-1994.js",
+          "size": 29390,
+          "sha256": "f2bb952f9e99ff801989b0046e7f2b6526731a76db37ff60a1b1d2d30b9330d1"
+        }
+      ],
+      "size": 29390
+    },
+    {
+      "id": "epo-t-590-1994",
+      "title": "T 590/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940590du1.pdf",
+      "pages": 46,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-590-1994.js",
+          "size": 70985,
+          "sha256": "21aa9a4bafd307b0cbc32c23727e3f165b4c3ed8066375e454a8f59603754c45"
+        }
+      ],
+      "size": 70985
+    },
+    {
+      "id": "epo-t-609-1994",
+      "title": "T 609/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940609eu1.pdf",
+      "pages": 24,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-609-1994.js",
+          "size": 31333,
+          "sha256": "270f0ec5571b16144f492ad2bbdee5384a1bb75f97df521f87683091f32d4455"
+        }
+      ],
+      "size": 31333
+    },
+    {
+      "id": "epo-t-619-1994",
+      "title": "T 619/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940619eu1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-619-1994.js",
+          "size": 16021,
+          "sha256": "b95e2158c37420bc0ab2047d87fff830f754f7e6ce7be3c74e1174d1877d7136"
+        }
+      ],
+      "size": 16021
+    },
+    {
+      "id": "epo-t-620-1994",
+      "title": "T 620/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940620eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-620-1994.js",
+          "size": 20148,
+          "sha256": "6adb5141ec63477d5d38f60267f5223c02646d92da9454ee2179d394e4959036"
+        }
+      ],
+      "size": 20148
+    },
+    {
+      "id": "epo-t-631-1994",
+      "title": "T 631/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940631dx1.pdf",
+      "pages": 10,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-631-1994.js",
+          "size": 13283,
+          "sha256": "0ed8bec62dd21811f8ca325c8b0fd9dfe0f6173232fba0c0e90e75cdf1286ad4"
+        }
+      ],
+      "size": 13283
+    },
+    {
+      "id": "epo-t-668-1994",
+      "title": "T 668/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940668eu1.pdf",
+      "pages": 39,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-668-1994.js",
+          "size": 49765,
+          "sha256": "000e88dd7620e275c8ded27eaf12adb0f0c577804d7e915535b0410903a3d528"
+        }
+      ],
+      "size": 49765
+    },
+    {
+      "id": "epo-t-676-1994",
+      "title": "T 676/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940676eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-676-1994.js",
+          "size": 28200,
+          "sha256": "22ed0893e65cc7e65668c5f8b858eee03c53399bc337b0b078906872ec5a3dd2"
+        }
+      ],
+      "size": 28200
+    },
+    {
+      "id": "epo-t-749-1994",
+      "title": "T 749/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940749eu1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-749-1994.js",
+          "size": 31183,
+          "sha256": "56438defd07f6fc75d32aa92f1313f92d5d8d4d48555322a0aba3ac1c01711b5"
+        }
+      ],
+      "size": 31183
+    },
+    {
+      "id": "epo-t-750-1994",
+      "title": "T 750/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940750ex1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-750-1994.js",
+          "size": 27909,
+          "sha256": "6177095e66bfc06ec7d7104a14f9093118b6835c0ca50d14b3b97a226a7283d1"
+        }
+      ],
+      "size": 27909
+    },
+    {
+      "id": "epo-t-794-1994",
+      "title": "T 794/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940794eu1.pdf",
+      "pages": 31,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-794-1994.js",
+          "size": 47937,
+          "sha256": "1c49cbd99ba12ad89f5bf9a7465d2bdcba8b38ebd514947abf2a9c15cc7adaaf"
+        }
+      ],
+      "size": 47937
+    },
+    {
+      "id": "epo-t-809-1994",
+      "title": "T 809/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940809fu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-809-1994.js",
+          "size": 30449,
+          "sha256": "38892d4fab7c9362dc09b834e0ebcff57a9fad89359e3b29863ba04a2d64bee8"
+        }
+      ],
+      "size": 30449
+    },
+    {
+      "id": "epo-t-826-1994",
+      "title": "T 826/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940826du1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-826-1994.js",
+          "size": 24433,
+          "sha256": "1c3df3bdf0dff503c93157449d9792d60b583dad3c5ada0e740b0707d5b5b206"
+        }
+      ],
+      "size": 24433
+    },
+    {
+      "id": "epo-t-828-1994",
+      "title": "T 828/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940828eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-828-1994.js",
+          "size": 12174,
+          "sha256": "fd44febd35da60435cfefb885f409dbf880bad36678983122eb9b2bf4e7bc3a2"
+        }
+      ],
+      "size": 12174
+    },
+    {
+      "id": "epo-t-840-1994",
+      "title": "T 840/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940840ex1.pdf",
+      "pages": 9,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-840-1994.js",
+          "size": 12384,
+          "sha256": "5a4ad5ce4ae522e03f7ac44f7849d264b9bb5a98eb8fc1a865207c5ab487ecb9"
+        }
+      ],
+      "size": 12384
+    },
+    {
+      "id": "epo-t-859-1994",
+      "title": "T 859/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940859eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-859-1994.js",
+          "size": 23200,
+          "sha256": "31fcba4ba01114d6938001424d0b65cc2419a29954378d57015053a9e1e9bbc6"
+        }
+      ],
+      "size": 23200
+    },
+    {
+      "id": "epo-t-873-1994",
+      "title": "T 873/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940873ex1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-873-1994.js",
+          "size": 85602,
+          "sha256": "8bac5436e0c777b9ac9d0404d4401a38edffd9f20eed5d64ab0469eca0d98450"
+        }
+      ],
+      "size": 85602
+    },
+    {
+      "id": "epo-t-892-1994",
+      "title": "T 892/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940892ex1.pdf",
+      "pages": 27,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-892-1994.js",
+          "size": 37918,
+          "sha256": "9ff77ffeee44b8d0b031d37d46ad394f2267aaf7f6f1adcedbff41795d4f2f9d"
+        }
+      ],
+      "size": 37918
+    },
+    {
+      "id": "epo-t-913-1994",
+      "title": "T 913/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940913eu1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-913-1994.js",
+          "size": 18617,
+          "sha256": "a173dce9608c796aaf1c169193edbdc1ed7a8550c659960548d8771afbf548f5"
+        }
+      ],
+      "size": 18617
+    },
+    {
+      "id": "epo-t-917-1994",
+      "title": "T 917/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940917eu1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-917-1994.js",
+          "size": 30088,
+          "sha256": "deddd183a21cfcb4a08d486e552fc75e5a75bb1d61125a1a9530cd2c341d412f"
+        }
+      ],
+      "size": 30088
+    },
+    {
+      "id": "epo-t-921-1994",
+      "title": "T 921/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940921eu1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-921-1994.js",
+          "size": 23086,
+          "sha256": "dbf3e14f085c014e474d0152c2417d4dc14477b30c8141b2b85566ad631c714a"
+        }
+      ],
+      "size": 23086
+    },
+    {
+      "id": "epo-t-930-1994",
+      "title": "T 930/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940930fu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-930-1994.js",
+          "size": 24940,
+          "sha256": "fcd75604b6c67bf9789986e712e0b910a772177af8a3eee0cebc6ec0a6c30f19"
+        }
+      ],
+      "size": 24940
+    },
+    {
+      "id": "epo-t-958-1994",
+      "title": "T 958/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940958ep1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-958-1994.js",
+          "size": 17211,
+          "sha256": "ceaad5b45d85c782e0e468aac4bf67f8fd130cb3193d0fd543444f0791f8a839"
+        }
+      ],
+      "size": 17211
+    },
+    {
+      "id": "epo-t-977-1994",
+      "title": "T 977/94",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t940977fu1.pdf",
+      "pages": 27,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-977-1994.js",
+          "size": 42720,
+          "sha256": "c2b369712732bd763dd60d4f5fbcff41cf6af92f97eef186059707f2b9242db5"
+        }
+      ],
+      "size": 42720
+    },
+    {
+      "id": "epo-t-72-1995",
+      "title": "T 72/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950072eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-72-1995.js",
+          "size": 21941,
+          "sha256": "1881152fd41c1c308d75db043d7d23d57265d1498b4f9730876f02fbc248316d"
+        }
+      ],
+      "size": 21941
+    },
+    {
+      "id": "epo-t-114-1995",
+      "title": "T 114/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950114eu1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-114-1995.js",
+          "size": 32890,
+          "sha256": "d45eae948927c8a5d068efb6252da67e13a65656ec49174e74a4545e089a8265"
+        }
+      ],
+      "size": 32890
+    },
+    {
+      "id": "epo-t-136-1995",
+      "title": "T 136/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950136ep1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-136-1995.js",
+          "size": 23940,
+          "sha256": "75d3c85249d1ceee42951f05372c5b780ebc977698a3fdf22ca60ca5ee562de6"
+        }
+      ],
+      "size": 23940
+    },
+    {
+      "id": "epo-t-154-1995",
+      "title": "T 154/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950154fu1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-154-1995.js",
+          "size": 30883,
+          "sha256": "282d67980fa12ace6884c52b11b9343dba68bdda5f01bf38e2c344c2ea9c63ce"
+        }
+      ],
+      "size": 30883
+    },
+    {
+      "id": "epo-t-181-1995",
+      "title": "T 181/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950181fu1.pdf",
+      "pages": 23,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-181-1995.js",
+          "size": 35371,
+          "sha256": "ff7e2dd9169a8eedf4c5495303c34c7e947e0f68723bac1c5be306be9a7c3c6d"
+        }
+      ],
+      "size": 35371
+    },
+    {
+      "id": "epo-t-187-1995",
+      "title": "T 187/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950187eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-187-1995.js",
+          "size": 18567,
+          "sha256": "8bd37da3f2348cd174fa44ae49db4a9f4b0980ef2016f35e338133ab985f88e1"
+        }
+      ],
+      "size": 18567
+    },
+    {
+      "id": "epo-t-227-1995",
+      "title": "T 227/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950227eu1.pdf",
+      "pages": 9,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-227-1995.js",
+          "size": 11863,
+          "sha256": "a51b9ee94e132d172c11b7ca6e7e9a8b9b42fdacb56e1786e51f153d9a3ce69b"
+        }
+      ],
+      "size": 11863
+    },
+    {
+      "id": "epo-t-241-1995",
+      "title": "T 241/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950241ex1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-241-1995.js",
+          "size": 24240,
+          "sha256": "d2bbdd1bf8075c74408a5bf6f1824abe6ca42806b941e6122a2d449c11ab0b57"
+        }
+      ],
+      "size": 24240
+    },
+    {
+      "id": "epo-t-253-1995",
+      "title": "T 253/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950253eu1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-253-1995.js",
+          "size": 33790,
+          "sha256": "9fcf0d03bf7bf732c9d1da1a303d7af2246a041413305ac6b7623cd10180511e"
+        }
+      ],
+      "size": 33790
+    },
+    {
+      "id": "epo-t-271-1995",
+      "title": "T 271/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950271eu1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-271-1995.js",
+          "size": 21433,
+          "sha256": "8cac713ca1ffd262448dfd2488d187c89812c1cc16fecd32dd8ff95baadd5023"
+        }
+      ],
+      "size": 21433
+    },
+    {
+      "id": "epo-t-272-1995",
+      "title": "T 272/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950272ex1.pdf",
+      "pages": 28,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-272-1995.js",
+          "size": 40548,
+          "sha256": "fcb085fdeced1ce7b0f7e9d72070562870d1592a5e5ac7bdb3c9a08a912a2ae3"
+        }
+      ],
+      "size": 40548
+    },
+    {
+      "id": "epo-t-274-1995",
+      "title": "T 274/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950274ex1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-274-1995.js",
+          "size": 28238,
+          "sha256": "eec73958953c28508d4f930fe12d9406aad429374dd7aa567a618052aa1eae86"
+        }
+      ],
+      "size": 28238
+    },
+    {
+      "id": "epo-t-277-1995",
+      "title": "T 277/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950277eu1.pdf",
+      "pages": 30,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-277-1995.js",
+          "size": 44102,
+          "sha256": "9c059acc1d60019f99a1e378d6d92604eef1a23328b15d6afb2ed9a07d265daa"
+        }
+      ],
+      "size": 44102
+    },
+    {
+      "id": "epo-t-301-1995",
+      "title": "T 301/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950301ep1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-301-1995.js",
+          "size": 25932,
+          "sha256": "eadf65834fcded7f2932b0087296d750df37ccdf322555fa66bfdab2f59f5128"
+        }
+      ],
+      "size": 25932
+    },
+    {
+      "id": "epo-t-317-1995",
+      "title": "T 317/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950317eu1.pdf",
+      "pages": 40,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-317-1995.js",
+          "size": 58009,
+          "sha256": "9860f2dfb9bd4ad1b49e528a6230d0fe2152a9b6bac061e7265a6be7db2052dc"
+        }
+      ],
+      "size": 58009
+    },
+    {
+      "id": "epo-t-325-1995",
+      "title": "T 325/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950325eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-325-1995.js",
+          "size": 23877,
+          "sha256": "e06664f6cacde2df79d5d16a749f8d8db1c1637510f427620099d6bb2ade7b4b"
+        }
+      ],
+      "size": 23877
+    },
+    {
+      "id": "epo-t-337-1995",
+      "title": "T 337/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950337ex1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-337-1995.js",
+          "size": 22975,
+          "sha256": "100ddc0223bd5aed3184c04e24840feec6feeef861d85437ff75cdb8c4de1b81"
+        }
+      ],
+      "size": 22975
+    },
+    {
+      "id": "epo-t-377-1995",
+      "title": "T 377/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950377ex1.pdf",
+      "pages": 34,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-377-1995.js",
+          "size": 51554,
+          "sha256": "4835d96a61244673c4542a81e0ef0f8ee4f8e348a4953579cad158345930f452"
+        }
+      ],
+      "size": 51554
+    },
+    {
+      "id": "epo-t-441-1995",
+      "title": "T 441/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950441du1.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-441-1995.js",
+          "size": 12948,
+          "sha256": "f5c4d64e4cab595e8b9b9e7a6bd3ca65ef306f86e8ead2bd2d46581dade2ca6b"
+        }
+      ],
+      "size": 12948
+    },
+    {
+      "id": "epo-t-460-1995",
+      "title": "T 460/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950460ep1.pdf",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-460-1995.js",
+          "size": 21621,
+          "sha256": "e0798ff257fd00945e0e767bce210d855347e1854fda9f3bf3eb29285ea51583"
+        }
+      ],
+      "size": 21621
+    },
+    {
+      "id": "epo-t-476-1995",
+      "title": "T 476/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950476du1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-476-1995.js",
+          "size": 10161,
+          "sha256": "bd04df1f4fee8b0dd5d01919a73716ff608ad12ec30165a41d77325be8781fae"
+        }
+      ],
+      "size": 10161
+    },
+    {
+      "id": "epo-t-506-1995",
+      "title": "T 506/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950506du1.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-506-1995.js",
+          "size": 34016,
+          "sha256": "5733810490816d1fe915fc2000b1e0f437f9903163f6605a08b6b84e9e6f642f"
+        }
+      ],
+      "size": 34016
+    },
+    {
+      "id": "epo-t-535-1995",
+      "title": "T 535/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950535du1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-535-1995.js",
+          "size": 17946,
+          "sha256": "3b3f96ab505e231f2571bd0a041ba720d6e938af3f668b52b21d251da328157d"
+        }
+      ],
+      "size": 17946
+    },
+    {
+      "id": "epo-t-556-1995",
+      "title": "T 556/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950556ex1.pdf",
+      "pages": 13,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-556-1995.js",
+          "size": 19222,
+          "sha256": "88656a70de057d34e21badd23dd0f4b33e3014488d1a71b68f7063ec3aefc3eb"
+        }
+      ],
+      "size": 19222
+    },
+    {
+      "id": "epo-t-558-1995",
+      "title": "T 558/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950558du1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-558-1995.js",
+          "size": 24902,
+          "sha256": "b0499acc2f45224f6b7027861d8480d8bf0bf745522bc3601b88e2ceb329f9f2"
+        }
+      ],
+      "size": 24902
+    },
+    {
+      "id": "epo-t-571-1995",
+      "title": "T 571/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950571eu1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-571-1995.js",
+          "size": 16628,
+          "sha256": "3940a42467b02c7bfab13b6b57a7b36675c5fd905970b5ca569f5617569e4ebe"
+        }
+      ],
+      "size": 16628
+    },
+    {
+      "id": "epo-t-589-1995",
+      "title": "T 589/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950589eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-589-1995.js",
+          "size": 26186,
+          "sha256": "6aa82e1d5b5f9509e690527a7acfb417ba1add983912d5859d292ff6f93e2983"
+        }
+      ],
+      "size": 26186
+    },
+    {
+      "id": "epo-t-615-1995",
+      "title": "T 615/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950615eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-615-1995.js",
+          "size": 21892,
+          "sha256": "3c1fa9e7ddf292e161f0ccbee216ab7f5d5f3c11b3329e645b1016ce99945e6e"
+        }
+      ],
+      "size": 21892
+    },
+    {
+      "id": "epo-t-670-1995",
+      "title": "T 670/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950670du1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-670-1995.js",
+          "size": 23548,
+          "sha256": "5e7c25647ee1506a5bd2546fe23102f8cf489bd486c55bb1ee8178146cbca69a"
+        }
+      ],
+      "size": 23548
+    },
+    {
+      "id": "epo-t-706-1995",
+      "title": "T 706/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950706eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-706-1995.js",
+          "size": 30039,
+          "sha256": "ec3884d896b055d8fb1364e63e8553a7891e7882a6392d40f6782aa297fb3f9b"
+        }
+      ],
+      "size": 30039
+    },
+    {
+      "id": "epo-t-719-1995",
+      "title": "T 719/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950719eu1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-719-1995.js",
+          "size": 14862,
+          "sha256": "a24239984573967e13609c8901962d228da8e43c76587d10c7f0bf0e88c1c578"
+        }
+      ],
+      "size": 14862
+    },
+    {
+      "id": "epo-t-727-1995",
+      "title": "T 727/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950727ep1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-727-1995.js",
+          "size": 22767,
+          "sha256": "9fcc6d694193b2fff3f47e1326896997d132087449e90650bc43fdc17ed1cd38"
+        }
+      ],
+      "size": 22767
+    },
+    {
+      "id": "epo-t-736-1995",
+      "title": "T 736/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950736ex1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-736-1995.js",
+          "size": 12408,
+          "sha256": "8b935d9ec3ab3db62eeb2cadc5e93bcf9f8e8103831e2e04fb038dd493751687"
+        }
+      ],
+      "size": 12408
+    },
+    {
+      "id": "epo-t-789-1995",
+      "title": "T 789/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950789du1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-789-1995.js",
+          "size": 32054,
+          "sha256": "6a9c6a735d567f1348d2c8810480e4e4cbe810a00809f7b8f23e6372c1ad1a19"
+        }
+      ],
+      "size": 32054
+    },
+    {
+      "id": "epo-t-795-1995",
+      "title": "T 795/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950795du1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-795-1995.js",
+          "size": 23988,
+          "sha256": "713f8aa7bb3961b5373e91f72766f61a35babe85e82cb8e3e51a245414e31678"
+        }
+      ],
+      "size": 23988
+    },
+    {
+      "id": "epo-t-798-1995",
+      "title": "T 798/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950798eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-798-1995.js",
+          "size": 11473,
+          "sha256": "493b43061b1b4ddb19b7b90f460f3f155a4190227073ec3f01b97be45a38f13d"
+        }
+      ],
+      "size": 11473
+    },
+    {
+      "id": "epo-t-834-1995",
+      "title": "T 834/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950834eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-834-1995.js",
+          "size": 17747,
+          "sha256": "1289d24c20d73c92be1794e8d796b63e900dbbafe48e15cc485286dcf580cf30"
+        }
+      ],
+      "size": 17747
+    },
+    {
+      "id": "epo-t-841-1995",
+      "title": "T 841/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950841eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-841-1995.js",
+          "size": 19915,
+          "sha256": "d5ffbc4e3946bdfe8478521aa66d1654f22ef09f57a049470e56ae58f1af797b"
+        }
+      ],
+      "size": 19915
+    },
+    {
+      "id": "epo-t-850-1995",
+      "title": "T 850/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950850ex1.pdf",
+      "pages": 9,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-850-1995.js",
+          "size": 13971,
+          "sha256": "630eaf4e3a32e2fa85a05dd3c6e6af4c6e99984595390347a07b091d0f1c0ea3"
+        }
+      ],
+      "size": 13971
+    },
+    {
+      "id": "epo-t-870-1995",
+      "title": "T 870/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950870du1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-870-1995.js",
+          "size": 20623,
+          "sha256": "a95662e1e13606aaf33b5a710aa0238ef001e1090c075163a5b78aded3c631bc"
+        }
+      ],
+      "size": 20623
+    },
+    {
+      "id": "epo-t-881-1995",
+      "title": "T 881/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950881du1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-881-1995.js",
+          "size": 28290,
+          "sha256": "8de58862feefb687572c872b43c9fc0445d10f34827a6d076c8015625505e212"
+        }
+      ],
+      "size": 28290
+    },
+    {
+      "id": "epo-t-897-1995",
+      "title": "T 897/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950897eu1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-897-1995.js",
+          "size": 17921,
+          "sha256": "88c04c07e20a75360a8acaf07d39bae01d19b301a9bb9c75526956d84917f20a"
+        }
+      ],
+      "size": 17921
+    },
+    {
+      "id": "epo-t-917-1995",
+      "title": "T 917/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950917du1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-917-1995.js",
+          "size": 33546,
+          "sha256": "4cd229bb3fcdf083e69f0be24161f381a8c2c3c123f15974f2c1f0b3dbda5d6f"
+        }
+      ],
+      "size": 33546
+    },
+    {
+      "id": "epo-t-931-1995",
+      "title": "T 931/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950931ex1.pdf",
+      "pages": 23,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-931-1995.js",
+          "size": 33859,
+          "sha256": "365763a7ef16a30203a4b4c3b556ff939c40732c439cd96032d2290f64129170"
+        }
+      ],
+      "size": 33859
+    },
+    {
+      "id": "epo-t-939-1995",
+      "title": "T 939/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950939ep1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-939-1995.js",
+          "size": 15386,
+          "sha256": "bfa4c5c6f243736e4dc75d83f5bce14ebcce8a199916db6a1167dc9bdfe37250"
+        }
+      ],
+      "size": 15386
+    },
+    {
+      "id": "epo-t-960-1995",
+      "title": "T 960/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t950960eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-960-1995.js",
+          "size": 29443,
+          "sha256": "1f8007707d2973c9bd6971f9ebb889e2e312b8965c7038fdc3467e3542ab8a51"
+        }
+      ],
+      "size": 29443
+    },
+    {
+      "id": "epo-t-1002-1995",
+      "title": "T 1002/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t951002eu1.pdf",
+      "pages": 24,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1002-1995.js",
+          "size": 37913,
+          "sha256": "591dee5841eb02738b232925240a07863579a850b6d92c26217d17ebe7439151"
+        }
+      ],
+      "size": 37913
+    },
+    {
+      "id": "epo-t-1007-1995",
+      "title": "T 1007/95",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t951007ex1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1007-1995.js",
+          "size": 27275,
+          "sha256": "b88fd95c49e06cba6c2815da5a617f30734f7662def250bc6916a1caadc5af23"
+        }
+      ],
+      "size": 27275
+    },
+    {
+      "id": "epo-t-80-1996",
+      "title": "T 80/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960080ep1.pdf",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-80-1996.js",
+          "size": 22902,
+          "sha256": "3af14b837324a35b4340a93080dabb1d42ce397bed163d9243d6d3c48235440f"
+        }
+      ],
+      "size": 22902
+    },
+    {
+      "id": "epo-t-113-1996",
+      "title": "T 113/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960113eu1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-113-1996.js",
+          "size": 28117,
+          "sha256": "59fc98b3793875df625440138a44ba6f5fb6fb4c0322f46e5a8ad4dcea47c031"
+        }
+      ],
+      "size": 28117
+    },
+    {
+      "id": "epo-t-135-1996",
+      "title": "T 135/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960135eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-135-1996.js",
+          "size": 8985,
+          "sha256": "eb411a4e1ddfc651a70bb012523617be579b841fdf0e0c52f603623d380641ae"
+        }
+      ],
+      "size": 8985
+    },
+    {
+      "id": "epo-t-158-1996",
+      "title": "T 158/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960158eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-158-1996.js",
+          "size": 24690,
+          "sha256": "b652fec245afa75abc2b57d3d2f90fd86f611772a8cfc635f2269c1eaf1d65fb"
+        }
+      ],
+      "size": 24690
+    },
+    {
+      "id": "epo-t-161-1996",
+      "title": "T 161/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960161ex1.pdf",
+      "pages": 26,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-161-1996.js",
+          "size": 35778,
+          "sha256": "cd61ab200a8d2599f581902ac4d7305108f3965698b9bfa1c7386bf0060a2265"
+        }
+      ],
+      "size": 35778
+    },
+    {
+      "id": "epo-t-233-1996",
+      "title": "T 233/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960233eu1.pdf",
+      "pages": 28,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-233-1996.js",
+          "size": 40224,
+          "sha256": "66f9100b35ac250cd7814a984271df81ed3490f33fbf489193be26d4d3058e03"
+        }
+      ],
+      "size": 40224
+    },
+    {
+      "id": "epo-t-237-1996",
+      "title": "T 237/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960237eu1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-237-1996.js",
+          "size": 23581,
+          "sha256": "9cccab377ba82095d615dacb3bd07aed2ac092c4f241409fa1722a5e1d56e96c"
+        }
+      ],
+      "size": 23581
+    },
+    {
+      "id": "epo-t-366-1996",
+      "title": "T 366/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960366eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-366-1996.js",
+          "size": 26746,
+          "sha256": "79948e558a04e76806cbda068372b850b80035fe800cfbddb5cf1153f2c4a0c1"
+        }
+      ],
+      "size": 26746
+    },
+    {
+      "id": "epo-t-367-1996",
+      "title": "T 367/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960367eu1.pdf",
+      "pages": 27,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-367-1996.js",
+          "size": 39766,
+          "sha256": "8a1af233bb0969c1b79dd352f22bf47744fc99e5d508b7326d4f09cf98efbc9b"
+        }
+      ],
+      "size": 39766
+    },
+    {
+      "id": "epo-t-382-1996",
+      "title": "T 382/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960382du1.pdf",
+      "pages": 36,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-382-1996.js",
+          "size": 54528,
+          "sha256": "72979bbee8520bcd8719f4aead29fb4baa3df19232770e091c7fa5045999c359"
+        }
+      ],
+      "size": 54528
+    },
+    {
+      "id": "epo-t-443-1996",
+      "title": "T 443/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960443eu1.pdf",
+      "pages": 21,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-443-1996.js",
+          "size": 31107,
+          "sha256": "f7ce85d9e6a1b26a7d50bc8f1b1619e04ae46613affd9f61b4f81b088298a6b6"
+        }
+      ],
+      "size": 31107
+    },
+    {
+      "id": "epo-t-458-1996",
+      "title": "T 458/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960458eu1.pdf",
+      "pages": 34,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-458-1996.js",
+          "size": 47658,
+          "sha256": "f9734feda0bca3be738221b443219122def638cfd3a349d676d1ef59b9ebc1c9"
+        }
+      ],
+      "size": 47658
+    },
+    {
+      "id": "epo-t-521-1996",
+      "title": "T 521/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960521eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-521-1996.js",
+          "size": 22304,
+          "sha256": "41958b013fa10a96e44d43e26f459e96084c6d903015bd542aaf1fdba1960ddc"
+        }
+      ],
+      "size": 22304
+    },
+    {
+      "id": "epo-t-556-1996",
+      "title": "T 556/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960556eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-556-1996.js",
+          "size": 27759,
+          "sha256": "a2ff6a600e0a6aaaf02caa286f9496d6afc1ad964c9989091fc1718ccd6263b6"
+        }
+      ],
+      "size": 27759
+    },
+    {
+      "id": "epo-t-561-1996",
+      "title": "T 561/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960561eu1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-561-1996.js",
+          "size": 21176,
+          "sha256": "ad1379d39bc97f8c77328971822d4864776df4f2f59fef9cebe913d45616fe1f"
+        }
+      ],
+      "size": 21176
+    },
+    {
+      "id": "epo-t-570-1996",
+      "title": "T 570/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960570eu1.pdf",
+      "pages": 12,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-570-1996.js",
+          "size": 17162,
+          "sha256": "aa3419ad259690349ed81ab3bdf84e09838284db597d8f5872f777d01e27a0ea"
+        }
+      ],
+      "size": 17162
+    },
+    {
+      "id": "epo-t-574-1996",
+      "title": "T 574/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960574eu1.pdf",
+      "pages": 49,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-574-1996.js",
+          "size": 62928,
+          "sha256": "b3571d1725f365709b13a3b8444d3971ec62c3bd6e174c186c0416f7f981ba22"
+        }
+      ],
+      "size": 62928
+    },
+    {
+      "id": "epo-t-606-1996",
+      "title": "T 606/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960606eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-606-1996.js",
+          "size": 28162,
+          "sha256": "726458892e5bce6a50b68798a59b7acafc4d75f71c5ce59f83d3e4bbccfdf71c"
+        }
+      ],
+      "size": 28162
+    },
+    {
+      "id": "epo-t-608-1996",
+      "title": "T 608/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960608du1.pdf",
+      "pages": 11,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-608-1996.js",
+          "size": 16102,
+          "sha256": "b841cc43f6852a54b25415e6b61e14b5b26999511ce81619d03ecd13dd3fc962"
+        }
+      ],
+      "size": 16102
+    },
+    {
+      "id": "epo-t-643-1996",
+      "title": "T 643/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960643eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-643-1996.js",
+          "size": 20582,
+          "sha256": "feb5f49ba5b622d124555761c059c4e627feec1118c5943f7bfa11d50ebdc8e7"
+        }
+      ],
+      "size": 20582
+    },
+    {
+      "id": "epo-t-718-1996",
+      "title": "T 718/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960718du1.pdf",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-718-1996.js",
+          "size": 29789,
+          "sha256": "75422506f682cda734ffffd19f031fcc880d2633d6c41a9cc9613c2844f1234c"
+        }
+      ],
+      "size": 29789
+    },
+    {
+      "id": "epo-t-742-1996",
+      "title": "T 742/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960742ex1.pdf",
+      "pages": 6,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-742-1996.js",
+          "size": 8488,
+          "sha256": "0a026d83b9684881b76c5e7b5f6aca131104a79c5faa05288dae458caa1fa664"
+        }
+      ],
+      "size": 8488
+    },
+    {
+      "id": "epo-t-755-1996",
+      "title": "T 755/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960755ex1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-755-1996.js",
+          "size": 25173,
+          "sha256": "8b930e24d43c4577853ec0b64aef789be555f3154726f4c26e524646d0c9752d"
+        }
+      ],
+      "size": 25173
+    },
+    {
+      "id": "epo-t-780-1996",
+      "title": "T 780/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960780eu1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-780-1996.js",
+          "size": 30060,
+          "sha256": "40f49c9e1a3fa1a2652aeac1774e6c49c9528eb7c30282dd19004aa858327672"
+        }
+      ],
+      "size": 30060
+    },
+    {
+      "id": "epo-t-789-1996",
+      "title": "T 789/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960789ep1.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-789-1996.js",
+          "size": 12746,
+          "sha256": "73f65555a973b6309b2926b90ca8a71a937fca267f682ec716d86118a9ebf18a"
+        }
+      ],
+      "size": 12746
+    },
+    {
+      "id": "epo-t-855-1996",
+      "title": "T 855/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960855du1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-855-1996.js",
+          "size": 33455,
+          "sha256": "d191a3d12be162238370a1836104bf82145592db04fd199b88c03de7c7b64e0c"
+        }
+      ],
+      "size": 33455
+    },
+    {
+      "id": "epo-t-863-1996",
+      "title": "T 863/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960863eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-863-1996.js",
+          "size": 22588,
+          "sha256": "8ffa670e1537fb07ab162f3820fbfce99e9d681cd9a83482c00b003e871bbef8"
+        }
+      ],
+      "size": 22588
+    },
+    {
+      "id": "epo-t-868-1996",
+      "title": "T 868/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960868eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-868-1996.js",
+          "size": 28214,
+          "sha256": "1933a5dc3542dadd75f359478dfd0d5a8e3c099e60fe0688ef7d0b7b06ff3fec"
+        }
+      ],
+      "size": 28214
+    },
+    {
+      "id": "epo-t-936-1996",
+      "title": "T 936/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960936eu1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-936-1996.js",
+          "size": 17759,
+          "sha256": "662422e93b16a13a5045726ab138a8e9311d38b909159875ed6fd6f4403956af"
+        }
+      ],
+      "size": 17759
+    },
+    {
+      "id": "epo-t-990-1996",
+      "title": "T 990/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t960990ex1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-990-1996.js",
+          "size": 19978,
+          "sha256": "4f8b8fdda1debd202c3c61fbf9a85d5833ec0cc79c3a48578d9f56fd66ca5c6a"
+        }
+      ],
+      "size": 19978
+    },
+    {
+      "id": "epo-t-1028-1996",
+      "title": "T 1028/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t961028ex1.pdf",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1028-1996.js",
+          "size": 45439,
+          "sha256": "7741314ac8f238c5720f4debd28cccc677cb33cbd44ce0506ec07b6ca93b8e95"
+        }
+      ],
+      "size": 45439
+    },
+    {
+      "id": "epo-t-1054-1996",
+      "title": "T 1054/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t961054ex1.pdf",
+      "pages": 81,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1054-1996.js",
+          "size": 118854,
+          "sha256": "8bcadc113a2e6b0b8e815bd38bce18117a1eefa54e645f7d7b8a22d23bf26573"
+        }
+      ],
+      "size": 118854
+    },
+    {
+      "id": "epo-t-1069-1996",
+      "title": "T 1069/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t961069du1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1069-1996.js",
+          "size": 25379,
+          "sha256": "fe4ad34cce21153b6bbbaf13211a9610a63bbaf66b34148c4481c0b84e639688"
+        }
+      ],
+      "size": 25379
+    },
+    {
+      "id": "epo-t-1105-1996",
+      "title": "T 1105/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t961105ex1.pdf",
+      "pages": 11,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1105-1996.js",
+          "size": 13958,
+          "sha256": "ff1d7510189cff8afaa92812bdea2fdd5c8a4523e42095f7c705851c3f64c3f6"
+        }
+      ],
+      "size": 13958
+    },
+    {
+      "id": "epo-t-1118-1996",
+      "title": "T 1118/96",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t961118eu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1118-1996.js",
+          "size": 10475,
+          "sha256": "93373d93604d5e64264c3aac3cbe0a5ed8ead6708a3416da172836b1e8117d47"
+        }
+      ],
+      "size": 10475
+    },
+    {
+      "id": "epo-t-1-1997",
+      "title": "T 1/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970001eu1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1-1997.js",
+          "size": 32754,
+          "sha256": "e1449ab2cec8b8670f8fb2bd4aa68cb0a8853c8c139672a3da12cabb9eac801f"
+        }
+      ],
+      "size": 32754
+    },
+    {
+      "id": "epo-t-77-1997",
+      "title": "T 77/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970077fu1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-77-1997.js",
+          "size": 32522,
+          "sha256": "1c7a31caa94aa61ad500e91303c3c61e554c975aa236b74fb3209f9c03ca121b"
+        }
+      ],
+      "size": 32522
+    },
+    {
+      "id": "epo-t-103-1997",
+      "title": "T 103/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970103du1.pdf",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-103-1997.js",
+          "size": 40998,
+          "sha256": "5b3b3938459353d36762695ac02fb43e3fc988c9e01bc1a1fa48c9bb5ce968ad"
+        }
+      ],
+      "size": 40998
+    },
+    {
+      "id": "epo-t-142-1997",
+      "title": "T 142/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970142ep1.pdf",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-142-1997.js",
+          "size": 14633,
+          "sha256": "fcb296a5f55e0fc18c5dbfe61ee18ad8dd789e008ffa4d96e2e610f09e2f4e9e"
+        }
+      ],
+      "size": 14633
+    },
+    {
+      "id": "epo-t-167-1997",
+      "title": "T 167/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970167ex1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-167-1997.js",
+          "size": 15178,
+          "sha256": "8d26e7877d2309d7edfc46d5415c666098e5626ddf684597b4b51b038c46c641"
+        }
+      ],
+      "size": 15178
+    },
+    {
+      "id": "epo-t-175-1997",
+      "title": "T 175/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970175du1.pdf",
+      "pages": 19,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-175-1997.js",
+          "size": 27104,
+          "sha256": "fb0a65ffa356f557b672d74be77bdd7c71e532af4134909edf1b6d0435a39a14"
+        }
+      ],
+      "size": 27104
+    },
+    {
+      "id": "epo-t-202-1997",
+      "title": "T 202/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970202du1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-202-1997.js",
+          "size": 29881,
+          "sha256": "143cdaabda626f3a40b482bc5e9629dd328c20bddb41f99dcea3530694d570b9"
+        }
+      ],
+      "size": 29881
+    },
+    {
+      "id": "epo-t-223-1997",
+      "title": "T 223/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970223fu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-223-1997.js",
+          "size": 27175,
+          "sha256": "af18fc3b06635dd794adbb24989d63e2183d84b96a70c9edd79db4b53a445228"
+        }
+      ],
+      "size": 27175
+    },
+    {
+      "id": "epo-t-227-1997",
+      "title": "T 227/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970227ex1.pdf",
+      "pages": 13,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-227-1997.js",
+          "size": 17115,
+          "sha256": "b7d5b7a10b315f22a7c3c8633e88a2dcfd7e83294c019a75faf0395b057ce17a"
+        }
+      ],
+      "size": 17115
+    },
+    {
+      "id": "epo-t-258-1997",
+      "title": "T 258/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970258eu1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-258-1997.js",
+          "size": 13634,
+          "sha256": "9bb81a080e74c1d1b048042209ad3c1ef4ffdd98003ac893200b2f5e30b58508"
+        }
+      ],
+      "size": 13634
+    },
+    {
+      "id": "epo-t-276-1997",
+      "title": "T 276/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970276fu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-276-1997.js",
+          "size": 30169,
+          "sha256": "1d5dbc8d9dd29322395bc667c353ad23ebf08b439654d62c1df586a2be631b78"
+        }
+      ],
+      "size": 30169
+    },
+    {
+      "id": "epo-t-293-1997",
+      "title": "T 293/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970293du1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-293-1997.js",
+          "size": 19609,
+          "sha256": "ebf82b667a8a4f03621ea1bd3182fb2587626f58a4c065b34bc46e0cffcf4127"
+        }
+      ],
+      "size": 19609
+    },
+    {
+      "id": "epo-t-298-1997",
+      "title": "T 298/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970298ex1.pdf",
+      "pages": 37,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-298-1997.js",
+          "size": 59279,
+          "sha256": "1d7f032954342934c328f38dc9228b6c643eb34be9f37616b3a969d178a11917"
+        }
+      ],
+      "size": 59279
+    },
+    {
+      "id": "epo-t-315-1997",
+      "title": "T 315/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970315ex1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-315-1997.js",
+          "size": 25692,
+          "sha256": "c2aee6fbfc068a41425f1d84f57cdc1ea53357ebd6f178cc59673ce4d3a68b99"
+        }
+      ],
+      "size": 25692
+    },
+    {
+      "id": "epo-t-323-1997",
+      "title": "T 323/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970323ex1.pdf",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-323-1997.js",
+          "size": 43953,
+          "sha256": "9f0d53f87b4f7cbd228668e23817c05213f0b6fa0d0e96b8b58b4ed6ca1e2f07"
+        }
+      ],
+      "size": 43953
+    },
+    {
+      "id": "epo-t-339-1997",
+      "title": "T 339/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970339du1.pdf",
+      "pages": 28,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-339-1997.js",
+          "size": 44177,
+          "sha256": "6901853ff9099983e18f3fa2f82c8d0e09fd9d40f19d102ae3df29af8f10d907"
+        }
+      ],
+      "size": 44177
+    },
+    {
+      "id": "epo-t-355-1997",
+      "title": "T 355/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970355eu1.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-355-1997.js",
+          "size": 26265,
+          "sha256": "06befe47b38936baf529d0e819d0533a6ce34b6a8660925b5d1b79dbbba03544"
+        }
+      ],
+      "size": 26265
+    },
+    {
+      "id": "epo-t-382-1997",
+      "title": "T 382/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970382eu1.pdf",
+      "pages": 29,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-382-1997.js",
+          "size": 42018,
+          "sha256": "8a6d3634f473a76cdb8b35d592e497c53aa25e833352ffe13c3056ad656af138"
+        }
+      ],
+      "size": 42018
+    },
+    {
+      "id": "epo-t-385-1997",
+      "title": "T 385/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970385eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-385-1997.js",
+          "size": 27231,
+          "sha256": "21d7ba26f51eecb55f3d7957a2fe7a4bd8e90efe660a265184d57d74bdb224d8"
+        }
+      ],
+      "size": 27231
+    },
+    {
+      "id": "epo-t-400-1997",
+      "title": "T 400/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970400eu1.pdf",
+      "pages": 37,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-400-1997.js",
+          "size": 56629,
+          "sha256": "eaffb2bd46c68e3515b02127176735da01c7b7adbdd89edfe5b19641c3658a1e"
+        }
+      ],
+      "size": 56629
+    },
+    {
+      "id": "epo-t-409-1997",
+      "title": "T 409/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970409du1.pdf",
+      "pages": 35,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-409-1997.js",
+          "size": 43988,
+          "sha256": "8b50cf5563e556494710ef4389ae5a75bb462e40be327910cd85d77e4da726a0"
+        }
+      ],
+      "size": 43988
+    },
+    {
+      "id": "epo-t-450-1997",
+      "title": "T 450/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970450ex1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-450-1997.js",
+          "size": 24671,
+          "sha256": "31a449ef3a4dfa7b379e91b9ffb0118f4dd0b78b477d2c80ad009a494322f218"
+        }
+      ],
+      "size": 24671
+    },
+    {
+      "id": "epo-t-470-1997",
+      "title": "T 470/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970470du1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-470-1997.js",
+          "size": 18562,
+          "sha256": "9baae521352f0b4d2dd9c26cca0ad54e1066c8dddb65021baa87f91631253098"
+        }
+      ],
+      "size": 18562
+    },
+    {
+      "id": "epo-t-517-1997",
+      "title": "T 517/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970517ep1.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-517-1997.js",
+          "size": 18138,
+          "sha256": "ff7bca11df7c66335c5ea4963dccf713660ac34f07fb6c4351eda34d38ce2400"
+        }
+      ],
+      "size": 18138
+    },
+    {
+      "id": "epo-t-541-1997",
+      "title": "T 541/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970541eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-541-1997.js",
+          "size": 29225,
+          "sha256": "53875c7491e00de37d65b87c57d3e470d63aa1285f41afbf2a96b68d4bfbd86d"
+        }
+      ],
+      "size": 29225
+    },
+    {
+      "id": "epo-t-577-1997",
+      "title": "T 577/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970577eu1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-577-1997.js",
+          "size": 23035,
+          "sha256": "5ba223df90756c8e17993b3ba0376ec602796694ab2ab759ab7c3029cd0c6aa2"
+        }
+      ],
+      "size": 23035
+    },
+    {
+      "id": "epo-t-586-1997",
+      "title": "T 586/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970586eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-586-1997.js",
+          "size": 20069,
+          "sha256": "dd14e2eed32bca37861fdc363acdf26661250972395d009a142d882692ae7ec8"
+        }
+      ],
+      "size": 20069
+    },
+    {
+      "id": "epo-t-605-1997",
+      "title": "T 605/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970605eu1.pdf",
+      "pages": 27,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-605-1997.js",
+          "size": 38330,
+          "sha256": "d6dd61f8ea43e39dd099b16f3b55fea287889d70ef8666631cd75cd3a641088c"
+        }
+      ],
+      "size": 38330
+    },
+    {
+      "id": "epo-t-631-1997",
+      "title": "T 631/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970631ex1.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-631-1997.js",
+          "size": 25820,
+          "sha256": "f878503f60a39b09e413a694fc63b31d073dfc3ab75c3bb3fccfabd951041a64"
+        }
+      ],
+      "size": 25820
+    },
+    {
+      "id": "epo-t-633-1997",
+      "title": "T 633/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970633eu1.pdf",
+      "pages": 41,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-633-1997.js",
+          "size": 59830,
+          "sha256": "d146cf06988249c2dd5a876bc25a298855b97ced2f218b6aee105c39f8378a36"
+        }
+      ],
+      "size": 59830
+    },
+    {
+      "id": "epo-t-644-1997",
+      "title": "T 644/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970644eu1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-644-1997.js",
+          "size": 36320,
+          "sha256": "e38f19425eeff429477736a9b7f0a6157dea7b654b7f0cd12ce40951e89e0ac8"
+        }
+      ],
+      "size": 36320
+    },
+    {
+      "id": "epo-t-701-1997",
+      "title": "T 701/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970701eu1.pdf",
+      "pages": 32,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-701-1997.js",
+          "size": 51719,
+          "sha256": "ee7084cfb7776c1a9c56f155de62d67b4bdecdbaed5ed95aa02dab4fb2de05df"
+        }
+      ],
+      "size": 51719
+    },
+    {
+      "id": "epo-t-775-1997",
+      "title": "T 775/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970775eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-775-1997.js",
+          "size": 29076,
+          "sha256": "a34153be597de0573e71cb455c38c1b4108279d0135731e1943b1252a433416d"
+        }
+      ],
+      "size": 29076
+    },
+    {
+      "id": "epo-t-802-1997",
+      "title": "T 802/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970802eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-802-1997.js",
+          "size": 22145,
+          "sha256": "e05905ea47f95fe7c311518bfb1179dce77fb8a376836776be49f49967a7dd28"
+        }
+      ],
+      "size": 22145
+    },
+    {
+      "id": "epo-t-890-1997",
+      "title": "T 890/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970890du1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-890-1997.js",
+          "size": 29851,
+          "sha256": "372ecdf2e93d2ec7f666488f6d1eba8a182ea0be090b0ef854c20bc3bf264d65"
+        }
+      ],
+      "size": 29851
+    },
+    {
+      "id": "epo-t-904-1997",
+      "title": "T 904/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970904eu1.pdf",
+      "pages": 36,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-904-1997.js",
+          "size": 50768,
+          "sha256": "ba2e4d1d75dbb2438d7e7b7c33bf274777e7094618ca1270f42bb0baeeb50976"
+        }
+      ],
+      "size": 50768
+    },
+    {
+      "id": "epo-t-951-1997",
+      "title": "T 951/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970951ex1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-951-1997.js",
+          "size": 20918,
+          "sha256": "dc137a115c721cc71e9f9899d32aa701bfaf8b06238e1dbdb003f67dbd46743e"
+        }
+      ],
+      "size": 20918
+    },
+    {
+      "id": "epo-t-967-1997",
+      "title": "T 967/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970967du1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-967-1997.js",
+          "size": 24713,
+          "sha256": "5a650b22cbf22d4748270af75f409ae37594eff8ae0f95d31c269e2430b35e84"
+        }
+      ],
+      "size": 24713
+    },
+    {
+      "id": "epo-t-994-1997",
+      "title": "T 994/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t970994eu1.pdf",
+      "pages": 34,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-994-1997.js",
+          "size": 46304,
+          "sha256": "0b94bcb8130a405a0f34296db22fc7ca9018192c2eb005f5c4c778bf1750ef1a"
+        }
+      ],
+      "size": 46304
+    },
+    {
+      "id": "epo-t-1009-1997",
+      "title": "T 1009/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971009eu1.pdf",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1009-1997.js",
+          "size": 47844,
+          "sha256": "212d41200596554d195ce8be5a5a2e67f3d4d5ed97d22c97f6012896792d8470"
+        }
+      ],
+      "size": 47844
+    },
+    {
+      "id": "epo-t-1046-1997",
+      "title": "T 1046/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971046eu1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1046-1997.js",
+          "size": 14892,
+          "sha256": "b9b0cb89edb2a1e5de8d5cf0fe3122c2a3d1c4267b45878c49c84cb95f4f4f93"
+        }
+      ],
+      "size": 14892
+    },
+    {
+      "id": "epo-t-1129-1997",
+      "title": "T 1129/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971129ep1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1129-1997.js",
+          "size": 28457,
+          "sha256": "63709348de9aa1356a76e495139172b18ba9ec0d5327ea4310ae02214aa1bdb3"
+        }
+      ],
+      "size": 28457
+    },
+    {
+      "id": "epo-t-1137-1997",
+      "title": "T 1137/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971137eu1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1137-1997.js",
+          "size": 31678,
+          "sha256": "59d347772a3c348950925362bccde6ddae3833ceab7051fc3466cf5725cbcfb1"
+        }
+      ],
+      "size": 31678
+    },
+    {
+      "id": "epo-t-1149-1997",
+      "title": "T 1149/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971149ex1.pdf",
+      "pages": 43,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1149-1997.js",
+          "size": 60441,
+          "sha256": "bacde2106325a3e6ed9dcdb12985566b4b7d6b8b6829d8bf2e138a5bbec27c43"
+        }
+      ],
+      "size": 60441
+    },
+    {
+      "id": "epo-t-1165-1997",
+      "title": "T 1165/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971165eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1165-1997.js",
+          "size": 23163,
+          "sha256": "ffd56c2de6615039f26e12fa50eb10c0e8f177e00c73a3c2129a5d22f848c4e3"
+        }
+      ],
+      "size": 23163
+    },
+    {
+      "id": "epo-t-1173-1997",
+      "title": "T 1173/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971173ex1.pdf",
+      "pages": 32,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1173-1997.js",
+          "size": 47711,
+          "sha256": "c73a1293c200ba1831f85b25b2c5092e32daef8375c0d1f80368cbed47132d97"
+        }
+      ],
+      "size": 47711
+    },
+    {
+      "id": "epo-t-1177-1997",
+      "title": "T 1177/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971177eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1177-1997.js",
+          "size": 29464,
+          "sha256": "565027bd5183b44f68ec4c47cbd76f704c3995af6e26ea3f53718c93b416d472"
+        }
+      ],
+      "size": 29464
+    },
+    {
+      "id": "epo-t-1194-1997",
+      "title": "T 1194/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971194ex1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1194-1997.js",
+          "size": 37645,
+          "sha256": "9ccd7d05b2e913ab2921fa5cc791aa44af0cf3d56f8d4c5e0f485644f1246a9d"
+        }
+      ],
+      "size": 37645
+    },
+    {
+      "id": "epo-t-1198-1997",
+      "title": "T 1198/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971198eu1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1198-1997.js",
+          "size": 23341,
+          "sha256": "1c359812f75aece987b2d157856a7d2e3120f1e77e569d3a5ad73c475d69bbc3"
+        }
+      ],
+      "size": 23341
+    },
+    {
+      "id": "epo-t-1212-1997",
+      "title": "T 1212/97",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t971212eu1.pdf",
+      "pages": 54,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1212-1997.js",
+          "size": 78101,
+          "sha256": "e62a37993551356718da004fc3385136f00fd73eb8c1dd92e9af7516eec17cf8"
+        }
+      ],
+      "size": 78101
+    },
+    {
+      "id": "epo-t-4-1998",
+      "title": "T 4/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980004ex1.pdf",
+      "pages": 29,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-4-1998.js",
+          "size": 47285,
+          "sha256": "2ccd1d88512ec917744b20b9417e60277066f3036cd5e57d1583087a58073a65"
+        }
+      ],
+      "size": 47285
+    },
+    {
+      "id": "epo-t-91-1998",
+      "title": "T 91/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980091eu1.pdf",
+      "pages": 30,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-91-1998.js",
+          "size": 44204,
+          "sha256": "49c7a0cf2253e3e90c356d8919de28f6c466850acade1040f94058dcfd64dc05"
+        }
+      ],
+      "size": 44204
+    },
+    {
+      "id": "epo-t-97-1998",
+      "title": "T 97/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980097ex1.pdf",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-97-1998.js",
+          "size": 52126,
+          "sha256": "f6a6459bf311a3061c2c89af516a59aebc5a6b40d8514d16ee100663077af0e5"
+        }
+      ],
+      "size": 52126
+    },
+    {
+      "id": "epo-t-111-1998",
+      "title": "T 111/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980111eu1.pdf",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-111-1998.js",
+          "size": 37363,
+          "sha256": "7c69f17f7d66c1d6c080c9628a12f42b94237649fddf614d387db4aa04aab6a1"
+        }
+      ],
+      "size": 37363
+    },
+    {
+      "id": "epo-t-128-1998",
+      "title": "T 128/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980128eu1.pdf",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-128-1998.js",
+          "size": 42709,
+          "sha256": "c7166be0c198e295d13ffed332ac4cc3206bc49471b16f87ebce6f91b04c3eb1"
+        }
+      ],
+      "size": 42709
+    },
+    {
+      "id": "epo-t-226-1998",
+      "title": "T 226/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980226ep1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-226-1998.js",
+          "size": 32565,
+          "sha256": "6aece9ad8ccf49b3e32f339ed9c647494c6c865214206274641e9969e2ce5018"
+        }
+      ],
+      "size": 32565
+    },
+    {
+      "id": "epo-t-247-1998",
+      "title": "T 247/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980247du1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-247-1998.js",
+          "size": 32270,
+          "sha256": "e162984de1c7eb8e1ee47ad23027956432b653ee31a5fafb6b181dfceb1bae5f"
+        }
+      ],
+      "size": 32270
+    },
+    {
+      "id": "epo-t-351-1998",
+      "title": "T 351/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980351eu1.pdf",
+      "pages": 91,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-351-1998.js",
+          "size": 129757,
+          "sha256": "5dd7894dd1fe3bae7a07e9f5c23c8e902be997f4641d5e6da559de64bea01679"
+        }
+      ],
+      "size": 129757
+    },
+    {
+      "id": "epo-t-428-1998",
+      "title": "T 428/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980428ep1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-428-1998.js",
+          "size": 28796,
+          "sha256": "bb684acb8389f98afab3701e155836a7cd69ede8baea4f500d06c76911d15ca3"
+        }
+      ],
+      "size": 28796
+    },
+    {
+      "id": "epo-t-442-1998",
+      "title": "T 442/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980442eu1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-442-1998.js",
+          "size": 22708,
+          "sha256": "28c7e37dae1d47e54c1b4a7e80921de3329f67855103792e5aed77ec988f57c5"
+        }
+      ],
+      "size": 22708
+    },
+    {
+      "id": "epo-t-454-1998",
+      "title": "T 454/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980454du1.pdf",
+      "pages": 6,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-454-1998.js",
+          "size": 7230,
+          "sha256": "e6fba0c3df866f36783913797ed669f5fc5319500634ff463f8cda30cebc1694"
+        }
+      ],
+      "size": 7230
+    },
+    {
+      "id": "epo-t-473-1998",
+      "title": "T 473/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980473ex1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-473-1998.js",
+          "size": 34779,
+          "sha256": "b568f3349f329450158383fc655a1a74d58c664d20097edbe85946eaf8dfc8ed"
+        }
+      ],
+      "size": 34779
+    },
+    {
+      "id": "epo-t-517-1998",
+      "title": "T 517/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980517eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-517-1998.js",
+          "size": 23628,
+          "sha256": "4d2f4e4248f80d1df6edb747568aac6b8450464709b1ccfdee759aeb30c29de4"
+        }
+      ],
+      "size": 23628
+    },
+    {
+      "id": "epo-t-587-1998",
+      "title": "T 587/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980587ex1.pdf",
+      "pages": 14,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-587-1998.js",
+          "size": 19626,
+          "sha256": "f9136623309487134130c2544480e45f16566d2c7026d27d725437f58b401e5e"
+        }
+      ],
+      "size": 19626
+    },
+    {
+      "id": "epo-t-598-1998",
+      "title": "T 598/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980598du1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-598-1998.js",
+          "size": 34792,
+          "sha256": "226b01f7d18a51f276d7ce7bcf84e25da6af1f8c9e6e4915f8eb1a8172439d4f"
+        }
+      ],
+      "size": 34792
+    },
+    {
+      "id": "epo-t-656-1998",
+      "title": "T 656/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980656ex1.pdf",
+      "pages": 29,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-656-1998.js",
+          "size": 37294,
+          "sha256": "0d4668db833ca10c7174b6c312c7996e8fb13e607604b89fef77b000cf56855e"
+        }
+      ],
+      "size": 37294
+    },
+    {
+      "id": "epo-t-685-1998",
+      "title": "T 685/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980685ex1.pdf",
+      "pages": 15,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-685-1998.js",
+          "size": 23362,
+          "sha256": "3b0171ea0109bb9a00479cec10e05733d4993f13b40b7a10f54eda3e4dcd8aa6"
+        }
+      ],
+      "size": 23362
+    },
+    {
+      "id": "epo-t-690-1998",
+      "title": "T 690/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980690du1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-690-1998.js",
+          "size": 8774,
+          "sha256": "0c576b54987bb77036205abd76ffce0696de627987743dae7e5b47a718179d28"
+        }
+      ],
+      "size": 8774
+    },
+    {
+      "id": "epo-t-693-1998",
+      "title": "T 693/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980693eu1.pdf",
+      "pages": 16,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-693-1998.js",
+          "size": 23133,
+          "sha256": "6d758a462aab7e6d42b054117b17690e5a8dadcace0e5749ca060d78f3fc7607"
+        }
+      ],
+      "size": 23133
+    },
+    {
+      "id": "epo-t-713-1998",
+      "title": "T 713/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980713eu1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-713-1998.js",
+          "size": 23429,
+          "sha256": "69e3e5c69a1b61fc20afd478e4f31871bbaf39658d78c3e7e6eccd53c005b719"
+        }
+      ],
+      "size": 23429
+    },
+    {
+      "id": "epo-t-718-1998",
+      "title": "T 718/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980718eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-718-1998.js",
+          "size": 26535,
+          "sha256": "d6259aae364b6827cf38d531a150eadc0202777c46ec220990c8caf23f72db99"
+        }
+      ],
+      "size": 26535
+    },
+    {
+      "id": "epo-t-728-1998",
+      "title": "T 728/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980728ex1.pdf",
+      "pages": 27,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-728-1998.js",
+          "size": 42844,
+          "sha256": "d805343f7136cdc781249620053705b29e76c68bce93aa023e0646217404ff0e"
+        }
+      ],
+      "size": 42844
+    },
+    {
+      "id": "epo-t-733-1998",
+      "title": "T 733/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980733eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-733-1998.js",
+          "size": 26454,
+          "sha256": "5aaf7b00f85c04151f8783eb3eeec77dcc17e9699fe46327315fd9e8995ff1a4"
+        }
+      ],
+      "size": 26454
+    },
+    {
+      "id": "epo-t-777-1998",
+      "title": "T 777/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980777ep1.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-777-1998.js",
+          "size": 22592,
+          "sha256": "7135bf91ffd754936d5f78b02647d3bde4ddc316de5bb4f28ca068fb652a5dd8"
+        }
+      ],
+      "size": 22592
+    },
+    {
+      "id": "epo-t-807-1998",
+      "title": "T 807/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980807du1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-807-1998.js",
+          "size": 30422,
+          "sha256": "99772ec3ec3e96457b7062d843a82dfc4f97597b4bd1ed0817d177578b92e4b7"
+        }
+      ],
+      "size": 30422
+    },
+    {
+      "id": "epo-t-820-1998",
+      "title": "T 820/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980820du1.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-820-1998.js",
+          "size": 32551,
+          "sha256": "8a769b619e286374cd5d6dba31225b2a4b407b4adb749d23f90a71324e8c6acf"
+        }
+      ],
+      "size": 32551
+    },
+    {
+      "id": "epo-t-852-1998",
+      "title": "T 852/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980852du1.pdf",
+      "pages": 20,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-852-1998.js",
+          "size": 33473,
+          "sha256": "a79f82ebf2726cead42a5aac262a9f7debe710292949c87f30cb1362fddb73f8"
+        }
+      ],
+      "size": 33473
+    },
+    {
+      "id": "epo-t-862-1998",
+      "title": "T 862/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980862eu1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-862-1998.js",
+          "size": 17707,
+          "sha256": "bdb2013769db40527dd634319e72b847f497a72f104f8d1709a916256213e981"
+        }
+      ],
+      "size": 17707
+    },
+    {
+      "id": "epo-t-875-1998",
+      "title": "T 875/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980875eu1.pdf",
+      "pages": 24,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-875-1998.js",
+          "size": 35138,
+          "sha256": "579531b83790a41c0a509876b177f4a0921e528ca32c3c78f16339b241b8a441"
+        }
+      ],
+      "size": 35138
+    },
+    {
+      "id": "epo-t-928-1998",
+      "title": "T 928/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980928eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-928-1998.js",
+          "size": 28060,
+          "sha256": "88100b34680067d2df2d09c5e938b2e36bfdbb0cc9f2908cf3bb7aad20f16ff5"
+        }
+      ],
+      "size": 28060
+    },
+    {
+      "id": "epo-t-954-1998",
+      "title": "T 954/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980954du1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-954-1998.js",
+          "size": 27554,
+          "sha256": "8f3ba7fcfcb0529c002b8486ab88c298813d1500bee2761314da3241caa86ef6"
+        }
+      ],
+      "size": 27554
+    },
+    {
+      "id": "epo-t-962-1998",
+      "title": "T 962/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t980962eu1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-962-1998.js",
+          "size": 17087,
+          "sha256": "51fed6069d6514a16a896c52ecc790afc6a4f0a2cbe79d021b6623ce2ff33f4f"
+        }
+      ],
+      "size": 17087
+    },
+    {
+      "id": "epo-t-1017-1998",
+      "title": "T 1017/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981017du1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1017-1998.js",
+          "size": 33387,
+          "sha256": "a4dbbaf4a174219e8fd25c8fb35a005ae16cf811f94fbf118267fd9137ea6c42"
+        }
+      ],
+      "size": 33387
+    },
+    {
+      "id": "epo-t-1020-1998",
+      "title": "T 1020/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981020ep1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1020-1998.js",
+          "size": 24764,
+          "sha256": "71ee5fdce3f6b4ac5d98f2679401f0a9c2b2f287e7b9903a92354ea045562728"
+        }
+      ],
+      "size": 24764
+    },
+    {
+      "id": "epo-t-1026-1998",
+      "title": "T 1026/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981026ep1.pdf",
+      "pages": 13,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1026-1998.js",
+          "size": 22039,
+          "sha256": "2984571cd6928c74a5f8ee62f012a86f4a6741559f55a3ed75c4cb542dae2708"
+        }
+      ],
+      "size": 22039
+    },
+    {
+      "id": "epo-t-1056-1998",
+      "title": "T 1056/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981056du1.pdf",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1056-1998.js",
+          "size": 9385,
+          "sha256": "eeb85ebbb9561c429ab95ad352b0ce72a532ed75efd0e8fa51b76cb39207ca57"
+        }
+      ],
+      "size": 9385
+    },
+    {
+      "id": "epo-t-1059-1998",
+      "title": "T 1059/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981059eu1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1059-1998.js",
+          "size": 28499,
+          "sha256": "6556daf318b4357adb3dfd64d509f2fffcc645aff4dbdf54d02ef5e77b591777"
+        }
+      ],
+      "size": 28499
+    },
+    {
+      "id": "epo-t-1073-1998",
+      "title": "T 1073/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981073eu1.pdf",
+      "pages": 28,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1073-1998.js",
+          "size": 42691,
+          "sha256": "09f774e6d30a360e2db4d0a915ca8239dd8c5c6375b4a8d9b1de515d8d357411"
+        }
+      ],
+      "size": 42691
+    },
+    {
+      "id": "epo-t-1087-1998",
+      "title": "T 1087/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981087du1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1087-1998.js",
+          "size": 11395,
+          "sha256": "a9b52dd0589392a8abb2baecdb968f5b7bf182040a6c11b9899886fbde96cbaa"
+        }
+      ],
+      "size": 11395
+    },
+    {
+      "id": "epo-t-1089-1998",
+      "title": "T 1089/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981089fu1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1089-1998.js",
+          "size": 11115,
+          "sha256": "713a80bf7fe5c8604df496624628bb3c21387d85378ce1b228f948e6990bcf28"
+        }
+      ],
+      "size": 11115
+    },
+    {
+      "id": "epo-t-1105-1998",
+      "title": "T 1105/98",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t981105du1.pdf",
+      "pages": 27,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1105-1998.js",
+          "size": 37267,
+          "sha256": "6be1b389b37ca97ab3af8b8f6818ab1fa716c60d2d5b0144a2214ea359a9951b"
+        }
+      ],
+      "size": 37267
+    },
+    {
+      "id": "epo-t-35-1999",
+      "title": "T 35/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990035ex1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-35-1999.js",
+          "size": 17807,
+          "sha256": "ed937ff1608903e2fafe1de8bbe4867bb1ed726326ff89ae06ec6da5956e095a"
+        }
+      ],
+      "size": 17807
+    },
+    {
+      "id": "epo-t-49-1999",
+      "title": "T 49/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990049eu1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-49-1999.js",
+          "size": 23371,
+          "sha256": "e3fc5f0886fef1096d11ead4422a26795d14b972e77e3c4dc4c420587a5be0ec"
+        }
+      ],
+      "size": 23371
+    },
+    {
+      "id": "epo-t-79-1999",
+      "title": "T 79/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990079eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-79-1999.js",
+          "size": 30991,
+          "sha256": "d0f59e14d829f48c6ddc73fce5330431662d24c5ed48263fb39fe4c1cc2b0c44"
+        }
+      ],
+      "size": 30991
+    },
+    {
+      "id": "epo-t-101-1999",
+      "title": "T 101/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990101du1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-101-1999.js",
+          "size": 24048,
+          "sha256": "6f364f74921a983606a64d8f348decd1d99b7996a5a33031a6d3399396280a6b"
+        }
+      ],
+      "size": 24048
+    },
+    {
+      "id": "epo-t-151-1999",
+      "title": "T 151/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990151eu1.pdf",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-151-1999.js",
+          "size": 33017,
+          "sha256": "f3501107c60c4e4cb1306dc080c87dc081ffb83f7fdfb06272bf6629d365bc89"
+        }
+      ],
+      "size": 33017
+    },
+    {
+      "id": "epo-t-172-1999",
+      "title": "T 172/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990172eu1.pdf",
+      "pages": 31,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-172-1999.js",
+          "size": 50223,
+          "sha256": "c3d3baa95de7cf7b801926e75eed2a9b8283908b17d9c13b17f05d1fabffcce0"
+        }
+      ],
+      "size": 50223
+    },
+    {
+      "id": "epo-t-190-1999",
+      "title": "T 190/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990190eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-190-1999.js",
+          "size": 31495,
+          "sha256": "4830a735f2de3951d7157443111f64f7b8b85c4c8e27679376321446c90e6003"
+        }
+      ],
+      "size": 31495
+    },
+    {
+      "id": "epo-t-231-1999",
+      "title": "T 231/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990231du1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-231-1999.js",
+          "size": 26939,
+          "sha256": "48ec20d4d0a4160bc69d36d652468facc4ce1a786ad043695d460797a84a8d78"
+        }
+      ],
+      "size": 26939
+    },
+    {
+      "id": "epo-t-241-1999",
+      "title": "T 241/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990241du1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-241-1999.js",
+          "size": 22326,
+          "sha256": "a3ada058f8f5ae4d60298321712162dde70f9e92bc25d56ebe61bc369e88b816"
+        }
+      ],
+      "size": 22326
+    },
+    {
+      "id": "epo-t-276-1999",
+      "title": "T 276/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990276eu1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-276-1999.js",
+          "size": 35907,
+          "sha256": "36c26a061325225e7c7b32ab3088c89081bce400b9a4279ba39ae0e5c5510ff2"
+        }
+      ],
+      "size": 35907
+    },
+    {
+      "id": "epo-t-314-1999",
+      "title": "T 314/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990314eu1.pdf",
+      "pages": 57,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-314-1999.js",
+          "size": 77944,
+          "sha256": "a4376c18e26538c075464f50592bd4e4969578b35513be4c6d7e32aeec16b9b9"
+        }
+      ],
+      "size": 77944
+    },
+    {
+      "id": "epo-t-329-1999",
+      "title": "T 329/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990329eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-329-1999.js",
+          "size": 20140,
+          "sha256": "d654170d4fa678933c270733b89c741ec9894580f3e5c321d436a053a04d11e9"
+        }
+      ],
+      "size": 20140
+    },
+    {
+      "id": "epo-t-410-1999",
+      "title": "T 410/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990410eu1.pdf",
+      "pages": 25,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-410-1999.js",
+          "size": 35508,
+          "sha256": "182fd67709b420c679e4c82412a68ddbd01fb7d2d27e3201ac8d0a49a6882234"
+        }
+      ],
+      "size": 35508
+    },
+    {
+      "id": "epo-t-438-1999",
+      "title": "T 438/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990438eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-438-1999.js",
+          "size": 25269,
+          "sha256": "f311e2d7418f6db0fb7b43969c83656cfd4960d4362644378e7658ab136f4483"
+        }
+      ],
+      "size": 25269
+    },
+    {
+      "id": "epo-t-451-1999",
+      "title": "T 451/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990451ex1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-451-1999.js",
+          "size": 37488,
+          "sha256": "e077ed0c7347924f935f010489f78b218203ffbdf4d4e7e8661dedb0fbe4b490"
+        }
+      ],
+      "size": 37488
+    },
+    {
+      "id": "epo-t-481-1999",
+      "title": "T 481/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990481eu1.pdf",
+      "pages": 35,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-481-1999.js",
+          "size": 50660,
+          "sha256": "a6d490822d8ab6f60270830c1e47e9cf7beab7a47226bf3e1655474e0c40475a"
+        }
+      ],
+      "size": 50660
+    },
+    {
+      "id": "epo-t-491-1999",
+      "title": "T 491/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990491fu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-491-1999.js",
+          "size": 33496,
+          "sha256": "4a06155a1e9dd5083e681089d6549d5e8605f6442c3c8760b38e0b7804c48679"
+        }
+      ],
+      "size": 33496
+    },
+    {
+      "id": "epo-t-507-1999",
+      "title": "T 507/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990507ep2.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-507-1999.js",
+          "size": 52089,
+          "sha256": "93ef62fd37d8b466f61ee3470e0d2c1377a933dc0e28db92a2e93ba953044df3"
+        }
+      ],
+      "size": 52089
+    },
+    {
+      "id": "epo-t-525-1999",
+      "title": "T 525/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990525ex1.pdf",
+      "pages": 28,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-525-1999.js",
+          "size": 43432,
+          "sha256": "1a5f727556142fc8ae152b4bbc2a25a873fca7da35037e3f70de9e7e1ae2a137"
+        }
+      ],
+      "size": 43432
+    },
+    {
+      "id": "epo-t-553-1999",
+      "title": "T 553/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990553eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-553-1999.js",
+          "size": 26250,
+          "sha256": "b790509916e09892624c5c70f2b57f8f3010901a1efa407cf9152f2c1f44bc33"
+        }
+      ],
+      "size": 26250
+    },
+    {
+      "id": "epo-t-588-1999",
+      "title": "T 588/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990588eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-588-1999.js",
+          "size": 26850,
+          "sha256": "992ac9b1443838cbac8a5bca023875fcb782df81d97b76823509937fa2ab53b4"
+        }
+      ],
+      "size": 26850
+    },
+    {
+      "id": "epo-t-592-1999",
+      "title": "T 592/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990592eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-592-1999.js",
+          "size": 27841,
+          "sha256": "7a7c2df94f10f3f5368c1ee23086d96246d475f99049c81cb733f5327a0073bc"
+        }
+      ],
+      "size": 27841
+    },
+    {
+      "id": "epo-t-609-1999",
+      "title": "T 609/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990609eu1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-609-1999.js",
+          "size": 24701,
+          "sha256": "5e4ca876a59501f51a5a35b5edfbd1be0b749315a5b7074871a2c4ad574a786c"
+        }
+      ],
+      "size": 24701
+    },
+    {
+      "id": "epo-t-663-1999",
+      "title": "T 663/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990663du1.pdf",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-663-1999.js",
+          "size": 9657,
+          "sha256": "141b4ffaa92d867238d6ae1c005d63f1299507ae81763c9d0dd7b69d5f8f8d1f"
+        }
+      ],
+      "size": 9657
+    },
+    {
+      "id": "epo-t-664-1999",
+      "title": "T 664/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990664fu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-664-1999.js",
+          "size": 26589,
+          "sha256": "9d2c21b207342137e1c5980241529cf3a6003fd12b45a6de9328bf2c7e81b21c"
+        }
+      ],
+      "size": 26589
+    },
+    {
+      "id": "epo-t-702-1999",
+      "title": "T 702/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990702eu1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-702-1999.js",
+          "size": 33621,
+          "sha256": "3625cf6641390de8a35ded222e3381858e704c45236929232ef71df7050439c9"
+        }
+      ],
+      "size": 33621
+    },
+    {
+      "id": "epo-t-711-1999",
+      "title": "T 711/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990711ep1.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-711-1999.js",
+          "size": 21791,
+          "sha256": "cf7e83d1b457fd59cbc599c1d72cbae3b0d6ae1454365ba10ab3f999f53bd6bc"
+        }
+      ],
+      "size": 21791
+    },
+    {
+      "id": "epo-t-724-1999",
+      "title": "T 724/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990724eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-724-1999.js",
+          "size": 29796,
+          "sha256": "6bad3d5f67b7fed0d8e8f08c6144a3070e647b0902b7f43a2222043a7c607250"
+        }
+      ],
+      "size": 29796
+    },
+    {
+      "id": "epo-t-744-1999",
+      "title": "T 744/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990744eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-744-1999.js",
+          "size": 31158,
+          "sha256": "28502db24f3e5b089377508ef1b950a4337ef8a7c140867baf6f2ed40560d6a0"
+        }
+      ],
+      "size": 31158
+    },
+    {
+      "id": "epo-t-785-1999",
+      "title": "T 785/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990785eu1.pdf",
+      "pages": 13,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-785-1999.js",
+          "size": 14821,
+          "sha256": "770a51d218b64a6475187cda4b5ddfc57fc7d065117945734b6696a426e00cb7"
+        }
+      ],
+      "size": 14821
+    },
+    {
+      "id": "epo-t-809-1999",
+      "title": "T 809/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990809eu1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-809-1999.js",
+          "size": 27682,
+          "sha256": "ba6d3cd6f25de73fc14b0246ba41005c1271baaedbc9847f94f7c9511268c8f7"
+        }
+      ],
+      "size": 27682
+    },
+    {
+      "id": "epo-t-907-1999",
+      "title": "T 907/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990907eu1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-907-1999.js",
+          "size": 11283,
+          "sha256": "eecbb2893941853661a984d08976d437c123c4fc7de80e5add6c45fe6d5cb758"
+        }
+      ],
+      "size": 11283
+    },
+    {
+      "id": "epo-t-964-1999",
+      "title": "T 964/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990964ex1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-964-1999.js",
+          "size": 31794,
+          "sha256": "a18094b98138d51e2611d5c32f7738c8c0350f26d59df7a521146dc9279577ec"
+        }
+      ],
+      "size": 31794
+    },
+    {
+      "id": "epo-t-966-1999",
+      "title": "T 966/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990966eu1.pdf",
+      "pages": 28,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-966-1999.js",
+          "size": 42120,
+          "sha256": "9a4cafddd3887932ae8f28c8c077ad64b6d774ba95fd2cedabb35f200198a638"
+        }
+      ],
+      "size": 42120
+    },
+    {
+      "id": "epo-t-998-1999",
+      "title": "T 998/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t990998ep1.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-998-1999.js",
+          "size": 18177,
+          "sha256": "ce16633da49fdca4afa15b9018557f7579eaf2f452bc5e016032e28de3384fb3"
+        }
+      ],
+      "size": 18177
+    },
+    {
+      "id": "epo-t-1022-1999",
+      "title": "T 1022/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t991022fu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1022-1999.js",
+          "size": 26414,
+          "sha256": "f4e100c3a544a001c6bd0946f95541bb462690a9b0f6304e653f1c3ab3339fab"
+        }
+      ],
+      "size": 26414
+    },
+    {
+      "id": "epo-t-1029-1999",
+      "title": "T 1029/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t991029eu1.pdf",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1029-1999.js",
+          "size": 32201,
+          "sha256": "e2cd5322fb6d374765eb9b333c547ec8dd12cd155a1cf20e4380939d4bff9b7f"
+        }
+      ],
+      "size": 32201
+    },
+    {
+      "id": "epo-t-1065-1999",
+      "title": "T 1065/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t991065eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1065-1999.js",
+          "size": 28053,
+          "sha256": "7c748748de99121efac62ae7f531a033e9366ba410051d4b0fc58bfb65b90309"
+        }
+      ],
+      "size": 28053
+    },
+    {
+      "id": "epo-t-1080-1999",
+      "title": "T 1080/99",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t991080ex1.pdf",
+      "pages": 30,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1080-1999.js",
+          "size": 47038,
+          "sha256": "d6ca025da61bbf0e130cb75492946cac3d63cdff5b8bc8e4a487382fec6580e5"
+        }
+      ],
+      "size": 47038
+    },
+    {
+      "id": "epo-t-4-2000",
+      "title": "T 4/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000004eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-4-2000.js",
+          "size": 23049,
+          "sha256": "2b7872fe0758ef48a4ee3831a34b01c18f5e8cbf7a165087fc52d6d7cce8e089"
+        }
+      ],
+      "size": 23049
+    },
+    {
+      "id": "epo-t-9-2000",
+      "title": "T 9/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000009ep1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-9-2000.js",
+          "size": 33734,
+          "sha256": "013b7bb5c99142e896fdb4742c72385e95ad1e12bef90dd112da0e189fac2acf"
+        }
+      ],
+      "size": 33734
+    },
+    {
+      "id": "epo-t-112-2000",
+      "title": "T 112/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000112eu1.pdf",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-112-2000.js",
+          "size": 33546,
+          "sha256": "d3cbef842e1bad314effefc315136c417597f6a34a44086cbd3b67de12327c1c"
+        }
+      ],
+      "size": 33546
+    },
+    {
+      "id": "epo-t-113-2000",
+      "title": "T 113/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000113du1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-113-2000.js",
+          "size": 21377,
+          "sha256": "8f719bfbe3a05010469ba2aef6a754a0fd5c3021ef858b23574a24283006f84b"
+        }
+      ],
+      "size": 21377
+    },
+    {
+      "id": "epo-t-118-2000",
+      "title": "T 118/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000118eu1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-118-2000.js",
+          "size": 33294,
+          "sha256": "52d83ac44f3083f636310182b0f352857ce4fef95c6f81ceaa9ee0d88adda1e8"
+        }
+      ],
+      "size": 33294
+    },
+    {
+      "id": "epo-t-134-2000",
+      "title": "T 134/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000134eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-134-2000.js",
+          "size": 26269,
+          "sha256": "e32ccb20a9c137584d7560f9d82894e86d29760b1943bed6931515e776c9f434"
+        }
+      ],
+      "size": 26269
+    },
+    {
+      "id": "epo-t-244-2000",
+      "title": "T 244/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000244eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-244-2000.js",
+          "size": 22619,
+          "sha256": "bc48d05a0cb1a051916e188e90bc9eb671e9e255c3979ba27af35ce50e8391b8"
+        }
+      ],
+      "size": 22619
+    },
+    {
+      "id": "epo-t-278-2000",
+      "title": "T 278/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000278ex1.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-278-2000.js",
+          "size": 19643,
+          "sha256": "917104e15340734c289eaab3edb9ea6e8032d9efafe33e690bbcf412a11b9a95"
+        }
+      ],
+      "size": 19643
+    },
+    {
+      "id": "epo-t-349-2000",
+      "title": "T 349/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000349du1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-349-2000.js",
+          "size": 24125,
+          "sha256": "3a3922f6d6fb9f1ff7d2708265eec96c21a10c74b1545f5d783a0f0f4114836e"
+        }
+      ],
+      "size": 24125
+    },
+    {
+      "id": "epo-t-397-2000",
+      "title": "T 397/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000397du1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-397-2000.js",
+          "size": 30918,
+          "sha256": "cb91a1f9948b9578f1b5f100a1895bd9a9f69ffe39f6d177e2c62e8836e4934d"
+        }
+      ],
+      "size": 30918
+    },
+    {
+      "id": "epo-t-446-2000",
+      "title": "T 446/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000446eu1.pdf",
+      "pages": 47,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-446-2000.js",
+          "size": 72509,
+          "sha256": "d70a5cc402f3c3df69a3b9611668707176311fabac98ff41aecfb3df92e1f25c"
+        }
+      ],
+      "size": 72509
+    },
+    {
+      "id": "epo-t-447-2000",
+      "title": "T 447/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000447eu1.pdf",
+      "pages": 10,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-447-2000.js",
+          "size": 14466,
+          "sha256": "542dc75da7f016b9a1ad5aacb19895c9d5d8c1d317b263a37c6fd0c704a26caf"
+        }
+      ],
+      "size": 14466
+    },
+    {
+      "id": "epo-t-448-2000",
+      "title": "T 448/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000448eu1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-448-2000.js",
+          "size": 14157,
+          "sha256": "77770eb2057f353c158feea5b564ffba2ef86b412aa169c17dc93a15faee5398"
+        }
+      ],
+      "size": 14157
+    },
+    {
+      "id": "epo-t-500-2000",
+      "title": "T 500/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000500eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-500-2000.js",
+          "size": 30437,
+          "sha256": "eda3ee78b40bc69aff58c0d4def94a80e60ffe5fbd07fd3cfb5de3a63a8e24d0"
+        }
+      ],
+      "size": 30437
+    },
+    {
+      "id": "epo-t-555-2000",
+      "title": "T 555/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000555eu1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-555-2000.js",
+          "size": 35337,
+          "sha256": "f03e874c44e2b4d7a9e1984c119167ab98adec3e9d209baeb00c491aba06109c"
+        }
+      ],
+      "size": 35337
+    },
+    {
+      "id": "epo-t-641-2000",
+      "title": "T 641/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000641ex1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-641-2000.js",
+          "size": 28170,
+          "sha256": "129fcbd122e31287b2fded9238f5c3d90052741b0d9930ec7495f2e7ec7df138"
+        }
+      ],
+      "size": 28170
+    },
+    {
+      "id": "epo-t-643-2000",
+      "title": "T 643/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000643eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-643-2000.js",
+          "size": 28249,
+          "sha256": "fbc20c38689c4a427ca7279e97e71bb805bee0c2915c5bba2eb2e1a2284717a0"
+        }
+      ],
+      "size": 28249
+    },
+    {
+      "id": "epo-t-708-2000",
+      "title": "T 708/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000708ep1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-708-2000.js",
+          "size": 30315,
+          "sha256": "0d60deb1c23e24b796be80e2a89c72f2e5ac84de3b4b51862a20c16af13e653b"
+        }
+      ],
+      "size": 30315
+    },
+    {
+      "id": "epo-t-778-2000",
+      "title": "T 778/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000778ep1.pdf",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-778-2000.js",
+          "size": 16326,
+          "sha256": "034deb1fe9be8f0e22dd08b2e5ca24497258569990c47d2905ba2c94f1388986"
+        }
+      ],
+      "size": 16326
+    },
+    {
+      "id": "epo-t-792-2000",
+      "title": "T 792/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000792eu1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-792-2000.js",
+          "size": 37049,
+          "sha256": "4b5fad4c6b819d57e9e9af385d7f857da0d03a0bb16d6555cb7aa97c3f3e40be"
+        }
+      ],
+      "size": 37049
+    },
+    {
+      "id": "epo-t-800-2000",
+      "title": "T 800/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000800eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-800-2000.js",
+          "size": 21230,
+          "sha256": "fdc2a49f7b99957bd6a307cb1ed1fabfb354c92028df66907b1e61061b9d9985"
+        }
+      ],
+      "size": 21230
+    },
+    {
+      "id": "epo-t-824-2000",
+      "title": "T 824/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000824ex1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-824-2000.js",
+          "size": 21912,
+          "sha256": "c57bbac57fe0a83afe2ec0bd1e96764532e9206acdaa3095b4635b53e5064eac"
+        }
+      ],
+      "size": 21912
+    },
+    {
+      "id": "epo-t-835-2000",
+      "title": "T 835/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000835eu1.pdf",
+      "pages": 27,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-835-2000.js",
+          "size": 37726,
+          "sha256": "f5be4fb1875f551c7ce4a0f632b4b7ce2ed2303a7b93b85d016991827589545a"
+        }
+      ],
+      "size": 37726
+    },
+    {
+      "id": "epo-t-866-2000",
+      "title": "T 866/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000866fu1.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-866-2000.js",
+          "size": 11544,
+          "sha256": "bc2f28ad69c1ba086813cab1b72ba89b3600ab555fb9e06bbc4b3f4cc2c2940b"
+        }
+      ],
+      "size": 11544
+    },
+    {
+      "id": "epo-t-931-2000",
+      "title": "T 931/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000931eu1.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-931-2000.js",
+          "size": 32254,
+          "sha256": "ff9007b18f6a284abe83e6c8c4655c61fcb6486ea3183179409873d059e89c51"
+        }
+      ],
+      "size": 32254
+    },
+    {
+      "id": "epo-t-961-2000",
+      "title": "T 961/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000961eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-961-2000.js",
+          "size": 31751,
+          "sha256": "25239a49e077cab9a8458dfa0d58d5bdc0c68a45a78267be09dcad0ee55de91e"
+        }
+      ],
+      "size": 31751
+    },
+    {
+      "id": "epo-t-970-2000",
+      "title": "T 970/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000970eu1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-970-2000.js",
+          "size": 24774,
+          "sha256": "3c2f2c426936a229450ea0275df5eea831c286357ad96cef3f0eec15b27d7f55"
+        }
+      ],
+      "size": 24774
+    },
+    {
+      "id": "epo-t-986-2000",
+      "title": "T 986/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t000986ex1.pdf",
+      "pages": 17,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-986-2000.js",
+          "size": 24010,
+          "sha256": "a397723c2dc10f29429e30f18cc65cd4dfffe2cc863f87a44a219724d830071d"
+        }
+      ],
+      "size": 24010
+    },
+    {
+      "id": "epo-t-1140-2000",
+      "title": "T 1140/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t001140eu1.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1140-2000.js",
+          "size": 13839,
+          "sha256": "1bfcfe440ec1097821e0fa3fb56bb68838882752cc1023f4f1a622af648eaba1"
+        }
+      ],
+      "size": 13839
+    },
+    {
+      "id": "epo-t-1143-2000",
+      "title": "T 1143/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t001143du1.pdf",
+      "pages": 49,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1143-2000.js",
+          "size": 74243,
+          "sha256": "1932f205aef9d71008f2b4d4414c40d784376f8a0396189047a6d21294c3fa61"
+        }
+      ],
+      "size": 74243
+    },
+    {
+      "id": "epo-t-1173-2000",
+      "title": "T 1173/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t001173ep1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1173-2000.js",
+          "size": 32129,
+          "sha256": "e3f13144f3724336ad2211cdee46779603a59fd05fc57f5c7690962a3def115b"
+        }
+      ],
+      "size": 32129
+    },
+    {
+      "id": "epo-t-1188-2000",
+      "title": "T 1188/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t001188du1.pdf",
+      "pages": 22,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1188-2000.js",
+          "size": 33777,
+          "sha256": "3294a4b9bc7c7627477e07637dbda863208dd711d68ca92448c893bb287fcc5e"
+        }
+      ],
+      "size": 33777
+    },
+    {
+      "id": "epo-t-1201-2000",
+      "title": "T 1201/00",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t001201du1.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-1201-2000.js",
+          "size": 23959,
+          "sha256": "f9234185ab08d46c21377a6a7d6237c8cb3f6aa45fadde0bf3df1fcff4f1391a"
+        }
+      ],
+      "size": 23959
+    },
+    {
+      "id": "epo-t-14-2001",
+      "title": "T 14/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010014eu1.pdf",
+      "pages": 16,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-14-2001.js",
+          "size": 20831,
+          "sha256": "e04e941c0d04bd0dde99fab58aedaa729bfdf25639b15efd3c8d08e8d2502158"
+        }
+      ],
+      "size": 20831
+    },
+    {
+      "id": "epo-t-15-2001",
+      "title": "T 15/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010015ex1.pdf",
+      "pages": 47,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-15-2001.js",
+          "size": 71121,
+          "sha256": "6b342848cfd5e7c512280ed957eeb109b711461e762c8adea54b41d25457e463"
+        }
+      ],
+      "size": 71121
+    },
+    {
+      "id": "epo-t-31-2001",
+      "title": "T 31/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010031fu1.pdf",
+      "pages": 8,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-31-2001.js",
+          "size": 11790,
+          "sha256": "1a8218cb14a31fcf4ca6ed578ff49a2acaf95545d029ab6a747e7a8f65f97c69"
+        }
+      ],
+      "size": 11790
+    },
+    {
+      "id": "epo-t-55-2001",
+      "title": "T 55/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010055eu1.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-55-2001.js",
+          "size": 27035,
+          "sha256": "61ab1833edf15ca21c14c0cfe156338ef4760b1c887c6d7a5cfa18f8c6cf90b7"
+        }
+      ],
+      "size": 27035
+    },
+    {
+      "id": "epo-t-81-2001",
+      "title": "T 81/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010081du1.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-81-2001.js",
+          "size": 10928,
+          "sha256": "57028084b67518d1fc1c04d3f0caf75863cd60971186cf05884d49559582006b"
+        }
+      ],
+      "size": 10928
+    },
+    {
+      "id": "epo-t-92-2001",
+      "title": "T 92/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010092du1.pdf",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-92-2001.js",
+          "size": 25221,
+          "sha256": "bc8352447edc209b1ee79b6047b375abd1c1e5fca9b010467ee76a1319366f28"
+        }
+      ],
+      "size": 25221
+    },
+    {
+      "id": "epo-t-125-2001",
+      "title": "T 125/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010125du1.pdf",
+      "pages": 13,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-125-2001.js",
+          "size": 19475,
+          "sha256": "b82e3bb8dbdc00268356328f1056c7191a206843cfb9b6a4443393465d28e213"
+        }
+      ],
+      "size": 19475
+    },
+    {
+      "id": "epo-t-131-2001",
+      "title": "T 131/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010131ex1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-131-2001.js",
+          "size": 33566,
+          "sha256": "33c4d3eeff9dbc5ba4e7a4f12fa307f0a3f4dd3d998c5a0b284ba916125bd533"
+        }
+      ],
+      "size": 33566
+    },
+    {
+      "id": "epo-t-211-2001",
+      "title": "T 211/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010211eu1.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-211-2001.js",
+          "size": 28153,
+          "sha256": "c76ad54e7619689974b074bd464975011805ac74ae14abb62dfa1606f52b04ad"
+        }
+      ],
+      "size": 28153
+    },
+    {
+      "id": "epo-t-240-2001",
+      "title": "T 240/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010240eu1.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-240-2001.js",
+          "size": 21910,
+          "sha256": "c277f57af406f24aedb5d03e61dd6121397870d8462dd6502cccc451e86233de"
+        }
+      ],
+      "size": 21910
+    },
+    {
+      "id": "epo-t-295-2001",
+      "title": "T 295/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/t010295ex1.pdf",
+      "pages": 13,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-295-2001.js",
+          "size": 18054,
+          "sha256": "493f0e431e7fce7fa6c4cfc62e087b21d3ee2cad3584acf652142b0fe71b2a92"
+        }
+      ],
+      "size": 18054
+    },
+    {
+      "id": "epo-t-379-2001",
+      "title": "T 379/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-379-2001.js",
+          "size": 13540,
+          "sha256": "769b67a2edb0aba382165bd069f57da4861c854681bea86fe69cfc384df1e52f"
+        }
+      ],
+      "size": 13540
+    },
+    {
+      "id": "epo-t-380-2001",
+      "title": "T 380/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-380-2001.js",
+          "size": 14649,
+          "sha256": "05a77b140b63ae8ffd7897c5ddf98d87601f2a63d516798a9966db78b68c2bf6"
+        }
+      ],
+      "size": 14649
+    },
+    {
+      "id": "epo-t-402-2001",
+      "title": "T 402/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 26,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-402-2001.js",
+          "size": 36318,
+          "sha256": "a407478a9803d54969fd424a1f5e50ac7e01f34881fa4009bbd991ec265076af"
+        }
+      ],
+      "size": 36318
+    },
+    {
+      "id": "epo-t-433-2001",
+      "title": "T 433/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-433-2001.js",
+          "size": 32150,
+          "sha256": "d1e2f0c1a31cfe330ba5218ef16a8dffc62172822a3bd2f78195e2dc85a3bd76"
+        }
+      ],
+      "size": 32150
+    },
+    {
+      "id": "epo-t-500-2001",
+      "title": "T 500/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 40,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-500-2001.js",
+          "size": 54369,
+          "sha256": "52ebd961c2ffc8794915cd6111866a8549baac1e6acfe4b3e2beab2bc753b913"
+        }
+      ],
+      "size": 54369
+    },
+    {
+      "id": "epo-t-520-2001",
+      "title": "T 520/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 27,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-520-2001.js",
+          "size": 39237,
+          "sha256": "5bae13df7bdef3d40bfebb3f3e5cd5f0c25f38caa3240445e7ac1ff13faa72dd"
+        }
+      ],
+      "size": 39237
+    },
+    {
+      "id": "epo-t-579-2001",
+      "title": "T 579/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-579-2001.js",
+          "size": 46620,
+          "sha256": "d732bc10139f22f15ff15773d983c7cf213ccc243fe82d15ec145d567b055bfa"
+        }
+      ],
+      "size": 46620
+    },
+    {
+      "id": "epo-t-594-2001",
+      "title": "T 594/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-594-2001.js",
+          "size": 34082,
+          "sha256": "552cdce6e969bdb463e7b4f60135c05b0015cf7bcb1f5525042aad42cef346ff"
+        }
+      ],
+      "size": 34082
+    },
+    {
+      "id": "epo-t-681-2001",
+      "title": "T 681/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 34,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-681-2001.js",
+          "size": 47601,
+          "sha256": "07cb73cb2f3cc879f8b973414d22a63aaa637d7d7551ae40d14b7e00c8fbe9af"
+        }
+      ],
+      "size": 47601
+    },
+    {
+      "id": "epo-t-694-2001",
+      "title": "T 694/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 35,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-694-2001.js",
+          "size": 54532,
+          "sha256": "69dbefafbccff943cc5dc35a7ad6bf91961432a8000203eebe5e2e7239730af1"
+        }
+      ],
+      "size": 54532
+    },
+    {
+      "id": "epo-t-700-2001",
+      "title": "T 700/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-700-2001.js",
+          "size": 12722,
+          "sha256": "cf559527057047e13f8a1a080b61c0660f902bf955d9f94cd5cadb9c414c48de"
+        }
+      ],
+      "size": 12722
+    },
+    {
+      "id": "epo-t-708-2001",
+      "title": "T 708/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 18,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-708-2001.js",
+          "size": 25332,
+          "sha256": "8a62b3181ca548796366fde9e43c8354631e694c4b3a4f0121e2cdf5883c41ac"
+        }
+      ],
+      "size": 25332
+    },
+    {
+      "id": "epo-t-715-2001",
+      "title": "T 715/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-715-2001.js",
+          "size": 31401,
+          "sha256": "00d9feeb95757fdaab72e6c47b13ebdd61218b47bd81ba6f1cc64ef7e52c6c52"
+        }
+      ],
+      "size": 31401
+    },
+    {
+      "id": "epo-t-717-2001",
+      "title": "T 717/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-717-2001.js",
+          "size": 31703,
+          "sha256": "c008a1fa1fb1953a19c9be01605c300ba06a11195a6d1d62c46e2de14d5d36d4"
+        }
+      ],
+      "size": 31703
+    },
+    {
+      "id": "epo-t-739-2001",
+      "title": "T 739/01",
+      "kind": "epo-t",
+      "source": "https://www.epo.org/en/case-law-appeals/decisions",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "epo-t-739-2001.js",
+          "size": 13432,
+          "sha256": "1c3bbb0e5d7fd6e3a1d37833f8e84b210a00e15591b0832b5772a1bc318da86e"
+        }
+      ],
+      "size": 13432
     }
   ]
 }

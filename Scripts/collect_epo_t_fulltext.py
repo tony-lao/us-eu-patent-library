@@ -85,6 +85,51 @@ def download(item):
     raise RuntimeError("; ".join(errors[:4]) or "no official PDF")
 
 
+def ocr_language(pdf_path):
+    name = Path(pdf_path).name.lower()
+    if re.search(r"d[a-z]\d+\.pdf$", name):
+        return "deu"
+    if re.search(r"f[a-z]\d+\.pdf$", name):
+        return "fra"
+    return "eng"
+
+
+def ocr_pdf(pdf_path):
+    import tempfile
+
+    info = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True)
+    pages = 0
+    for line in info.stdout.splitlines():
+        if line.startswith("Pages:"):
+            pages = int(line.split(":", 1)[1])
+    language = ocr_language(pdf_path)
+    chunks = []
+    with tempfile.TemporaryDirectory() as directory:
+        prefix = Path(directory) / "page"
+        subprocess.run(
+            ["pdftoppm", "-png", "-r", "130", str(pdf_path), str(prefix)],
+            check=True, capture_output=True,
+        )
+        images = sorted(Path(directory).glob("page*.png"))
+
+        def read_page(item):
+            index, image = item
+            ocr = subprocess.run(
+                ["tesseract", str(image), "stdout", "-l", language, "--psm", "6"],
+                capture_output=True,
+                env={**__import__("os").environ, "OMP_THREAD_LIMIT": "1"},
+            )
+            text = ocr.stdout.decode("utf-8", "ignore")
+            return index, text
+
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results = list(pool.map(read_page, enumerate(images, start=1)))
+        for index, text in results:
+            chunks.append(f"\n\n----- 第 {index} 页 / page {index} -----\nOCR识别，以原文为准\n{text.strip()}\n")
+    return "".join(chunks).strip() + "\n", pages or len(chunks), "ocr"
+
+
 def extract(pdf_path):
     raw = subprocess.run(["pdftotext", str(pdf_path), "-"], capture_output=True)
     text = raw.stdout.decode("utf-8", "ignore")
@@ -97,7 +142,7 @@ def extract(pdf_path):
         for index, page in enumerate(pages, start=1):
             chunks.append(f"\n\n----- 第 {index} 页 / page {index} -----\n{page.strip()}\n")
         return "".join(chunks).strip() + "\n", len(pages), "pdftotext"
-    return extract_pdf(pdf_path)
+    return ocr_pdf(pdf_path)
 
 
 def legal_basis(text):

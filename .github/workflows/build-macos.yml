@@ -1,0 +1,34 @@
+name: Build macOS sources
+
+on:
+  pull_request:
+    paths:
+      - "Sources/**"
+      - "Package.swift"
+      - "Scripts/build_app.sh"
+      - "Data/schema/topics.json"
+      - "Data/cases/**"
+      - "Data/exports/all_cases_merged.jsonl"
+      - "Data/schema/taxonomy.json"
+      - "Data/fulltext/**"
+      - ".github/workflows/build-macos.yml"
+  push:
+    paths:
+      - "Sources/**"
+      - "Package.swift"
+      - "Scripts/build_app.sh"
+      - "Data/schema/topics.json"
+      - "Data/cases/**"
+      - "Data/exports/all_cases_merged.jsonl"
+      - "Data/schema/taxonomy.json"
+      - "Data/fulltext/**"
+      - ".github/workflows/build-macos.yml"
+
+jobs:
+  swift-build:
+    runs-on: macos-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Compile Swift sources
+        run: swift build

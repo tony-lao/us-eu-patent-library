@@ -1,0 +1,1556 @@
+{
+  "noteZh": "全文均保存在仓库 Data/fulltext/。超过 5 MB 的文档按页拆成多个部分。OCR 文本标注“OCR识别，以原文为准”。",
+  "documentCount": 69,
+  "skipped": [
+    {
+      "id": "cn-invalidation-581892-cmet-polymorph",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html"
+    },
+    {
+      "id": "cn-reexamination-1927206-wzr-metallography",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/1/art_2648_207010.html"
+    },
+    {
+      "id": "cn-reexamination-1942962-scallop",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207021.html"
+    },
+    {
+      "id": "cn-invalidation-588094-edaravone-composition",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html"
+    },
+    {
+      "id": "cn-invalidation-588818-sofosbuvir",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html"
+    },
+    {
+      "id": "cn-invalidation-584244-digital-human",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207015.html"
+    },
+    {
+      "id": "cn-invalidation-4w120605-good-faith-abuse",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207014.html"
+    },
+    {
+      "id": "cn-invalidation-581571-optical-imaging",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207013.html"
+    },
+    {
+      "id": "cn-invalidation-580173-ruxolitinib",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200012.html"
+    },
+    {
+      "id": "cn-invalidation-568709-degarelix",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200011.html"
+    },
+    {
+      "id": "cn-invalidation-566877-carrier-aggregation",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200008.html"
+    },
+    {
+      "id": "cn-invalidation-581990-fruquintinib",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200007.html"
+    },
+    {
+      "id": "cn-reexamination-1694596-image-processing",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200004.html"
+    },
+    {
+      "id": "cn-invalidation-563221-lithium-battery",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193625.html"
+    },
+    {
+      "id": "cn-invalidation-564483-polishing-pad",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193627.html"
+    },
+    {
+      "id": "cn-invalidation-563732-crispr-priority",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193631.html"
+    },
+    {
+      "id": "cn-invalidation-560904-polyarylene-ether",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193637.html"
+    },
+    {
+      "id": "cn-invalidation-563521-composite-panel",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193636.html"
+    },
+    {
+      "id": "cn-invalidation-563861-sports-shoe",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194169.html"
+    },
+    {
+      "id": "cn-invalidation-56283-hsdpa-priority",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194167.html"
+    },
+    {
+      "id": "cn-invalidation-54441-nokia-priority",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186539.html"
+    },
+    {
+      "id": "cn-invalidation-48183-macitentan",
+      "reason": "官方页面未给出可下载的决定书 PDF",
+      "source": "https://www.cnipa.gov.cn/art/2022/5/27/art_2648_175770.html"
+    }
+  ],
+  "totalSize": 32645190,
+  "methods": {
+    "pdftotext": 60,
+    "ocr": 1,
+    "mixed": 8
+  },
+  "documents": [
+    {
+      "id": "mpep-intro",
+      "title": "MPEP · Introduction",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-0020-introduction.pdf",
+      "pages": 3,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "d0a246d9fef494365d2c7dc3a331b7b6f120b76e8be53a7cc2c3c9f40ac3f3fe",
+      "pdfSize": 29940,
+      "parts": [
+        {
+          "file": "mpep-intro.md",
+          "size": 13678,
+          "sha256": "4da65ee41604e2f0b526c31cac4840a5d0eda52bed12441d5861ac9718deda94"
+        }
+      ],
+      "size": 13678
+    },
+    {
+      "id": "mpep-200",
+      "title": "MPEP · Chapter 200 · Applications, Benefit and Priority",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-0200.pdf",
+      "pages": 120,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "0e8a3a91b851811073aff58b0d5a90277ee978ab1380f23cbf2f2db037031dbc",
+      "pdfSize": 1157934,
+      "parts": [
+        {
+          "file": "mpep-200.md",
+          "size": 715871,
+          "sha256": "7207daae5d2f3e45503d82fdb9c612f2e09838e474706c3de3b83b9468f046d1"
+        }
+      ],
+      "size": 715871
+    },
+    {
+      "id": "mpep-700",
+      "title": "MPEP · Chapter 700 · Examination of Applications",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-0700.pdf",
+      "pages": 312,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "bb3e9e43f169ae0fc5c84126c4fad8614b064187743d74ff404c3088ef643047",
+      "pdfSize": 5339594,
+      "parts": [
+        {
+          "file": "mpep-700.md",
+          "size": 1610829,
+          "sha256": "eab216059b9ce93827588fe4e4da5af49b6d48f82858bf62d4bde85837445e2d"
+        }
+      ],
+      "size": 1610829
+    },
+    {
+      "id": "mpep-2100",
+      "title": "MPEP · Chapter 2100 · Patentability",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2100.pdf",
+      "pages": 535,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "723a1db9a852c2b79294f791e2f2d0802e8ab36a6eb182090e116aab9910995f",
+      "pdfSize": 6059017,
+      "parts": [
+        {
+          "file": "mpep-2100.md",
+          "size": 3055980,
+          "sha256": "c289875cf6469eb36da0c0c7b3b20156bd0778094adc1e09176c4cfde1064e30"
+        }
+      ],
+      "size": 3055980
+    },
+    {
+      "id": "usc35",
+      "title": "United States Code · Title 35 · Patents",
+      "kind": "regulation",
+      "source": "https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc35%40119-142.zip",
+      "pages": 248,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "57e6f7930d8bac34ae2d30acf60a5460bae49f4cd84152dbb92bb83622d153b2",
+      "pdfSize": 665658,
+      "parts": [
+        {
+          "file": "usc35.md",
+          "size": 1025626,
+          "sha256": "18e2e24fe70d988765248fa5e8901d3d2ce9b7c73a56fc481110f87f6530fb2b"
+        }
+      ],
+      "size": 1025626
+    },
+    {
+      "id": "usc28",
+      "title": "United States Code · Title 28 · Judiciary and Judicial Procedure",
+      "kind": "regulation",
+      "source": "https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc28%40119-142.zip",
+      "pages": 1109,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "a9ad466665214f237b059b9de8de3ec092836ba8c0633675657f8f36331272b0",
+      "pdfSize": 3031096,
+      "parts": [
+        {
+          "file": "usc28.md",
+          "size": 4555067,
+          "sha256": "dffb7cb137fa74fc96f9f8098f6fac3759919a6a40e261e4635127fc155c8b59"
+        }
+      ],
+      "size": 4555067
+    },
+    {
+      "id": "cfr",
+      "title": "37 C.F.R. · Consolidated Patent Rules",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/consolidated_rules.pdf",
+      "pages": 515,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "54c190418121ba3ede5240a1b1466522e48b08a95129caf2d7825e5acd5a6f89",
+      "pdfSize": 3475509,
+      "parts": [
+        {
+          "file": "cfr.md",
+          "size": 3018846,
+          "sha256": "e232363ec0ef6897a0f6002b1393ef002ca40c455ed7d67e436b8f819f3d475f"
+        }
+      ],
+      "size": 3018846
+    },
+    {
+      "id": "epc",
+      "title": "European Patent Convention · Articles",
+      "kind": "regulation",
+      "source": "https://www.epo.org/en/legal/epc/2020/EPC_conv_20260401_en_20260326.pdf",
+      "pages": 75,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "a1093a53f669336846fae87f07d083b82809cf844c71994a1cff07d47e08eba8",
+      "pdfSize": 750155,
+      "parts": [
+        {
+          "file": "epc.md",
+          "size": 207984,
+          "sha256": "909a1daddf2d2fd2e821aadd392697ee299eaab8e8ed389bb1af26e1198f1e3f"
+        }
+      ],
+      "size": 207984
+    },
+    {
+      "id": "epc-rules",
+      "title": "European Patent Convention · Implementing Regulations",
+      "kind": "regulation",
+      "source": "https://www.epo.org/en/legal/epc/2020/EPC_reg_20260401_en_20260326.pdf",
+      "pages": 101,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "94d7fee3aa33faffbedeb412a5ff8dc6e4d358107ac9a5dd792b3242cf2c6b4c",
+      "pdfSize": 906100,
+      "parts": [
+        {
+          "file": "epc-rules.md",
+          "size": 283611,
+          "sha256": "6f89e10d7b51ed2f53636c95d2a8f2d0473b066cb71116aeb1cd982d8845c4e8"
+        }
+      ],
+      "size": 283611
+    },
+    {
+      "id": "epo-guidelines",
+      "title": "Guidelines for Examination in the EPO",
+      "kind": "regulation",
+      "source": "https://link.epo.org/web/legal/guidelines-epc/en-epc-guidelines-2026-hyperlinked.pdf",
+      "pages": 1092,
+      "method": "mixed",
+      "ocrPages": [
+        10,
+        11,
+        12,
+        28,
+        30,
+        52,
+        106,
+        144,
+        150,
+        160,
+        206,
+        264,
+        280,
+        289,
+        290,
+        300,
+        304,
+        326,
+        330,
+        382,
+        390,
+        426,
+        446,
+        460,
+        470,
+        482,
+        508,
+        518,
+        528,
+        532,
+        536,
+        546,
+        548,
+        560,
+        592,
+        620,
+        648,
+        660,
+        668,
+        677,
+        678,
+        688,
+        796,
+        797,
+        798,
+        808,
+        882,
+        929,
+        930,
+        938,
+        940,
+        970,
+        982,
+        996,
+        1008,
+        1012
+      ],
+      "pdfSha256": "9e765d2a40890958e84a9b920b8fa09dcdd3651d0a716f8a50281c41410f5cc5",
+      "pdfSize": 11320656,
+      "parts": [
+        {
+          "file": "epo-guidelines.md",
+          "size": 3516932,
+          "sha256": "867b0e420dc7477f5815015fc8bd3d75e338ab20809db384599d1fd571dbf9ec"
+        }
+      ],
+      "size": 3516932
+    },
+    {
+      "id": "epo-case-law",
+      "title": "Case Law of the Boards of Appeal",
+      "kind": "regulation",
+      "source": "https://link.epo.org/web/legal/case-law/en-case-law-of-the-boards-of-appeal-2025-2026.pdf",
+      "pages": 2000,
+      "method": "mixed",
+      "ocrPages": [
+        73,
+        1400,
+        1594,
+        1980,
+        1988
+      ],
+      "pdfSha256": "746b57332298fad70de1095964c3ee5749b00646673a91b798942a2a5eb7f198",
+      "pdfSize": 19001385,
+      "parts": [
+        {
+          "file": "epo-case-law.part01.md",
+          "size": 4996679,
+          "sha256": "421992a66dcc72d19537cbe96fcb090881ff7991f5bb40ae8f26ccd234c492f0"
+        },
+        {
+          "file": "epo-case-law.part02.md",
+          "size": 1812201,
+          "sha256": "3edddd9be508f6664c5cba2679b1649985d313d55da395cbb48fa2afa8b0c5d7"
+        }
+      ],
+      "size": 6808880
+    },
+    {
+      "id": "rpba",
+      "title": "Rules of Procedure of the Boards of Appeal",
+      "kind": "regulation",
+      "source": "https://www.epo.org/en/legal/attachments/official-journal/2024/01/a15/2024-a15.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "f350a4fcf9606d5019e33bbcfd080888d88f438c259ce052c739681b241d07bf",
+      "pdfSize": 277061,
+      "parts": [
+        {
+          "file": "rpba.md",
+          "size": 117058,
+          "sha256": "6dd1e61d7f4461cd499f5ecaa3d13a719f817168782dc135cbe2705d8da87a50"
+        }
+      ],
+      "size": 117058
+    },
+    {
+      "id": "unitary",
+      "title": "Legal texts relating to the Unitary Patent system",
+      "kind": "regulation",
+      "source": "https://link.epo.org/web/legal_texts_relation_to_the_unitary_patent_system_2023_en.pdf",
+      "pages": 386,
+      "method": "mixed",
+      "ocrPages": [
+        6,
+        8,
+        42,
+        62,
+        68,
+        340,
+        352,
+        358,
+        370,
+        376
+      ],
+      "pdfSha256": "933ec55b333b977e5913ca2871bae1ee8ad174c9b02c1f3fecb2a0f192210f93",
+      "pdfSize": 7118015,
+      "parts": [
+        {
+          "file": "unitary.md",
+          "size": 3324837,
+          "sha256": "b5712578d6829a8ab6532421686cce69d94933cf0e21224c0b7342c90704b27d"
+        }
+      ],
+      "size": 3324837
+    },
+    {
+      "id": "upr",
+      "title": "Rules relating to Unitary Patent Protection",
+      "kind": "regulation",
+      "source": "https://www.epo.org/xx/legal/up-upc/2022/en/up_rules_2022_20221201_en.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "177cecb8579f2596b5e39c38b6764e77238eac1dc6bdd2a55be50acf0d171f8a",
+      "pdfSize": 316415,
+      "parts": [
+        {
+          "file": "upr.md",
+          "size": 36368,
+          "sha256": "aad5745c1e1071841aae11ac842c136a903d3774936795ab3095b5a0cb8577b6"
+        }
+      ],
+      "size": 36368
+    },
+    {
+      "id": "pct",
+      "title": "Patent Cooperation Treaty · Treaty text",
+      "kind": "regulation",
+      "source": "https://www.wipo.int/documents/d/pct-system/docs-en-texts-pct.pdf",
+      "pages": 53,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "31c1cf128ff573843d55604890af939ae6c196343d52ece7d2fd2e75eeec5a0e",
+      "pdfSize": 455402,
+      "parts": [
+        {
+          "file": "pct.md",
+          "size": 116372,
+          "sha256": "0a44b81b5ade39d823d1ae15c61ba4b41f33c4781bb7f9ddf1d9dc3669ff0328"
+        }
+      ],
+      "size": 116372
+    },
+    {
+      "id": "wiposcope",
+      "title": "PATENTSCOPE User’s Guide",
+      "kind": "regulation",
+      "source": "https://www.wipo.int/documents/d/patentscope/docs-en-patentscope_user_guide.pdf",
+      "pages": 66,
+      "method": "mixed",
+      "ocrPages": [
+        1,
+        50,
+        61
+      ],
+      "pdfSha256": "a8a21c361f86868a674eb309fdd29af5643555998326db947f070a359e644fda",
+      "pdfSize": 3173699,
+      "parts": [
+        {
+          "file": "wiposcope.md",
+          "size": 61370,
+          "sha256": "6825655a6a9a9e029e5de4fb4cf5f1392a08cf3b103e64fc4e5b9099b4da9a79"
+        }
+      ],
+      "size": 61370
+    },
+    {
+      "id": "paris",
+      "title": "Paris Convention for the Protection of Industrial Property",
+      "kind": "regulation",
+      "source": "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_201.pdf",
+      "pages": 45,
+      "method": "mixed",
+      "ocrPages": [
+        1
+      ],
+      "pdfSha256": "d7b82e55f2717ac016bda4c4fedc2daea20eab84129df18036d7aa1e0137cb52",
+      "pdfSize": 1776914,
+      "parts": [
+        {
+          "file": "paris.md",
+          "size": 79659,
+          "sha256": "6b49c126366e1503e39e2f6bd92a59167254f3ddea816b80234d79e1a6370553"
+        }
+      ],
+      "size": 79659
+    },
+    {
+      "id": "frcp",
+      "title": "Federal Rules of Civil Procedure",
+      "kind": "regulation",
+      "source": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "pages": 142,
+      "method": "mixed",
+      "ocrPages": [
+        5,
+        19,
+        123
+      ],
+      "pdfSha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
+      "pdfSize": 415707,
+      "parts": [
+        {
+          "file": "frcp.md",
+          "size": 433172,
+          "sha256": "53b9a4b8a16dd6606d1dc7abc66282fea5dd3636c4ba8b8b0a96d0e4b3de7511"
+        }
+      ],
+      "size": 433172
+    },
+    {
+      "id": "frap",
+      "title": "Federal Rules of Appellate Procedure · Federal Circuit Rules of Practice",
+      "kind": "regulation",
+      "source": "https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FederalCircuitRules/FederalCircuitRulesofPractice.pdf",
+      "pages": 240,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "2bd2707e3a72bc907f1577fd3ea41069fffa33d791bf51e92d03ce86402e1d2d",
+      "pdfSize": 1638071,
+      "parts": [
+        {
+          "file": "frap.md",
+          "size": 510138,
+          "sha256": "a367fefcef8cb69400d2c056dfa2d710078611e92953244e11e093ab7b3fa69c"
+        }
+      ],
+      "size": 510138
+    },
+    {
+      "id": "cand",
+      "title": "Patent Local Rules · Northern District of California",
+      "kind": "regulation",
+      "source": "https://cand.uscourts.gov/sites/default/files/local-rules/Patent_Local_Rules_08-11-2026.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "726deb2d573fa4d6eeb7d776524ba2136a6229149d1e24b575f73f7cfb7e055c",
+      "pdfSize": 211297,
+      "parts": [
+        {
+          "file": "cand.md",
+          "size": 42634,
+          "sha256": "7f6de7a177a75e419bacebaee8485c64d3a208ba87aec6d0f705188094603ce3"
+        }
+      ],
+      "size": 42634
+    },
+    {
+      "id": "patg",
+      "title": "German Patent Act · PatG",
+      "kind": "regulation",
+      "source": "https://www.gesetze-im-internet.de/englisch_patg/englisch_patg.pdf",
+      "pages": 50,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "1ce063f736ff41f13e3e5b8e8f4e7f0c0475cda0904d2ab2062dc81cba64da35",
+      "pdfSize": 677136,
+      "parts": [
+        {
+          "file": "patg.md",
+          "size": 201527,
+          "sha256": "c3bf9892789b4700dbfb64d7bb34daa0cb70afc3c5309345f6457622f58925a3"
+        }
+      ],
+      "size": 201527
+    },
+    {
+      "id": "depath",
+      "title": "Federal Patent Court · Tasks and Organisation",
+      "kind": "regulation",
+      "source": "https://www.bundespatentgericht.de/SharedDocs/Downloads/EN/Infobrochures/Infobrochure_English_2023_download.pdf?__blob=publicationFile&v=2",
+      "pages": 28,
+      "method": "mixed",
+      "ocrPages": [
+        1,
+        2,
+        4,
+        10,
+        14,
+        19,
+        22,
+        27,
+        28
+      ],
+      "pdfSha256": "2c9e203cae4eb32b543c1b9f5bfa581804ad3bc14ee3bd439ae3b2665ac9d377",
+      "pdfSize": 1575074,
+      "parts": [
+        {
+          "file": "depath.md",
+          "size": 48820,
+          "sha256": "3845bcf8c6a0bf7f7342147efc98e3ac5676904450b6c8cd82892387e9007251"
+        }
+      ],
+      "size": 48820
+    },
+    {
+      "id": "frye",
+      "title": "Ex parte Frye",
+      "kind": "regulation",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "91dc61b66e97c5b21417a17a95899875fd1c0c4d5937964fdadc6784763d26c4",
+      "pdfSize": 385232,
+      "parts": [
+        {
+          "file": "frye.md",
+          "size": 30807,
+          "sha256": "173d2f766a687d560c4de7cbff9503d200afa3b317c63005901bb946500edd49"
+        }
+      ],
+      "size": 30807
+    },
+    {
+      "id": "alice",
+      "title": "Alice Corp. v. CLS Bank International",
+      "kind": "regulation",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "c72387a21243d98df34c4efd153a0d7965dd047b4f412ad49489eac9e8dd7b18",
+      "pdfSize": 328907,
+      "parts": [
+        {
+          "file": "alice.md",
+          "size": 46315,
+          "sha256": "ec92c3f4c2a14ff109eb999cf5b6748ff227079e186f42e98b2f1b9907776eb3"
+        }
+      ],
+      "size": 46315
+    },
+    {
+      "id": "ksr",
+      "title": "KSR International Co. v. Teleflex Inc.",
+      "kind": "regulation",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
+      "pages": 31,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "e229b306d86602b0b497daf2b8ce890b8289a56a2299188f5fd22128f02d6379",
+      "pdfSize": 312255,
+      "parts": [
+        {
+          "file": "ksr.md",
+          "size": 74784,
+          "sha256": "f92e18499b756c46451cea35459bd8a9891cbb58b66a9a806f642fec815e1f40"
+        }
+      ],
+      "size": 74784
+    },
+    {
+      "id": "amgen",
+      "title": "Amgen Inc. v. Sanofi",
+      "kind": "regulation",
+      "source": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "319eaaf9b881f7316ced44970c5b1629bcc4dcb8d7f8f471cf03d8b58b07dcf8",
+      "pdfSize": 148659,
+      "parts": [
+        {
+          "file": "amgen.md",
+          "size": 52200,
+          "sha256": "6dec339f5ecf36a3203e1a5ddc94f96fce20b1c23642c941337e156a8101f217"
+        }
+      ],
+      "size": 52200
+    },
+    {
+      "id": "g124",
+      "title": "EPO Enlarged Board of Appeal · G 1/24",
+      "kind": "regulation",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "06ed12df8e9e38bfff1e51a5b5fc63cc83c409ea0978caf547c0e10706545dc2",
+      "pdfSize": 401919,
+      "parts": [
+        {
+          "file": "g124.md",
+          "size": 17722,
+          "sha256": "437eb68c3113c64d1befb8a0130d692e45509f3fb01793082c237fbbcc15b4a5"
+        }
+      ],
+      "size": 17722
+    },
+    {
+      "id": "g314",
+      "title": "EPO Enlarged Board of Appeal · G 3/14",
+      "kind": "regulation",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
+      "pages": 96,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "d3cfbb2e4f7e83a8cacdc37cc7e837431d9c5ea81354ef88201ad436e7f41f01",
+      "pdfSize": 169962,
+      "parts": [
+        {
+          "file": "g314.md",
+          "size": 186514,
+          "sha256": "7cefde33fded513c5c1dd6b1cc0e2cf336ef4ab5bb7e5ad05ac57a9ceb72a00a"
+        }
+      ],
+      "size": 186514
+    },
+    {
+      "id": "markman",
+      "title": "Markman v. Westview Instruments",
+      "kind": "regulation",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-517/pdf/USREPORTS-517-370.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "3ecb8d2e65637476132e90203dd330fd1aa877c8b17569df35dd9e6e8ca13512",
+      "pdfSize": 244764,
+      "parts": [
+        {
+          "file": "markman.md",
+          "size": 51379,
+          "sha256": "5ac76b051b222cf0847bf5c71c637b22030618a1bbde6d217670acde9f99578b"
+        }
+      ],
+      "size": 51379
+    },
+    {
+      "id": "phillips",
+      "title": "Phillips v. AWH Corp.",
+      "kind": "regulation",
+      "source": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
+      "pages": 56,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "7f5c9bddb94fddf67157e14efdb255e3653fbd91c3be0a7c9f3a7d10ba9712b0",
+      "pdfSize": 259420,
+      "parts": [
+        {
+          "file": "phillips.md",
+          "size": 112644,
+          "sha256": "387b598f1602511c7cebeb52c43c8291e7d43675122982b879ebd84b065f2623"
+        }
+      ],
+      "size": 112644
+    },
+    {
+      "id": "ebay",
+      "title": "eBay Inc. v. MercExchange",
+      "kind": "regulation",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-547/pdf/USREPORTS-547-388.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "5c858dd421e95d65a1fe167ddb8a72cdebed885f37ae407779d5b7a8faa7a57a",
+      "pdfSize": 257278,
+      "parts": [
+        {
+          "file": "ebay.md",
+          "size": 22999,
+          "sha256": "5af01f848dcab9c46fc74a2e8d925b1efe2e86d5f0c9f6d2f76d113620c6a33b"
+        }
+      ],
+      "size": 22999
+    },
+    {
+      "id": "teva",
+      "title": "Teva Pharmaceuticals USA v. Sandoz",
+      "kind": "regulation",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-574/pdf/USREPORTS-574-318.pdf",
+      "pages": 34,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "2d543501b437d49a98d4495eb69203c1ced4fae58ef3838c2f973ad179b0a6d3",
+      "pdfSize": 391460,
+      "parts": [
+        {
+          "file": "teva.md",
+          "size": 77191,
+          "sha256": "89a0b57e83be16051a27780af49f63f8b3e8e175e3778c820a6c0f99cf5dcbdd"
+        }
+      ],
+      "size": 77191
+    },
+    {
+      "id": "brand",
+      "title": "Brand v. Miller",
+      "kind": "regulation",
+      "source": "https://www.cafc.uscourts.gov/opinions-orders/06-1419.pdf",
+      "pages": 15,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "691d3b54cfbf849465b7ef1bc86f98116ef1664e72dc1fb6c7134d1d3a43ee7f",
+      "pdfSize": 96559,
+      "parts": [
+        {
+          "file": "brand.md",
+          "size": 28476,
+          "sha256": "656c7522b8917f85f6b30f82d955db23750014725b661c337f0f0c7cbc963fdc"
+        }
+      ],
+      "size": 28476
+    },
+    {
+      "id": "upsyngenta",
+      "title": "Syngenta v. Sumi Agro · UPC_CFI_201/2024",
+      "kind": "regulation",
+      "source": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "da7940b28fd516baa7d6bfc9e5580b8d6ad4145d9441bc5e41eb86409ddac134",
+      "pdfSize": 1533420,
+      "parts": [
+        {
+          "file": "upsyngenta.md",
+          "size": 119207,
+          "sha256": "8ad852541f69821d3c9740e294353122fff5c5a5d21f8352c9d745d04aec3fa9"
+        }
+      ],
+      "size": 119207
+    },
+    {
+      "id": "cn-invalidation-580897-bottle-design",
+      "title": "“瓶子”外观设计专利权无效宣告请求案",
+      "kind": "curated-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B5%EF%BC%9A6W128254%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=facbaf31dd434066bde6a2c9048e5b52.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "69baedd6371bf6f4f19561203ec0a5a928d39d512c22261211b6264b2aa781d3",
+      "pdfSize": 1725109,
+      "parts": [
+        {
+          "file": "cn-invalidation-580897-bottle-design.md",
+          "size": 14965,
+          "sha256": "4b0050a746e5e7f552f1a015151fc58a9b6d495bd3fc884c6ac057012a42962d"
+        }
+      ],
+      "size": 14965
+    },
+    {
+      "id": "cn-invalidation-565224-hevc-offset",
+      "title": "“偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案",
+      "kind": "curated-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B6%EF%BC%9A4W116431%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=404ccfc5228146da83a7d07b775e7348.pdf",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "c202ce4f54829c187b0fa1b93c224cf2d9f56412f7adfd640e5a955f8aed9613",
+      "pdfSize": 502705,
+      "parts": [
+        {
+          "file": "cn-invalidation-565224-hevc-offset.md",
+          "size": 104115,
+          "sha256": "14a5b841232bfe7453cc01b6326a4ec3a7c9d42c18503207e7f4c426a3e34c5a"
+        }
+      ],
+      "size": 104115
+    },
+    {
+      "id": "cn-invalidation-568592-user-interface",
+      "title": "“用于操纵用户界面元件的装置、方法和计算机可读存储介质”发明专利权无效宣告请求案",
+      "kind": "curated-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=3-%E7%AC%AC568592%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=bca7cba50d794618a521139d2df03c4b.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "4049e3d4a06fa3eb45bcff70e6a5bcf113e685f59e92c641456ad6e530b4a30b",
+      "pdfSize": 459364,
+      "parts": [
+        {
+          "file": "cn-invalidation-568592-user-interface.md",
+          "size": 70907,
+          "sha256": "44bfb2cc58eaa46d120fafeb5d0f641944edb1c5ad24d30e60533c68256c56af"
+        }
+      ],
+      "size": 70907
+    },
+    {
+      "id": "cn-invalidation-566944-rear-derailleur",
+      "title": "“机电式后拨链器”发明专利权无效宣告请求案",
+      "kind": "curated-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=4-%E7%AC%AC566944%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=5558c6d8cd634f639d7965d7f9bccadc.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "e57f4f1a7cd0c5bafb6df9bde9d5df7b0e4e70207d9eb888b65b365d26711a7a",
+      "pdfSize": 287315,
+      "parts": [
+        {
+          "file": "cn-invalidation-566944-rear-derailleur.md",
+          "size": 49820,
+          "sha256": "b8e0d34ff7eab695263a3631125b096ef5d38115746e5c3cf2c0327b52c2d106"
+        }
+      ],
+      "size": 49820
+    },
+    {
+      "id": "cn-invalidation-567442-bubble-car",
+      "title": "“玩具（泡泡战车）”外观设计专利权无效宣告请求案",
+      "kind": "curated-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=7-%E7%AC%AC567442%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=89dc863048d7451e8248f6821c721e35.pdf",
+      "pages": 7,
+      "method": "mixed",
+      "ocrPages": [
+        2,
+        7
+      ],
+      "pdfSha256": "0e6b2c75f8eac80a49712bd5c92c327a1d1694c0509d4b891f55d757a6d03eca",
+      "pdfSize": 540574,
+      "parts": [
+        {
+          "file": "cn-invalidation-567442-bubble-car.md",
+          "size": 13965,
+          "sha256": "5b655713fb19ae5896cd9ec8b9b4172c785612c6788c2fdd98a67bfe7497036e"
+        }
+      ],
+      "size": 13965
+    },
+    {
+      "id": "cn-spc-2022-zhixingzhong-370-motivation",
+      "title": "专利创造性审查中改进动机的判断",
+      "kind": "curated-case",
+      "source": "https://ipc.court.gov.cn/upload/file/2026/10/12/11/07/20261012110712_95755.pdf",
+      "pages": 4,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "e330f4879000af4c92b29ce6209ad60386722bb9c74984a96c46663dbe0f308d",
+      "pdfSize": 375523,
+      "parts": [
+        {
+          "file": "cn-spc-2022-zhixingzhong-370-motivation.md",
+          "size": 11557,
+          "sha256": "b999c23361d35a808a67c9331f07fe6dcfc0e155c9774542a4926ea6e58c7a91"
+        }
+      ],
+      "size": 11557
+    },
+    {
+      "id": "cn-spc-2022-zhixingzhong-367-combination",
+      "title": "创造性评价中结合启示的判断标准",
+      "kind": "curated-case",
+      "source": "https://ipc.court.gov.cn/upload/file/2026/09/23/16/17/20260923161736_72595.pdf",
+      "pages": 4,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "b1594601a44707888d76c098b843ed91dbf3fd29104c524a74285f587eaf8833",
+      "pdfSize": 368014,
+      "parts": [
+        {
+          "file": "cn-spc-2022-zhixingzhong-367-combination.md",
+          "size": 12811,
+          "sha256": "981197915054256ca5912f5317fcac341e6743fb2f48026eabacda457156bae0"
+        }
+      ],
+      "size": 12811
+    },
+    {
+      "id": "cn-spc-2021-zhixingzhong-994-parameter",
+      "title": "用参数表征的已知化学产品创造性的判断",
+      "kind": "curated-case",
+      "source": "https://ipc.court.gov.cn/upload/file/2026/04/22/09/05/20260422090506_70292.pdf",
+      "pages": 3,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "b5445213c42191f56e0c34f52257ef4f32d6fea0848bd50822353c2341e94196",
+      "pdfSize": 312890,
+      "parts": [
+        {
+          "file": "cn-spc-2021-zhixingzhong-994-parameter.md",
+          "size": 9732,
+          "sha256": "807691c57788382f5bacc53b69467c61fc7de7da881554f0f4a461947cdc8d4c"
+        }
+      ],
+      "size": 9732
+    },
+    {
+      "id": "cn-spc-2024-zhixingzhong-513-components",
+      "title": "创造性判断中多个组分含量能否作为一个技术特征整体考量",
+      "kind": "curated-case",
+      "source": "https://ipc.court.gov.cn/upload/file/2026/10/20/14/34/20261020143459_80926.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "268a03b375e0bd49ae9f31ec12870ccbcf48fff55d9f53756cf9d69d4b7a506a",
+      "pdfSize": 472005,
+      "parts": [
+        {
+          "file": "cn-spc-2024-zhixingzhong-513-components.md",
+          "size": 21291,
+          "sha256": "7d305734306964fc384651ccb74eda5bb59d1df8ea793b42bc6881ed9c8e735b"
+        }
+      ],
+      "size": 21291
+    },
+    {
+      "id": "us-amgen-v-sanofi",
+      "title": "安进公司诉赛诺菲公司案",
+      "kind": "curated-case",
+      "source": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
+      "pages": 23,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "319eaaf9b881f7316ced44970c5b1629bcc4dcb8d7f8f471cf03d8b58b07dcf8",
+      "pdfSize": 148659,
+      "parts": [
+        {
+          "file": "us-amgen-v-sanofi.md",
+          "size": 52225,
+          "sha256": "7e8884f63749debbdf9f1d4e9e7909b132117fdbdd941947be48bef88ac0f46b"
+        }
+      ],
+      "size": 52225
+    },
+    {
+      "id": "us-ksr-v-teleflex",
+      "title": "KSR国际公司诉泰利福公司案",
+      "kind": "curated-case",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
+      "pages": 31,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "e229b306d86602b0b497daf2b8ce890b8289a56a2299188f5fd22128f02d6379",
+      "pdfSize": 312255,
+      "parts": [
+        {
+          "file": "us-ksr-v-teleflex.md",
+          "size": 74796,
+          "sha256": "383cdb142f3b07506928a4b8420a895e8741a73130401d35957b0b54b71b98e2"
+        }
+      ],
+      "size": 74796
+    },
+    {
+      "id": "us-phillips-v-awh",
+      "title": "菲利普斯诉AWH公司案",
+      "kind": "curated-case",
+      "source": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
+      "pages": 56,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "7f5c9bddb94fddf67157e14efdb255e3653fbd91c3be0a7c9f3a7d10ba9712b0",
+      "pdfSize": 259420,
+      "parts": [
+        {
+          "file": "us-phillips-v-awh.md",
+          "size": 112659,
+          "sha256": "86a4769d3152ee7e231c45fbd5b80b6a7cf3ed0851ec45e139cc19f223951fc8"
+        }
+      ],
+      "size": 112659
+    },
+    {
+      "id": "us-ex-parte-frye",
+      "title": "Frye单方上诉案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "91dc61b66e97c5b21417a17a95899875fd1c0c4d5937964fdadc6784763d26c4",
+      "pdfSize": 385232,
+      "parts": [
+        {
+          "file": "us-ex-parte-frye.md",
+          "size": 30825,
+          "sha256": "3b5ee92d325c41854579cf1770501a5edabdba87353a9d0e8ea9b00462a7bf08"
+        }
+      ],
+      "size": 30825
+    },
+    {
+      "id": "us-alice-v-cls-bank",
+      "title": "爱丽丝公司诉CLS银行国际案",
+      "kind": "curated-case",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
+      "pages": 20,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "c72387a21243d98df34c4efd153a0d7965dd047b4f412ad49489eac9e8dd7b18",
+      "pdfSize": 328907,
+      "parts": [
+        {
+          "file": "us-alice-v-cls-bank.md",
+          "size": 46328,
+          "sha256": "9f488476255df5dc8a04cbfe3da37bf2dbe1e2ac134c8ee1490b1241c30f1118"
+        }
+      ],
+      "size": 46328
+    },
+    {
+      "id": "us-tianma-v-lg-display",
+      "title": "天马微电子诉乐金显示案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "94795d989f08462013a7179c088254ef9e04f821c9595be92fb178470b7d3b76",
+      "pdfSize": 324220,
+      "parts": [
+        {
+          "file": "us-tianma-v-lg-display.md",
+          "size": 19057,
+          "sha256": "1e2032dc37acde6f417b8f87947a3d9ab71826c33731e3de9f6835cab62a1629"
+        }
+      ],
+      "size": 19057
+    },
+    {
+      "id": "us-pacificorp-v-birchtech",
+      "title": "PacifiCorp诉Birchtech案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf",
+      "pages": 5,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "e6a12ce6860bfea67615ce7dac468d3139a92ab677de51866eaa8497b48fb0d2",
+      "pdfSize": 99522,
+      "parts": [
+        {
+          "file": "us-pacificorp-v-birchtech.md",
+          "size": 7711,
+          "sha256": "09db74d7786ff7cd8dc6249f0fc792a01a7b1844a0e352acaedb94b491abc250"
+        }
+      ],
+      "size": 7711
+    },
+    {
+      "id": "us-light-wonder-v-evolution-malta",
+      "title": "Light & Wonder诉Evolution Malta案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "5cba76995e71eae32656892dde2c1e92265f9bac30be3254f51e48e4f1407c80",
+      "pdfSize": 216697,
+      "parts": [
+        {
+          "file": "us-light-wonder-v-evolution-malta.md",
+          "size": 11890,
+          "sha256": "4c1176c9cd8bd1ddebce3ad222e89f8ef04bf596bae07e421ae5ae704f7d0195"
+        }
+      ],
+      "size": 11890
+    },
+    {
+      "id": "us-magnolia-v-kurin",
+      "title": "Magnolia Medical诉Kurin案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "2902680eaecf7812771e05578eeb7e0d75fde6d35a189412568fa1af27761515",
+      "pdfSize": 271473,
+      "parts": [
+        {
+          "file": "us-magnolia-v-kurin.md",
+          "size": 19289,
+          "sha256": "093ff1c26786adc652316184c5a5d6cd6071925ff6613db77899ff96d0011b6f"
+        }
+      ],
+      "size": 19289
+    },
+    {
+      "id": "us-lifevac-v-dcstar",
+      "title": "LifeVac诉DCSTAR案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf",
+      "pages": 4,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "bb27023ca81d8b55e6efd72435050668c8c57a056696102fc347395a64f93462",
+      "pdfSize": 90982,
+      "parts": [
+        {
+          "file": "us-lifevac-v-dcstar.md",
+          "size": 4530,
+          "sha256": "37042400b784ac1a1b9cf62119808d830dfdc419b182e776efb85dc8bd6f1a77"
+        }
+      ],
+      "size": 4530
+    },
+    {
+      "id": "us-multicolor-v-brook-whittle",
+      "title": "Multi-Color诉Brook & Whittle案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf",
+      "pages": 4,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "0001483747ec061b4557f53aad4b777f87976779b601517b3292ae8f10fadf25",
+      "pdfSize": 89753,
+      "parts": [
+        {
+          "file": "us-multicolor-v-brook-whittle.md",
+          "size": 4714,
+          "sha256": "e11d292508407db9c0445fe6902c36601841e0b82d57105a06fadbd42281154b"
+        }
+      ],
+      "size": 4714
+    },
+    {
+      "id": "us-realtek-v-parkervision",
+      "title": "Realtek诉ParkerVision案",
+      "kind": "curated-case",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf",
+      "pages": 4,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "400589424deb0ac817ab40f44cc61f17b8a6d1c1a82aeb875a8828a1f988489f",
+      "pdfSize": 108341,
+      "parts": [
+        {
+          "file": "us-realtek-v-parkervision.md",
+          "size": 4965,
+          "sha256": "e7c771676c0a5aab17c36cbde0ac7e0657c630c976e82e81bb862a335e25f18d"
+        }
+      ],
+      "size": 4965
+    },
+    {
+      "id": "us-sas-institute-v-iancu",
+      "title": "SAS研究所诉Iancu案",
+      "kind": "curated-case",
+      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-584/pdf/USREPORTS-584-357.pdf",
+      "pages": 24,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "a705115dab54e2766a78974bcb0fab99e27bc2bf732c86bc282d04bbb4fe829b",
+      "pdfSize": 306289,
+      "parts": [
+        {
+          "file": "us-sas-institute-v-iancu.md",
+          "size": 55592,
+          "sha256": "66d4ac766ad54c00bb8c07c71825a74372b5ac3e355186c0ae52d678583ca30e"
+        }
+      ],
+      "size": 55592
+    },
+    {
+      "id": "us-united-states-v-arthrex",
+      "title": "美国诉Arthrex案",
+      "kind": "curated-case",
+      "source": "https://www.supremecourt.gov/opinions/20pdf/19-1434_new_j4el.pdf",
+      "pages": 72,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "5025635ef09e885b786b5b7b50e5ddeedd040dde316b0ac73c70a613714f24af",
+      "pdfSize": 368800,
+      "parts": [
+        {
+          "file": "us-united-states-v-arthrex.md",
+          "size": 153579,
+          "sha256": "8db72a76fd0acce8af799f9b968894dda74be646697884cc1a3dc2b5651085fd"
+        }
+      ],
+      "size": 153579
+    },
+    {
+      "id": "us-lkq-v-gm",
+      "title": "LKQ诉通用汽车全球技术运营案",
+      "kind": "curated-case",
+      "source": "https://www.cafc.uscourts.gov/opinions-orders/21-2348.OPINION.5-21-2024_2321050.pdf",
+      "pages": 36,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "dca3eb91ce469d92309f40296b672bc38876dfc40ea1405594ce8957fcdbeb4f",
+      "pdfSize": 376900,
+      "parts": [
+        {
+          "file": "us-lkq-v-gm.md",
+          "size": 76072,
+          "sha256": "db6d28c0f830683ef3f2bae547f5a7244facd1fa11b46c73bc0b7dda3fd072f0"
+        }
+      ],
+      "size": 76072
+    },
+    {
+      "id": "eu-eba-g-1-24",
+      "title": "“加热气溶胶”权利要求解释案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "06ed12df8e9e38bfff1e51a5b5fc63cc83c409ea0978caf547c0e10706545dc2",
+      "pdfSize": 401919,
+      "parts": [
+        {
+          "file": "eu-eba-g-1-24.md",
+          "size": 17735,
+          "sha256": "2dc9b4a248b6dc8fffeabeb98af889720c0192129cbe34e120fd876f1326dda3"
+        }
+      ],
+      "size": 17735
+    },
+    {
+      "id": "eu-eba-g-3-14",
+      "title": "异议程序中修改后权利要求的清楚性审查案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
+      "pages": 96,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "d3cfbb2e4f7e83a8cacdc37cc7e837431d9c5ea81354ef88201ad436e7f41f01",
+      "pdfSize": 169962,
+      "parts": [
+        {
+          "file": "eu-eba-g-3-14.md",
+          "size": 186542,
+          "sha256": "8f6305f1efb1941a59c3a831b47610f470263cedb3cdb7c379d4542ddd8b901e"
+        }
+      ],
+      "size": 186542
+    },
+    {
+      "id": "eu-eba-g-1-23",
+      "title": "“太阳能电池”现有技术公开性案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf",
+      "pages": 55,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "9b54ed67905c0a4acb5154792164ac3a1fa2c85a5dcde221702e994ac9f3b172",
+      "pdfSize": 572244,
+      "parts": [
+        {
+          "file": "eu-eba-g-1-23.md",
+          "size": 103137,
+          "sha256": "ccf9846bc024cd8f78eba9ec653581238e018e26a2f7bbc3b4067b179070b859"
+        }
+      ],
+      "size": 103137
+    },
+    {
+      "id": "upc-cfi-201-2024-syngenta",
+      "title": "先正达诉Sumi Agro临时措施案",
+      "kind": "curated-case",
+      "source": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
+      "pages": 33,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "da7940b28fd516baa7d6bfc9e5580b8d6ad4145d9441bc5e41eb86409ddac134",
+      "pdfSize": 1533420,
+      "parts": [
+        {
+          "file": "upc-cfi-201-2024-syngenta.md",
+          "size": 119217,
+          "sha256": "b844b03f23b9de813a062f177b268a591a066bebef31a9c3e811f1b7d1fcd1ec"
+        }
+      ],
+      "size": 119217
+    },
+    {
+      "id": "eu-eba-g-2-21",
+      "title": "创造性判断中技术效果与后补证据案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf",
+      "pages": 75,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "765d36d89fe2817d10db1f80ecfe42c737540a1e6221b26a670b1fb44c6aaf8a",
+      "pdfSize": 576818,
+      "parts": [
+        {
+          "file": "eu-eba-g-2-21.md",
+          "size": 151115,
+          "sha256": "ed968958a85a919656123c25b99868dc74e4d0da474232081a8ba9813ed8abed"
+        }
+      ],
+      "size": 151115
+    },
+    {
+      "id": "eu-eba-g-2-24",
+      "title": "“皮肤清洁剂”异议上诉介入案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf",
+      "pages": 51,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "bbd15fe46405fbd3c7c16ddb33f2870389c0e7517dc710d65bbe47d591cd35e4",
+      "pdfSize": 734540,
+      "parts": [
+        {
+          "file": "eu-eba-g-2-24.md",
+          "size": 99851,
+          "sha256": "735ad8a2eb6ada2a3fd22c4eedc1e3f086b801974687b145d0cea2c4a22baea3"
+        }
+      ],
+      "size": 99851
+    },
+    {
+      "id": "upc-cfi-433-2024-microsoft-suinno",
+      "title": "微软诉Suinno撤销反诉案",
+      "kind": "curated-case",
+      "source": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf",
+      "pages": 21,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "59978c67cda30326d3b33cb0d5cb1c4f8ac2f794178c104dc3082b7d678e5975",
+      "pdfSize": 619449,
+      "parts": [
+        {
+          "file": "upc-cfi-433-2024-microsoft-suinno.md",
+          "size": 66328,
+          "sha256": "2a4f2597f800628e6102ce40ebdbff80b755d49c57e65a96c5e6a88b3b92aec5"
+        }
+      ],
+      "size": 66328
+    },
+    {
+      "id": "eu-eba-g-1-25",
+      "title": "“水培”权利要求修改后说明书适应性案",
+      "kind": "curated-case",
+      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g250001ex1.pdf",
+      "pages": 25,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "51c9f2eff8ae2bc378a398c90e7d759f2c153805146760396eb70435c6edb1ec",
+      "pdfSize": 476828,
+      "parts": [
+        {
+          "file": "eu-eba-g-1-25.md",
+          "size": 38286,
+          "sha256": "164aab96164fe0e34a2e695a4b46c8d037f0a7544d9e32b1b4714a3c169f37f6"
+        }
+      ],
+      "size": 38286
+    },
+    {
+      "id": "upc-cfi-319-2024-ericsson-asustek",
+      "title": "爱立信诉华硕撤销反诉案",
+      "kind": "curated-case",
+      "source": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/32d531a9-a503-4e18-b439-6927b421041a.pdf",
+      "pages": 44,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "a55842bfe1e4755157732e0cb45b3563a39715b1a3514a81ce4dc8f3f2d48634",
+      "pdfSize": 1737363,
+      "parts": [
+        {
+          "file": "upc-cfi-319-2024-ericsson-asustek.md",
+          "size": 131512,
+          "sha256": "0816b63f8284fefcbfe310fec974fef2fadf05ea3921533525e2f93e2a1f9d81"
+        }
+      ],
+      "size": 131512
+    },
+    {
+      "id": "upc-cfi-552-2025-gilead-remdesivir",
+      "title": "吉利德诉中国人民解放军军事科学院撤销案",
+      "kind": "curated-case",
+      "source": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR_checked_552_2025_final%20decision.pdf",
+      "pages": 28,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "pdfSha256": "46fe6694d92aa224957b996b6a54d96b4994d0ba3d1048c82058d619a0674a03",
+      "pdfSize": 878327,
+      "parts": [
+        {
+          "file": "upc-cfi-552-2025-gilead-remdesivir.md",
+          "size": 95368,
+          "sha256": "ca10617e2162b6fcc69f3e17ba867ed233f9f3142a2987945419a86fb5336583"
+        }
+      ],
+      "size": 95368
+    },
+    {
+      "id": "cn-pending-567474",
+      "title": "2024年度案例八：涂装后耐蚀性优异的热压成形的高强度部件及其制造方法",
+      "kind": "pending-case",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&filename=b206da59c6e84a5e929cfefda90d1d3a.pdf",
+      "pages": 18,
+      "method": "ocr",
+      "ocrPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "pdfSha256": "84a279bec16a601fdc65f5ae51ee668554f278713f31e1773825cc6d03967a06",
+      "pdfSize": 5060289,
+      "parts": [
+        {
+          "file": "cn-pending-567474.md",
+          "size": 47207,
+          "sha256": "811df586dfb76cff6b2125eb4abc38810d6d5e7fbcb0a67d355f30add7591a28"
+        }
+      ],
+      "size": 47207
+    }
+  ]
+}

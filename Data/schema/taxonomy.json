@@ -1,0 +1,389 @@
+{
+  "verifiedOn": "2026-12-29",
+  "noteZh": "案件主分类树为：法域 → 机关类别 → 机关 → 程序 → 文书类型。效力层级、法律问题、结果、专利类型、收录方式和年份是筛选标签，不进入主树。法规与指南使用单独的文件树。无法从既有字段确定的值留空，不补写。",
+  "caseTree": [
+    {
+      "id": "CN",
+      "titleZh": "中国",
+      "children": [
+        {
+          "id": "administrative",
+          "titleZh": "行政",
+          "children": [
+            {
+              "id": "cnipa-reexam-invalidation",
+              "titleZh": "国家知识产权局复审和无效审理部",
+              "children": [
+                {
+                  "id": "invalidation",
+                  "titleZh": "无效宣告",
+                  "children": [
+                    {"id": "invalidation-decision", "titleZh": "无效宣告请求审查决定"},
+                    {"id": "invalidation-closure-notice", "titleZh": "无效宣告案件结案通知书"}
+                  ]
+                },
+                {
+                  "id": "reexamination",
+                  "titleZh": "复审",
+                  "children": [
+                    {"id": "reexamination-decision", "titleZh": "复审请求审查决定"}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "judicial",
+          "titleZh": "司法",
+          "children": [
+            {
+              "id": "spc-ip-tribunal",
+              "titleZh": "最高人民法院知识产权法庭",
+              "children": [
+                {
+                  "id": "second-instance-administrative",
+                  "titleZh": "二审行政（知行终）",
+                  "children": [
+                    {"id": "second-instance-judgment", "titleZh": "二审行政判决"}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "beijing-ip-court",
+              "titleZh": "北京知识产权法院",
+              "reserved": true,
+              "children": [
+                {
+                  "id": "first-instance-administrative",
+                  "titleZh": "一审行政",
+                  "reserved": true,
+                  "children": [
+                    {"id": "first-instance-judgment", "titleZh": "一审行政判决", "reserved": true}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "US",
+      "titleZh": "美国",
+      "children": [
+        {
+          "id": "administrative",
+          "titleZh": "行政",
+          "children": [
+            {
+              "id": "uspto-ptab",
+              "titleZh": "USPTO PTAB",
+              "children": [
+                {
+                  "id": "ipr",
+                  "titleZh": "IPR",
+                  "children": [
+                    {"id": "ipr-final-written-decision", "titleZh": "IPR 终局书面决定"},
+                    {"id": "institution-decision", "titleZh": "立案决定"},
+                    {"id": "director-review-decision", "titleZh": "局长复核决定"}
+                  ]
+                },
+                {
+                  "id": "pgr",
+                  "titleZh": "PGR",
+                  "children": [
+                    {"id": "pgr-final-written-decision", "titleZh": "PGR 终局书面决定"},
+                    {"id": "institution-decision", "titleZh": "立案决定"},
+                    {"id": "director-review-decision", "titleZh": "局长复核决定"}
+                  ]
+                },
+                {
+                  "id": "ex-parte-appeal",
+                  "titleZh": "单方上诉",
+                  "children": [
+                    {"id": "ex-parte-appeal-decision", "titleZh": "单方上诉决定"}
+                  ]
+                },
+                {
+                  "id": "director-review",
+                  "titleZh": "局长复核",
+                  "children": [
+                    {"id": "director-review-decision", "titleZh": "局长复核决定"}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "judicial",
+          "titleZh": "司法",
+          "children": [
+            {
+              "id": "cafc",
+              "titleZh": "CAFC",
+              "children": [
+                {
+                  "id": "appeal",
+                  "titleZh": "上诉",
+                  "children": [
+                    {"id": "opinion", "titleZh": "判决意见"}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "scotus",
+              "titleZh": "最高法院",
+              "children": [
+                {
+                  "id": "appeal",
+                  "titleZh": "上诉",
+                  "children": [
+                    {"id": "opinion", "titleZh": "判决意见"}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EU",
+      "titleZh": "欧洲专利局",
+      "children": [
+        {
+          "id": "appeal-board",
+          "titleZh": "上诉委员会",
+          "children": [
+            {
+              "id": "epo-boards-of-appeal",
+              "titleZh": "欧洲专利局上诉委员会",
+              "children": [
+                {
+                  "id": "technical-appeal",
+                  "titleZh": "技术上诉",
+                  "children": [
+                    {"id": "t-decision", "titleZh": "技术上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "enlarged-board-referral",
+                  "titleZh": "扩大上诉委员会转交",
+                  "children": [
+                    {"id": "g-decision", "titleZh": "扩大上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "petition-for-review",
+                  "titleZh": "复核申请",
+                  "children": [
+                    {"id": "r-decision", "titleZh": "复核申请决定"}
+                  ]
+                },
+                {
+                  "id": "legal-appeal",
+                  "titleZh": "法律上诉",
+                  "children": [
+                    {"id": "j-decision", "titleZh": "法律上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "disciplinary-appeal",
+                  "titleZh": "纪律上诉",
+                  "children": [
+                    {"id": "d-decision", "titleZh": "纪律上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "protest",
+                  "titleZh": "异议抗议",
+                  "children": [
+                    {"id": "w-decision", "titleZh": "抗议决定"}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "epo-opposition-division",
+              "titleZh": "异议部",
+              "reserved": true,
+              "children": [
+                {
+                  "id": "opposition",
+                  "titleZh": "异议",
+                  "reserved": true,
+                  "children": [
+                    {"id": "opposition-decision", "titleZh": "异议决定", "reserved": true}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UPC",
+      "titleZh": "统一专利法院",
+      "children": [
+        {
+          "id": "judicial",
+          "titleZh": "司法",
+          "children": [
+            {
+              "id": "upc-court-of-first-instance",
+              "titleZh": "一审",
+              "children": [
+                {
+                  "id": "revocation-action",
+                  "titleZh": "单独撤销之诉",
+                  "children": [
+                    {"id": "revocation-decision", "titleZh": "撤销决定"}
+                  ]
+                },
+                {
+                  "id": "counterclaim-revocation",
+                  "titleZh": "反诉撤销",
+                  "children": [
+                    {"id": "counterclaim-decision", "titleZh": "反诉撤销决定"}
+                  ]
+                },
+                {
+                  "id": "provisional-measures",
+                  "titleZh": "临时措施",
+                  "children": [
+                    {"id": "provisional-measures-order", "titleZh": "临时措施命令"}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "upc-court-of-appeal",
+              "titleZh": "上诉法院",
+              "reserved": true,
+              "children": [
+                {
+                  "id": "appeal",
+                  "titleZh": "上诉",
+                  "reserved": true,
+                  "children": [
+                    {"id": "appeal-decision", "titleZh": "上诉决定", "reserved": true}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "regulationTree": [
+    {
+      "id": "CN",
+      "titleZh": "中国",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    },
+    {
+      "id": "US",
+      "titleZh": "美国",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    },
+    {
+      "id": "EU",
+      "titleZh": "欧洲专利局",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    },
+    {
+      "id": "UPC",
+      "titleZh": "统一专利法院",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    },
+    {
+      "id": "INT",
+      "titleZh": "国际",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    },
+    {
+      "id": "DE",
+      "titleZh": "德国",
+      "children": [
+        {"id": "statute", "titleZh": "法律"},
+        {"id": "implementing-rules", "titleZh": "实施细则"},
+        {"id": "examination-guidelines", "titleZh": "审查指南"},
+        {"id": "manual", "titleZh": "手册"},
+        {"id": "guidance", "titleZh": "指引"}
+      ]
+    }
+  ],
+  "tags": {
+    "authorityKind": [
+      {"id": "administrative", "titleZh": "行政"},
+      {"id": "judicial", "titleZh": "司法"},
+      {"id": "appeal-board", "titleZh": "上诉委员会"}
+    ],
+    "effectLevel": [
+      {"id": "precedential-informative", "titleZh": "先例/指导性"},
+      {"id": "typical-top-case", "titleZh": "典型/十大案件"},
+      {"id": "ordinary", "titleZh": "普通"}
+    ],
+    "outcome": [
+      {"id": "all-invalid", "titleZh": "全部无效"},
+      {"id": "partial-invalid", "titleZh": "部分无效"},
+      {"id": "maintained", "titleZh": "维持有效"},
+      {"id": "revoked-remanded", "titleZh": "撤销/发回"}
+    ],
+    "patentType": [
+      {"id": "invention", "titleZh": "发明"},
+      {"id": "utility-model", "titleZh": "实用新型"},
+      {"id": "design", "titleZh": "外观设计"}
+    ],
+    "collectionMethod": [
+      {"id": "curated", "titleZh": "精选"},
+      {"id": "catalog", "titleZh": "目录"}
+    ],
+    "documentTypeRegulation": [
+      {"id": "statute", "titleZh": "法律"},
+      {"id": "implementing-rules", "titleZh": "实施细则"},
+      {"id": "examination-guidelines", "titleZh": "审查指南"},
+      {"id": "manual", "titleZh": "手册"},
+      {"id": "guidance", "titleZh": "指引"}
+    ]
+  },
+  "reserved": {
+    "ipcField": "IPC 技术领域预留，当前不填写。"
+  }
+}

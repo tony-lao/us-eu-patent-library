@@ -4,6 +4,13 @@
   "noteEn": "Cross-jurisdiction taxonomy for invalidation and reexamination issues. Case records may use only the ids listed here.",
   "topics": [
     {
+      "id": "novelty",
+      "titleZh": "新颖性",
+      "titleEn": "Novelty",
+      "aliasesZh": ["新颖性", "novelty"],
+      "descriptionZh": "要求保护的发明或实用新型是否不属于现有技术，或外观设计是否不属于现有设计。对应中国专利法第22条第2款、第23条，美国 35 U.S.C. § 102 和 EPC 第54条。"
+    },
+    {
       "id": "sufficient-disclosure",
       "titleZh": "充分公开",
       "titleEn": "Sufficiency of disclosure / enablement",
@@ -12,7 +19,7 @@
     },
     {
       "id": "inventive-step",
-      "titleZh": "创造性/显而易见性",
+      "titleZh": "创造性/非显而易见性",
       "titleEn": "Inventive step / obviousness",
       "aliasesZh": ["创造性", "显而易见性", "非显而易见性"],
       "descriptionZh": "相对于现有技术，要求保护的发明对本领域技术人员是否显而易见。对应中国专利法第22条第3款、美国 35 U.S.C. § 103 和 EPC 第56条。"
@@ -47,7 +54,7 @@
     },
     {
       "id": "patentable-subject-matter",
-      "titleZh": "保护客体",
+      "titleZh": "可专利客体",
       "titleEn": "Patent-eligible / patentable subject matter",
       "aliasesZh": ["专利适格性", "可专利主题", "§ 101"],
       "descriptionZh": "要求保护的主题是否属于专利法保护的客体，例如美国 35 U.S.C. § 101 下的抽象概念排除，以及 EPC 第52条的可专利性起点。"

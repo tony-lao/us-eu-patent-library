@@ -4,11 +4,11 @@
 
 ## 案件库
 
-- 案件总数：33
-- 中国：14
-- 美国：12
-- 欧洲专利局：5
-- 统一专利法院：2
+- 案件总数：49
+- 中国：25
+- 美国：15
+- 欧洲专利局：6
+- 统一专利法院：3
 - 规范化案号重复：0
 - 官方链接重复：0
 
@@ -18,6 +18,15 @@
 - 其中已列入 Content/Documents.txt：2
 - 开源数据集条目：10
 - EPO 扩大委员会去重决定：145
+- EPO 全委员会去重决定：3087
+- PTAB 目录记录：346
+
+## 合并流水线
+
+- 精选案件：49
+- PTAB 源记录：346 → 目录保留 346 → 合并时因案号与决定日重复而跳过 8 → 并入 338
+- EPO 目录决定：3087 → 合并时因案号与决定日重复而跳过 5 → 并入 3082
+- 合并后唯一记录：3469
 - Zenodo 源 CSV 行数：5773
 - 仓库 PTAB 目录：346
 - 仓库 Precedents.json 判例：14
@@ -40,6 +49,7 @@
 | `eu-eba-g-1-23` | Precedents.json |
 | `eu-eba-g-2-21` | Precedents.json |
 | `eu-eba-g-2-24` | Precedents.json |
+| `eu-eba-g-1-25` | Precedents.json |
 
 ## 本次案件库中未在上述两份目录出现的记录
 
@@ -57,10 +67,25 @@
 - `cn-spc-2025-zhixingzhong-177-hindsight`
 - `cn-spc-2025-zhixingzhong-959-repeated-invalidation`
 - `cn-spc-2022-zhixingzhong-557-ecommerce-prior-design`
+- `cn-invalidation-580173-ruxolitinib`
+- `cn-invalidation-568709-degarelix`
+- `cn-invalidation-568592-user-interface`
+- `cn-invalidation-566944-rear-derailleur`
+- `cn-invalidation-566877-carrier-aggregation`
+- `cn-invalidation-581990-fruquintinib`
+- `cn-invalidation-567442-bubble-car`
+- `cn-reexamination-1694596-image-processing`
+- `cn-spc-2020-zhixingzhong-279-combination`
+- `cn-spc-2023-zhixingzhong-801-adaptation`
+- `cn-spc-2021-zhixingzhong-1226-motivation`
 - `us-amgen-v-sanofi`
 - `us-ksr-v-teleflex`
 - `us-phillips-v-awh`
 - `us-alice-v-cls-bank`
+- `us-sas-institute-v-iancu`
+- `us-united-states-v-arthrex`
+- `us-lkq-v-gm`
 - `eu-eba-g-3-14`
 - `upc-cfi-201-2024-syngenta`
 - `upc-cfi-433-2024-microsoft-suinno`
+- `upc-cfi-319-2024-ericsson-asustek`

@@ -40,7 +40,7 @@
 | Zenodo EPO BoA Headnotes & Catchwords | 2026-03 CSV 摘要与关键词 | [Zenodo record 19129523](https://zenodo.org/records/19129523) |
 | EPO 上诉委员会 2025 年年度报告 | G 1/24、G 1/23 等扩大委员会决定的官方年度记载 | [Annual report of the BoA 2025](https://link.epo.org/web/case-law-appeals/annual-reports/en-Annual-report-of-the-BoA-2025.pdf) |
 | EPO 决定全文 | G 1/24、G 3/14、G 1/23、G 2/21、G 2/24 原文 | [G 1/24 PDF](https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf) · [G 3/14 PDF](https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf) · [G 1/23 PDF](https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf) · [G 2/21 PDF](https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf) · [G 2/24 PDF](https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf) |
-| 机器可读目录 | 官方法规指引、开源数据集和扩大委员会要旨 | [`catalogs/official_guidance.json`](catalogs/official_guidance.json) · [`catalogs/open_datasets.json`](catalogs/open_datasets.json) · [`catalogs/epo_enlarged_board.json`](catalogs/epo_enlarged_board.json) |
+| 机器可读目录 | 官方法规指引、开源数据集、PTAB 目录和上诉委员会要旨 | [`catalogs/official_guidance.json`](catalogs/official_guidance.json) · [`catalogs/open_datasets.json`](catalogs/open_datasets.json) · [`catalogs/us_ptab_catalog.json`](catalogs/us_ptab_catalog.json) · [`catalogs/epo_enlarged_board.json`](catalogs/epo_enlarged_board.json) · [`catalogs/epo_boa_catalog.jsonl`](catalogs/epo_boa_catalog.jsonl) |
 | UPC Decisions & Orders | 统一专利法院决定与命令 | [UPC decisions and orders](https://www.unifiedpatentcourt.org/en/decisions-and-orders) |
 | UPC Litigation Watch · Revocation | 撤销相关公开观察，仅作线索，入库前须回到 UPC 原文 | [Revocation topic](https://www.dhenne-avocats.fr/en/upc-litigation-watch/topic/revocation/) |
 

@@ -1,7 +1,7 @@
 {
   "jurisdictionFile": "US",
   "verifiedOn": "2026-12-29",
-  "noteZh": "美国样本对齐仓库已核验的最高法院、联邦巡回上诉法院和 PTAB 原文链接，并补入已在 USPTO 先例目录核验、且尚未写入 Data/cases/us.json 的 Director Review 先例决定。",
+  "noteZh": "美国精选样本包括最高法院、联邦巡回上诉法院和已核验的 PTAB 先例。其余 PTAB 目录记录见 Data/catalogs/us_ptab_catalog.json。",
   "cases": [
     {
       "id": "us-amgen-v-sanofi",
@@ -305,6 +305,79 @@
       "relatedIds": [
         "us-magnolia-v-kurin",
         "us-tianma-v-lg-display"
+      ]
+    },
+    {
+      "id": "us-sas-institute-v-iancu",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Inter partes review appeal",
+      "caseNumber": "No. 16-969; 584 U.S. 357 (2018)",
+      "titleZh": "SAS研究所诉Iancu案",
+      "titleOrig": "SAS Institute Inc. v. Iancu",
+      "decisionDate": "2018-04-24",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314",
+        "35 U.S.C. § 318(a)"
+      ],
+      "summaryZh": "最高法院于2018年4月24日判决，专利局一旦对多方复审立案，就必须对请求人挑战的全部权利要求作出可专利性决定，不能只对部分权利要求立案审理。",
+      "headnoteOrig": "When the Patent Office institutes an inter partes review, it must decide the patentability of all of the claims the petitioner has challenged.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-584/pdf/USREPORTS-584-357.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "us-united-states-v-arthrex",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Inter partes review appeal · Appointments Clause",
+      "caseNumber": "No. 19-1434; 594 U.S. 1 (2021)",
+      "titleZh": "美国诉Arthrex案",
+      "titleOrig": "United States v. Arthrex, Inc.",
+      "decisionDate": "2021-06-21",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "U.S. Const. art. II, § 2, cl. 2",
+        "35 U.S.C. § 6"
+      ],
+      "summaryZh": "最高法院于2021年6月21日判决，行政专利法官在多方复审中作出不可复核的终局决定，与其由商务部长任命的下级官员身份不符。法院采取的补救是允许专利商标局局长对专利审判上诉委员会的决定进行审查。",
+      "headnoteOrig": "The unreviewable authority wielded by APJs during inter partes review is incompatible with their appointment by the Secretary of Commerce to an inferior office.",
+      "officialUrl": "https://www.supremecourt.gov/opinions/20pdf/19-1434_new_j4el.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-sas-institute-v-iancu"
+      ]
+    },
+    {
+      "id": "us-lkq-v-gm",
+      "jurisdiction": "US",
+      "authority": "United States Court of Appeals for the Federal Circuit",
+      "procedure": "En banc appeal from PTAB inter partes review",
+      "caseNumber": "No. 21-2348; IPR2020-00534",
+      "titleZh": "LKQ诉通用汽车全球技术运营案",
+      "titleOrig": "LKQ Corp. v. GM Global Technology Operations LLC",
+      "decisionDate": "2024-05-21",
+      "status": "En banc decision · Federal Circuit",
+      "topics": [
+        "inventive-step",
+        "design-distinctiveness"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 103"
+      ],
+      "summaryZh": "联邦巡回上诉法院全席于2024年5月21日判决，推翻外观设计显而易见性判断中 Rosen-Durling 测试的僵硬要求，并撤销专利审判上诉委员会关于非显而易见性的认定，发回重审。",
+      "headnoteOrig": "We overrule the Rosen-Durling test requirements that the primary reference must be “basically the same” as the challenged design claim and that any secondary references must be “so related” to the primary reference that features in one would suggest application of those features to the other.",
+      "officialUrl": "https://www.cafc.uscourts.gov/opinions-orders/21-2348.OPINION.5-21-2024_2321050.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-ksr-v-teleflex"
       ]
     }
   ]

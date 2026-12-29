@@ -1,7 +1,7 @@
 {
   "jurisdictionFile": "EU",
   "verifiedOn": "2026-12-29",
-  "noteZh": "欧洲样本包括 EPO 扩大上诉委员会决定和统一专利法院决定。G 2/21、G 2/24 与 UPC 撤销决定均对照官方原文补入。",
+  "noteZh": "欧洲精选样本包括 EPO 扩大上诉委员会决定和统一专利法院决定。全量上诉委员会要旨目录见 Data/catalogs/epo_boa_catalog.jsonl。",
   "cases": [
     {
       "id": "eu-eba-g-1-24",
@@ -191,6 +191,63 @@
       "relatedIds": [
         "eu-eba-g-3-14",
         "upc-cfi-201-2024-syngenta"
+      ]
+    },
+    {
+      "id": "eu-eba-g-1-25",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/25",
+      "titleZh": "“水培”权利要求修改后说明书适应性案",
+      "titleOrig": "G 1/25 (Hydroponics)",
+      "decisionDate": "2026-09-03",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits",
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 123(2)",
+        "EPC Article 123(3)"
+      ],
+      "summaryZh": "扩大上诉委员会于2026年9月3日作出 G 1/25 决定。权利要求在欧洲专利局部门程序或上诉程序中被修改后，如果修改导致权利要求与说明书及附图不一致，并因此不符合公约相关条款，则必须修改说明书及附图以消除该不一致。",
+      "headnoteOrig": "If the claims of a European patent, or patent application, are amended during proceedings before the departments of the EPO, or in appeal proceedings, and the amendment introduces an inconsistency between the amended claims and the description, including any drawings, of the patent, or application, and because of that inconsistency Articles 52 to 57, 76(1), 83, 84, 123(2) or 123(3) EPC are not complied with, it is necessary to adapt the description, including any drawings, to the amended claims so as to remove that inconsistency.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g250001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "eu-eba-g-3-14"
+      ]
+    },
+    {
+      "id": "upc-cfi-319-2024-ericsson-asustek",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Milan Local Division",
+      "procedure": "Infringement action and counterclaim for revocation",
+      "caseNumber": "UPC_CFI_319/2024; UPC_CFI_728/2024",
+      "titleZh": "爱立信诉华硕撤销反诉案",
+      "titleOrig": "Telefonaktiebolaget LM Ericsson v. ASUSTeK",
+      "decisionDate": "2026-11-06",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "amendment-limits",
+        "claim-construction",
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 123(3)",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院米兰地方分庭于2026年11月6日就 EP 3 076 673 作出决定，以修改超范围和缺乏新颖性为由宣告该专利全部撤销，并驳回修改申请和侵权诉讼。决定还讨论了标准组织文件服务器上的文件何时构成向公众公开。",
+      "headnoteOrig": "Having regard to Art. 84 EPC and Art. 123(3) EPC, the requirement of legal certainty disallows the introduction of an evident lack of clarity into the patent claims if this lack is suitable to create variable scopes of protection depending on selective limiting effects that could be derived from the description without excluding a violation of Art. 123(3) EPC.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/32d531a9-a503-4e18-b439-6927b421041a.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14",
+        "upc-cfi-433-2024-microsoft-suinno"
       ]
     }
   ]

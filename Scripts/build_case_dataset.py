@@ -31,6 +31,10 @@ INDEX_PATH = DATA / "INDEX.md"
 DEDUP_PATH = DATA / "DEDUP_REPORT.md"
 CSV_PATH = EXPORT_DIR / "cases.csv"
 JSONL_PATH = EXPORT_DIR / "cases.jsonl"
+MERGED_CSV_PATH = EXPORT_DIR / "all_cases_merged.csv"
+MERGED_JSONL_PATH = EXPORT_DIR / "all_cases_merged.jsonl"
+PTAB_CATALOG_PATH = CATALOGS_DIR / "us_ptab_catalog.json"
+EPO_FULL_PATH = CATALOGS_DIR / "epo_boa_catalog.jsonl"
 PTAB_PATH = ROOT / "Content" / "PTAB Links" / "decisions.json"
 PRECEDENTS_PATH = ROOT / "Sources" / "PatentPractice" / "Resources" / "Precedents.json"
 DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
@@ -235,12 +239,17 @@ def normalize_case_key(jurisdiction, case_number):
     appeal = re.search(r"APPEAL\s*(\d{4}-\d{6})", text)
     if appeal:
         keys.append(f"APPEAL-{appeal.group(1)}")
+    for match in re.finditer(r"\b(\d{4}-\d{6})\b", text):
+        keys.append(f"APPEAL-{match.group(1)}")
     docket = re.search(r"NO\.\s*(\d{2}-\d+)", text)
     if docket:
         keys.append(f"SCOTUS-{docket.group(1)}")
-    eba = re.search(r"\b([GR])\s*(\d+)/(\d{2})\b", text)
+    eba = re.search(r"\b([GRTJDW])\s*0*(\d+)\s*/\s*(\d{2})\b", text)
     if eba:
         keys.append(f"{eba.group(1)}{int(eba.group(2))}/{eba.group(3)}")
+    compact_eba = re.search(r"\b([GRTJDW])0*(\d{1,4})/(\d{2})\b", compact)
+    if compact_eba:
+        keys.append(f"{compact_eba.group(1)}{int(compact_eba.group(2))}/{compact_eba.group(3)}")
     upc = re.search(r"UPC_CFI_\d+/\d{4}", compact)
     if upc:
         keys.append(upc.group(0))
@@ -249,7 +258,12 @@ def normalize_case_key(jurisdiction, case_number):
         keys.append(cn_file.group(1))
     if not keys:
         keys.append(compact)
-    return [f"{jurisdiction}|{key}" for key in keys]
+    unique = []
+    for key in keys:
+        item = f"{jurisdiction}|{key}"
+        if item not in unique:
+            unique.append(item)
+    return unique
 
 
 def enforce_case_dedup(cases):
@@ -432,7 +446,7 @@ def markdown_escape(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
-def dedup_report_text(cases, catalogs, overlap):
+def dedup_report_text(cases, catalogs, overlap, stats):
     counts = {name: 0 for name in JURISDICTIONS}
     for record in cases:
         counts[record["jurisdiction"]] += 1
@@ -457,6 +471,15 @@ def dedup_report_text(cases, catalogs, overlap):
         f"- 其中已列入 Content/Documents.txt：{sum(1 for item in catalogs['guidance']['items'] if item.get('inContentDocuments'))}",
         f"- 开源数据集条目：{len(catalogs['datasets']['items'])}",
         f"- EPO 扩大委员会去重决定：{catalogs['epo']['decisionCount']}",
+        f"- EPO 全委员会去重决定：{stats['epoCatalog']}",
+        f"- PTAB 目录记录：{stats['ptabCatalog']}",
+        "",
+        "## 合并流水线",
+        "",
+        f"- 精选案件：{stats['curated']}",
+        f"- PTAB 源记录：{stats['ptabRaw']} → 目录保留 {stats['ptabCatalog']} → 合并时因案号与决定日重复而跳过 {stats['ptabOverlap']} → 并入 {stats['ptabMerged']}",
+        f"- EPO 目录决定：{stats['epoCatalog']} → 合并时因案号与决定日重复而跳过 {stats['epoOverlap']} → 并入 {stats['epoMerged']}",
+        f"- 合并后唯一记录：{stats['final']}",
         f"- Zenodo 源 CSV 行数：{catalogs['epo']['sourceRowCount']}",
         f"- 仓库 PTAB 目录：{overlap['ptabCount']}",
         f"- 仓库 Precedents.json 判例：{overlap['precedentCount']}",
@@ -487,7 +510,7 @@ def dedup_report_text(cases, catalogs, overlap):
     return "\n".join(lines)
 
 
-def index_text(cases, topics, catalogs, overlap):
+def index_text(cases, topics, catalogs, overlap, stats):
     lines = [
         "# 中美欧专利无效与复审先例索引",
         "",
@@ -510,6 +533,8 @@ def index_text(cases, topics, catalogs, overlap):
         "- 规范化案号重复：0",
         f"- 与 PTAB 目录或 Precedents.json 重叠：{len(overlap['overlap'])}",
         f"- EPO 扩大委员会目录决定数：{catalogs['epo']['decisionCount']}",
+        f"- 合并主库记录数：{stats['final']}",
+        "- 合并导出：[`exports/all_cases_merged.csv`](exports/all_cases_merged.csv)、[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)",
         "",
         "## 按法域",
         "",
@@ -619,12 +644,136 @@ def write_if_changed(path, text, encoding):
     return True
 
 
-def generated_artifacts(cases, topics, catalogs, overlap):
+def catalog_case(record, jurisdiction, authority, procedure):
+    headnote = record.get("headnote") or record.get("headnoteOrig") or record.get("titleOrig") or record["id"]
+    return {
+        "id": record["id"],
+        "jurisdiction": jurisdiction,
+        "authority": authority,
+        "procedure": procedure,
+        "caseNumber": record.get("caseNumber") or record.get("decisionNumber"),
+        "titleZh": record.get("titleZh") or record.get("decisionNumber") or record["id"],
+        "titleOrig": record.get("titleOrig") or record.get("decisionNumber") or record["id"],
+        "decisionDate": record.get("decisionDate") or record.get("caseYear"),
+        "status": record.get("status") or "Catalog record",
+        "topics": record.get("topics") or ["ex-parte-appeal"],
+        "legalBasis": record.get("legalBasis") or ["See official decision"],
+        "summaryZh": record.get("summaryZh") or "本条由批量目录导入。决定日如仅有年份，表示来源未提供完整决定日。权威文本以官方原文为准。",
+        "headnoteOrig": headnote if str(headnote).strip() else "Headnote not included in the source extract.",
+        "officialUrl": record["officialUrl"],
+        "verifiedOn": record.get("verifiedOn") or "2026-12-29",
+        "relatedIds": [],
+    }
+
+
+def load_bulk_catalogs():
+    ptab = load_json(PTAB_CATALOG_PATH)
+    if ptab.get("recordCount") != len(ptab.get("records") or []):
+        raise DatasetError("us_ptab_catalog.json 的 recordCount 与 records 数量不一致")
+    epo_rows = []
+    for line in EPO_FULL_PATH.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            epo_rows.append(json.loads(line))
+    if not epo_rows:
+        raise DatasetError("epo_boa_catalog.jsonl 为空")
+    seen = set()
+    for item in epo_rows:
+        if item["decisionNumber"] in seen:
+            raise DatasetError(f"EPO 目录决定号重复：{item['decisionNumber']}")
+        seen.add(item["decisionNumber"])
+    return ptab, epo_rows
+
+
+def merge_master(curated, ptab, epo_rows):
+    merged = []
+    occupied = {}
+    stats = {
+        "curated": len(curated),
+        "ptabRaw": ptab["sourceRowCount"],
+        "ptabCatalog": ptab["recordCount"],
+        "epoRaw": None,
+        "epoCatalog": len(epo_rows),
+        "ptabMerged": 0,
+        "epoMerged": 0,
+        "ptabOverlap": 0,
+        "epoOverlap": 0,
+    }
+
+    def keys_for(record):
+        return normalize_case_key(record["jurisdiction"], record["caseNumber"])
+
+    def dated_keys(record):
+        return [f"{key}|{record['decisionDate']}" for key in keys_for(record)]
+
+    curated_keys = set()
+    for record in curated:
+        merged.append(record)
+        for key in keys_for(record):
+            curated_keys.add(key)
+            occupied.setdefault(key, record["id"])
+        for key in dated_keys(record):
+            occupied.setdefault(key, record["id"])
+
+    def absorb(record, overlap_name, merged_name):
+        if any(key in curated_keys for key in keys_for(record)):
+            stats[overlap_name] += 1
+            return
+        keys = dated_keys(record)
+        if any(key in occupied for key in keys):
+            stats[overlap_name] += 1
+            return
+        merged.append(record)
+        stats[merged_name] += 1
+        for key in keys:
+            occupied[key] = record["id"]
+
+    for record in ptab["records"]:
+        absorb(catalog_case(record, "US", record["authority"], record["procedure"]), "ptabOverlap", "ptabMerged")
+    for item in epo_rows:
+        record = catalog_case(
+            {
+                "id": item["id"],
+                "decisionNumber": item["decisionNumber"],
+                "caseYear": item["caseYear"],
+                "headnote": item.get("headnote"),
+                "officialUrl": item["officialUrl"],
+                "topics": ["ex-parte-appeal"] if item["caseCode"] in {"T", "J", "D", "W"} else ["amendment-limits"],
+            },
+            "EU",
+            "EPO Boards of Appeal",
+            f"EPO {item['caseCode']} decision headnote catalog",
+        )
+        absorb(record, "epoOverlap", "epoMerged")
+    stats["final"] = len(merged)
+    return merged, stats
+
+
+def merged_csv_text(cases):
+    buffer = io.StringIO()
+    writer = csv.DictWriter(buffer, fieldnames=list(REQUIRED_FIELDS), lineterminator="\n")
+    writer.writeheader()
+    for record in sorted_cases(cases):
+        row = {}
+        for field in REQUIRED_FIELDS:
+            value = record[field]
+            row[field] = "|".join(value) if isinstance(value, list) else value
+        writer.writerow(row)
+    return buffer.getvalue()
+
+
+def merged_jsonl_text(cases):
+    lines = [json.dumps(record, ensure_ascii=False, separators=(",", ":")) for record in sorted_cases(cases)]
+    return "\n".join(lines) + ("\n" if lines else "")
+
+
+def generated_artifacts(cases, topics, catalogs, overlap, merged, stats):
     return {
         CSV_PATH: (csv_text(cases), "utf-8-sig"),
         JSONL_PATH: (jsonl_text(cases), "utf-8"),
-        INDEX_PATH: (index_text(cases, topics, catalogs, overlap), "utf-8"),
-        DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap), "utf-8"),
+        MERGED_CSV_PATH: (merged_csv_text(merged), "utf-8-sig"),
+        MERGED_JSONL_PATH: (merged_jsonl_text(merged), "utf-8"),
+        INDEX_PATH: (index_text(cases, topics, catalogs, overlap, stats), "utf-8"),
+        DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap, stats), "utf-8"),
     }
 
 
@@ -668,6 +817,9 @@ def main(argv=None):
         ),
         "epo": load_epo_catalog(),
     }
+    ptab_catalog, epo_rows = load_bulk_catalogs()
+    merged, stats = merge_master(cases, ptab_catalog, epo_rows)
+    stats["epoRaw"] = catalogs["epo"]["sourceRowCount"]
     known_document_urls = document_urls()
     for item in catalogs["guidance"]["items"]:
         flagged = normalize_url(item["officialUrl"]) in known_document_urls
@@ -676,20 +828,20 @@ def main(argv=None):
                 f"{item['id']} 的 inContentDocuments 与 Content/Documents.txt 不一致"
             )
     overlap = cross_catalog_overlap(cases)
-    artifacts = generated_artifacts(cases, topics, catalogs, overlap)
+    artifacts = generated_artifacts(cases, topics, catalogs, overlap, merged, stats)
 
     if args.check:
         mismatches = check_artifacts(artifacts)
         if mismatches:
             raise DatasetError("；".join(mismatches))
-        print(f"OK · {len(cases)} cases · generated files match sources")
+        print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases · generated files match sources")
         return 0
 
     changed = []
     for path, (text, encoding) in artifacts.items():
         if write_if_changed(path, text, encoding):
             changed.append(str(path.relative_to(ROOT)))
-    print(f"OK · {len(cases)} cases")
+    print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases")
     if changed:
         print("updated: " + ", ".join(changed))
     else:

@@ -6,11 +6,13 @@ on:
       - "Data/**"
       - "Scripts/build_case_dataset.py"
       - "Scripts/import_epo_headnotes.py"
+      - "Scripts/import_ptab_catalog.py"
   push:
     paths:
       - "Data/**"
       - "Scripts/build_case_dataset.py"
       - "Scripts/import_epo_headnotes.py"
+      - "Scripts/import_ptab_catalog.py"
 
 jobs:
   validate-dataset:

@@ -1,0 +1,34 @@
+name: Validate HTML reader
+
+on:
+  pull_request:
+    paths:
+      - "Data/**"
+      - "Content/Documents.txt"
+      - "Content/Originals/Index.json"
+      - "Content/PTAB Links/decisions.json"
+      - "Scripts/build_html_reader.py"
+      - "Web/index.html"
+      - ".github/workflows/build-html-reader.yml"
+  push:
+    paths:
+      - "Data/**"
+      - "Content/Documents.txt"
+      - "Content/Originals/Index.json"
+      - "Content/PTAB Links/decisions.json"
+      - "Scripts/build_html_reader.py"
+      - "Web/index.html"
+      - ".github/workflows/build-html-reader.yml"
+
+jobs:
+  validate-html-reader:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check HTML reader is current
+        run: python3 -B Scripts/build_html_reader.py --check

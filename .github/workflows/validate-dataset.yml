@@ -1,0 +1,24 @@
+name: Validate dataset
+
+on:
+  pull_request:
+    paths:
+      - "Data/**"
+      - "Scripts/build_case_dataset.py"
+  push:
+    paths:
+      - "Data/**"
+      - "Scripts/build_case_dataset.py"
+
+jobs:
+  validate-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate case dataset
+        run: python3 -B Scripts/build_case_dataset.py --check

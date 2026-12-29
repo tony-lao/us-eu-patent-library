@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tony-lao/us-eu-patent-library/Data/schema/case.schema.json",
+  "title": "Cross-jurisdiction patent invalidation and reexamination case",
+  "description": "Unified case record for the CN/US/EU patent invalidation and reexamination precedent library. Chinese summaries sit beside original-language titles and headnotes. Topic IDs must exist in Data/schema/topics.json. relatedIds must point to other case ids in Data/cases/*.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "jurisdiction",
+    "authority",
+    "procedure",
+    "caseNumber",
+    "titleZh",
+    "titleOrig",
+    "decisionDate",
+    "status",
+    "topics",
+    "legalBasis",
+    "summaryZh",
+    "headnoteOrig",
+    "officialUrl",
+    "verifiedOn",
+    "relatedIds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Stable unique identifier used by relatedIds and generated indexes."
+    },
+    "jurisdiction": {
+      "type": "string",
+      "enum": ["CN", "US", "EU", "UPC"],
+      "description": "CN = China, US = United States, EU = EPO/EPC, UPC = Unified Patent Court."
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Issuing body, for example CNIPA, Supreme People's Court IP Tribunal, USPTO PTAB, EPO Enlarged Board of Appeal, or a UPC division."
+    },
+    "procedure": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Procedural posture, such as invalidation, reexamination, IPR Director Review, EPO referral, or UPC provisional measures."
+    },
+    "caseNumber": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Official docket, decision number, or citation as published by the issuing authority."
+    },
+    "titleZh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Chinese title used for browsing and search."
+    },
+    "titleOrig": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Title in the original language of the decision."
+    },
+    "decisionDate": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-[0-9]{2}-[0-9]{2})?$",
+      "description": "ISO date YYYY-MM-DD, or YYYY when only the year is officially confirmed."
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Procedural or precedential status, such as final decision, precedential Director Review, or maintained patent."
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Topic IDs from Data/schema/topics.json."
+    },
+    "legalBasis": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Statutory, rule, or guideline citations actually applied or discussed."
+    },
+    "summaryZh": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Chinese holding summary. Consult the official text for the authoritative wording."
+    },
+    "headnoteOrig": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Original-language headnote, syllabus excerpt, or 决定要点."
+    },
+    "officialUrl": {
+      "type": "string",
+      "pattern": "^https?://",
+      "description": "Official public URL for the decision, communiqué, or issuing-authority page."
+    },
+    "verifiedOn": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Date on which the record was checked against the official source."
+    },
+    "relatedIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Same-jurisdiction or cross-jurisdiction related case IDs. Use an empty array when none are recorded."
+    }
+  }
+}

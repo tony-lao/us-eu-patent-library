@@ -1,0 +1,178 @@
+{
+  "jurisdictionFile": "US",
+  "verifiedOn": "2026-12-29",
+  "noteZh": "美国样本对齐仓库已核验的最高法院、联邦巡回上诉法院和 PTAB 原文链接，并补入 2026 年 USPTO 指定为先例的 Director Review 决定。",
+  "cases": [
+    {
+      "id": "us-amgen-v-sanofi",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · enablement",
+      "caseNumber": "No. 21-757; 598 U.S. 594 (2023)",
+      "titleZh": "安进公司诉赛诺菲公司案",
+      "titleOrig": "Amgen Inc. v. Sanofi",
+      "decisionDate": "2023-05-18",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 112(a)"
+      ],
+      "summaryZh": "最高法院一致维持联邦巡回上诉法院判决，认定 Amgen 未能使本领域技术人员实施其权利要求所覆盖的全部抗体。权利要求以结合特定 PCSK9 残基并阻断 PCSK9 与 LDL 受体结合的功能界定整个抗体属；说明书虽记载 26 个抗体的氨基酸序列及寻找其他功能抗体的方法，但仍不足以使整个权利要求范围得到实施。判决重申：权利要求主张的范围越广，说明书需要使技术人员能够实施的范围也越广。",
+      "headnoteOrig": "The courts below correctly concluded that Amgen failed “to enable any person skilled in the art . . . to make and use the [invention]” as defined by the relevant claims.",
+      "officialUrl": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-invalidation-581892-cmet-polymorph"
+      ]
+    },
+    {
+      "id": "us-ksr-v-teleflex",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · obviousness",
+      "caseNumber": "No. 04-1350; 550 U.S. 398 (2007)",
+      "titleZh": "KSR国际公司诉泰利福公司案",
+      "titleOrig": "KSR International Co. v. Teleflex Inc.",
+      "decisionDate": "2007-04-30",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 103"
+      ],
+      "summaryZh": "最高法院认为联邦巡回上诉法院以狭窄、僵硬的方式适用 teaching-suggestion-motivation 测试，不符合 35 U.S.C. § 103 及本院先例。显而易见性判断应回到 Graham 框架，考虑本领域普通技术人员的常识、市场需求和已知要素的可预见组合。将现有可获得的传感器安装到 Asano 踏板的固定枢轴上，属于普通技术人员能够完成且效果可预见的设计步骤，因此 Engelgau 专利权利要求 4 因显而易见而无效。",
+      "headnoteOrig": "The Federal Circuit addressed the obviousness question in a narrow, rigid manner inconsistent with §103 and this Court’s precedents. KSR provided convincing evidence that mounting an available sensor on a fixed pivot point of the Asano pedal was a design step well within the grasp of a person of ordinary skill in the relevant art and that the benefit of doing so would be obvious.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-reexamination-1927206-wzr-metallography"
+      ]
+    },
+    {
+      "id": "us-phillips-v-awh",
+      "jurisdiction": "US",
+      "authority": "United States Court of Appeals for the Federal Circuit",
+      "procedure": "En banc claim construction appeal",
+      "caseNumber": "Nos. 03-1269, 03-1286; 415 F.3d 1303 (Fed. Cir. 2005) (en banc)",
+      "titleZh": "菲利普斯诉AWH公司案",
+      "titleOrig": "Phillips v. AWH Corp.",
+      "decisionDate": "2005-07-12",
+      "status": "En banc decision · Federal Circuit",
+      "topics": [
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 112"
+      ],
+      "summaryZh": "联邦巡回上诉法院全席判决重申，权利要求术语应赋予其在发明所属领域普通技术人员理解下的通常含义，该含义结合专利说明书、附图和审查档案等内部证据确定。说明书始终是理解争议术语的高度相关证据；法院同时警告，不得把权利要求限制在说明书实施例上，也不得脱离权利要求文本本身。",
+      "headnoteOrig": "The specification is always highly relevant to the claim construction analysis. Usually, it is dispositive; it is the single best guide to the meaning of a disputed term.",
+      "officialUrl": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24"
+      ]
+    },
+    {
+      "id": "us-ex-parte-frye",
+      "jurisdiction": "US",
+      "authority": "USPTO Board of Patent Appeals and Interferences",
+      "procedure": "Ex parte appeal",
+      "caseNumber": "Appeal 2009-006013",
+      "titleZh": "Frye单方上诉案",
+      "titleOrig": "Ex parte Frye",
+      "decisionDate": "2010-02-26",
+      "status": "Precedential · BPAI",
+      "topics": [
+        "ex-parte-appeal",
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 6(b)",
+        "35 U.S.C. § 134",
+        "37 C.F.R. § 41.37"
+      ],
+      "summaryZh": "美国专利商标局上诉委员会先例性决定明确，单方上诉中委员会根据上诉人指出的争点审查审查员驳回是否存在错误。上诉人未提出的论点或未争议的驳回方面，委员会一般不予主动审查。本案中，委员会根据上诉人提出的争点撤销了显而易见性驳回。",
+      "headnoteOrig": "The panel then reviews the obviousness rejection for error based upon the issues identified by appellant, and in light of the arguments and evidence produced thereon.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-reexamination-1927206-wzr-metallography"
+      ]
+    },
+    {
+      "id": "us-alice-v-cls-bank",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · subject-matter eligibility",
+      "caseNumber": "No. 13-298; 573 U.S. 208 (2014)",
+      "titleZh": "爱丽丝公司诉CLS银行国际案",
+      "titleOrig": "Alice Corp. v. CLS Bank International",
+      "decisionDate": "2014-06-19",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "patentable-subject-matter"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 101"
+      ],
+      "summaryZh": "最高法院一致认定涉案权利要求指向以第三方中介降低结算风险的抽象概念，属于 35 U.S.C. § 101 的默示例外。仅以通用计算机实施该抽象概念，无论是方法、系统还是介质权利要求，都不能将其转化为适格的专利客体。仅仅在抽象思想上附加“用计算机实现”，不足以提供可专利的发明构思。",
+      "headnoteOrig": "Because the claims are drawn to a patent-ineligible abstract idea, they are not patent eligible under §101. The introduction of a computer into the claims does not alter the analysis.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "us-tianma-v-lg-display",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-01579, Paper 12",
+      "titleZh": "天马微电子诉乐金显示案",
+      "titleOrig": "Tianma Microelectronics Co., Ltd. v. LG Display Co., Ltd.",
+      "decisionDate": "2026-03-18",
+      "status": "Precedential · Director Review · designated 2026-03-18",
+      "topics": [
+        "petitioner-standing",
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 311(a)",
+        "35 U.S.C. § 312(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定认定，外国政府不得作为 AIA 程序的请求人。请求人若未提供充分的论述和证据，使专利局能够判断请求书是否识别了全部实际利益方，已作出的立案决定可被撤销并拒绝立案。该决定于 2026 年 3 月 18 日作出并同日指定为先例。",
+      "headnoteOrig": "AIA § 312(a) — holding that a foreign government is not permitted to be a petitioner in an AIA proceeding, and vacating and denying institution where Petitioner has not provided sufficient argument and evidence for the Office to determine whether the Petition identifies all RPIs.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-pacificorp-v-birchtech"
+      ]
+    },
+    {
+      "id": "us-pacificorp-v-birchtech",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-00687, IPR2025-00688, IPR2025-00717, IPR2025-00718, Paper 40",
+      "titleZh": "PacifiCorp诉Birchtech案",
+      "titleOrig": "PacifiCorp v. Birchtech Corp.",
+      "decisionDate": "2026-01-12",
+      "status": "Precedential · Director Review · designated 2026-01-12",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定撤销了对同一专利两份平行请求的立案。两份请求针对相同权利要求，但分别依据不同的优先权日主张现有技术。决定指出，此种情形下委员会通常最多应对每件专利的一份请求立案，并在必要时裁决优先权争议。该决定于 2026 年 1 月 12 日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — vacating decisions granting institution of two parallel petitions where the petitions each challenge the same claims under different priority dates for the challenged patents, and remanding for the Board to institute at most one petition challenging each patent, and decide the priority issue if necessary.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-tianma-v-lg-display"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "jurisdictionFile": "EU",
+  "verifiedOn": "2026-12-29",
+  "noteZh": "欧洲样本包括 EPO 扩大上诉委员会决定和统一专利法院慕尼黑地方分庭命令。G 1/23 的决定日与要旨同时对照 EPO 上诉委员会 2025 年年度报告。",
+  "cases": [
+    {
+      "id": "eu-eba-g-1-24",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/24",
+      "titleZh": "“加热气溶胶”权利要求解释案",
+      "titleOrig": "G 1/24 (Heated aerosol)",
+      "decisionDate": "2025-06-18",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "EPC Articles 52 to 57",
+        "EPC Article 69",
+        "EPC Article 84",
+        "Protocol on the Interpretation of Article 69 EPC"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年6月18日作出 G 1/24 决定。判断 EPC 第52至57条可专利性时，权利要求是起点和基础；解释权利要求时始终应当查阅说明书和附图，而不限于权利要求单独阅读时含糊不清的情形。委员会同时指出，其结论与统一专利法院上诉法院当时的权利要求解释实践相一致。",
+      "headnoteOrig": "The claims are the starting point and the basis for assessing the patentability of an invention under Articles 52 to 57 EPC. The description and drawings shall always be consulted to interpret the claims when assessing the patentability of an invention under Articles 52 to 57 EPC, and not only if the person skilled in the art finds a claim to be unclear or ambiguous when read in isolation.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-phillips-v-awh",
+        "upc-cfi-201-2024-syngenta"
+      ]
+    },
+    {
+      "id": "eu-eba-g-3-14",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 3/14",
+      "titleZh": "异议程序中修改后权利要求的清楚性审查案",
+      "titleOrig": "G 3/14 (Clarity of amended claims in opposition)",
+      "decisionDate": "2015-03-24",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 101(3)",
+        "EPC Article 100"
+      ],
+      "summaryZh": "扩大上诉委员会于2015年3月24日作出 G 3/14 决定。为适用 EPC 第101条第3款判断修改后的专利是否符合公约要求，只有在修改引入了对第84条的不符合，并且仅在该修改所引入的范围内，才可以审查权利要求是否符合第84条。不清楚本身不是第100条规定的异议理由。",
+      "headnoteOrig": "In considering whether, for the purposes of Article 101(3) EPC, a patent as amended meets the requirements of the EPC, the claims of the patent may be examined for compliance with the requirements of Article 84 EPC only when, and then only to the extent that the amendment introduces non-compliance with Article 84 EPC.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "eu-eba-g-1-23",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/23",
+      "titleZh": "“太阳能电池”现有技术公开性案",
+      "titleOrig": "G 1/23 (Solar cell)",
+      "decisionDate": "2025-07-02",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 54(2)",
+        "EPC Article 56",
+        "EPC Article 83"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年7月2日作出 G 1/23 决定。申请日前已投放市场的产品，不能仅因本领域技术人员当时无法分析或重现其组成或内部结构，就被排除在 EPC 第54条第2款的现有技术之外。关于该产品在申请日前已向公众提供的技术信息，同样构成现有技术。EPO 上诉委员会 2025 年年度报告亦记载了这一结论。",
+      "headnoteOrig": "A product put on the market before the date of filing of a European patent application cannot be excluded from the state of the art within the meaning of Article 54(2) EPC for the sole reason that its composition or internal structure could not be analysed and reproduced by the skilled person before that date.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "upc-cfi-201-2024-syngenta",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Munich Local Division",
+      "procedure": "Application for provisional measures",
+      "caseNumber": "UPC_CFI_201/2024; ORD_47657/2024",
+      "titleZh": "先正达诉Sumi Agro临时措施案",
+      "titleOrig": "Syngenta Limited v. Sumi Agro Limited and Sumi Agro Europe Limited",
+      "decisionDate": "2024-08-27",
+      "status": "Order granting provisional measures",
+      "topics": [
+        "provisional-measures-validity",
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "UPCA Article 62(1) and 62(4)",
+        "UPC Rules of Procedure Rule 211.2",
+        "UPCA Article 25"
+      ],
+      "summaryZh": "统一专利法院慕尼黑地方分庭于2024年8月27日就 EP 2 152 073 作出临时措施命令。分庭认为，在临时措施程序中无法对专利有效性的全部抗辩作无效程序式的全面审查，通常应将详细审查的无效论点限制在被申请人认为最有力的三项。若法院认为涉案专利更有可能无效，则不具备授予临时措施所需的足够确定性。本案中，分庭认定专利有效性已达到授予临时措施所需的程度，并发布禁令。",
+      "headnoteOrig": "Such \"sufficient certainty\" is lacking if the court considers it more likely than not that the patent in suit is invalid.",
+      "officialUrl": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24"
+      ]
+    }
+  ]
+}

@@ -10733,7 +10733,7 @@
       "titleZh": "NXP USA, Inc. v. Impinj, Inc.",
       "titleOrig": "NXP USA, Inc. v. Impinj, Inc.",
       "decisionDate": "2022-09-07",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10756,7 +10756,8 @@
       "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision",
-      "outcomePhrase": "institution or petition denied"
+      "outcomePhrase": "institution or petition denied",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-ac8dcae392ec03a4",
@@ -10767,7 +10768,7 @@
       "titleZh": "SharkNinja Operating LLC v. iRobot Corp.",
       "titleOrig": "SharkNinja Operating LLC v. iRobot Corp.",
       "decisionDate": "2020-10-06",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10795,7 +10796,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 11
+      "paper": 11,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-1a5f20075b4554ca",
@@ -10806,7 +10808,7 @@
       "titleZh": "Hunting Titan, Inc. v. DynaEnergetics Europe GmbH",
       "titleOrig": "Hunting Titan, Inc. v. DynaEnergetics Europe GmbH",
       "decisionDate": "2020-07-06",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10830,7 +10832,8 @@
       "archived": true,
       "paper": 67,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "claims unpatentable"
+      "outcomePhrase": "claims unpatentable",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-78fba467d9544579",
@@ -10841,7 +10844,7 @@
       "titleZh": "Proppant Express Investments, LLC v. Oren Techs., LLC",
       "titleOrig": "Proppant Express Investments, LLC v. Oren Techs., LLC",
       "decisionDate": "2019-03-13",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10871,7 +10874,8 @@
       "archived": true,
       "paper": 38,
       "outcomeHint": "maintained",
-      "outcomePhrase": "institution or petition denied"
+      "outcomePhrase": "institution or petition denied",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-cda39f0a6d025332",
@@ -10882,7 +10886,7 @@
       "titleZh": "Adello Biologics LLC v. Amgen Inc.",
       "titleOrig": "Adello Biologics LLC v. Amgen Inc.",
       "decisionDate": "2019-02-14",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10907,7 +10911,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 11
+      "paper": 11,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-83b8d6ded64b8b68",
@@ -10918,7 +10923,7 @@
       "titleZh": "Proppant Express Investments, LLC, v. Oren Techs., LLC",
       "titleOrig": "Proppant Express Investments, LLC, v. Oren Techs., LLC",
       "decisionDate": "2019-02-13",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10946,7 +10951,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 86
+      "paper": 86,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-d63edb4b24dca17b",
@@ -10957,7 +10963,7 @@
       "titleZh": "Western Digital Corp. v. SPEX Techs., Inc.",
       "titleOrig": "Western Digital Corp. v. SPEX Techs., Inc.",
       "decisionDate": "2018-04-25",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
@@ -10988,7 +10994,8 @@
       "archived": true,
       "paper": 13,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "claims unpatentable"
+      "outcomePhrase": "claims unpatentable",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-d4d97b2d600b74f5",
@@ -10999,7 +11006,7 @@
       "titleZh": "MasterImage 3D, Inc. v. RealD Inc.",
       "titleOrig": "MasterImage 3D, Inc. v. RealD Inc.",
       "decisionDate": "2015-07-15",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -11019,7 +11026,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 42
+      "paper": 42,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-12c76f8bb63433cc",
@@ -11030,7 +11038,7 @@
       "titleZh": "Conopco, Inc. v. Procter & Gamble Co.",
       "titleOrig": "Conopco, Inc. v. Procter & Gamble Co.",
       "decisionDate": "2014-12-10",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
@@ -11051,7 +11059,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 25
+      "paper": 25,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-4f4962e85684d321",
@@ -11062,7 +11071,7 @@
       "titleZh": "Conopco, Inc. v. Procter & Gamble Co.",
       "titleOrig": "Conopco, Inc. v. Procter & Gamble Co.",
       "decisionDate": "2014-07-07",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
@@ -11086,7 +11095,8 @@
       "archived": true,
       "paper": 17,
       "outcomeHint": "maintained",
-      "outcomePhrase": "institution or petition denied"
+      "outcomePhrase": "institution or petition denied",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-6a5db8bed3551d66",
@@ -11097,14 +11107,14 @@
       "titleZh": "Medtronic, Inc. v. Robert Bosch Healthcare Sys., Inc.",
       "titleOrig": "Medtronic, Inc. v. Robert Bosch Healthcare Sys., Inc.",
       "decisionDate": "2014-06-19",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Medtronic, Inc. v. Robert Bosch Healthcare Sys., Inc.，案号 IPR2014-00436, Paper 17，决定日 2014-06-19。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Medtronic, Inc. v. Robert Bosch Healthcare Sys., Inc.. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11115,7 +11125,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 17
+      "paper": 17,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-681c0d02a35146e0",
@@ -11126,7 +11137,7 @@
       "titleZh": "Oracle Corp. v. Click-to-Call Techs, LP.",
       "titleOrig": "Oracle Corp. v. Click-to-Call Techs, LP.",
       "decisionDate": "2013-10-30",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
@@ -11157,7 +11168,8 @@
       "archived": true,
       "paper": 26,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "claims unpatentable"
+      "outcomePhrase": "claims unpatentable",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-5da0337b86f6c771",
@@ -11168,7 +11180,7 @@
       "titleZh": "Idle Free Sys., Inc. v. Bergstrom, Inc.",
       "titleOrig": "Idle Free Sys., Inc. v. Bergstrom, Inc.",
       "decisionDate": "2013-06-11",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
@@ -11197,7 +11209,8 @@
       "archived": true,
       "paper": 26,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "claims unpatentable"
+      "outcomePhrase": "claims unpatentable",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-1dc0644786613998",
@@ -11208,14 +11221,14 @@
       "titleZh": "Ex parte Cadarso",
       "titleOrig": "Ex parte Cadarso",
       "decisionDate": "2013-04-26",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Cadarso，案号 2010-008797，决定日 2013-04-26。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Cadarso. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11226,7 +11239,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f2d8e46f6c0bbc05",
@@ -11237,14 +11251,14 @@
       "titleZh": "Ex parte Smith",
       "titleOrig": "Ex parte Smith",
       "decisionDate": "2013-03-14",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Smith，案号 2012-007631，决定日 2013-03-14。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Smith. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11255,7 +11269,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-4c7fbcbf98f94b56",
@@ -11266,14 +11281,14 @@
       "titleZh": "Ex parte Erol",
       "titleOrig": "Ex parte Erol",
       "decisionDate": "2013-03-13",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Erol，案号 2011-001143，决定日 2013-03-13。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Erol. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11284,7 +11299,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-25eb24884de8d7f8",
@@ -11295,14 +11311,14 @@
       "titleZh": "Ex parte Lakkala",
       "titleOrig": "Ex parte Lakkala",
       "decisionDate": "2013-03-13",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Lakkala，案号 2011-001526，决定日 2013-03-13。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Lakkala. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11313,7 +11329,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-4a42454ad0f86163",
@@ -11324,14 +11341,14 @@
       "titleZh": "Motorola Mobility LLC v. Patent of Michael Arnouse",
       "titleOrig": "Motorola Mobility LLC v. Patent of Michael Arnouse",
       "decisionDate": "2012-10-15",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Motorola Mobility LLC v. Patent of Michael Arnouse，案号 IPR2013-00010, Paper 6，决定日 2012-10-15。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Motorola Mobility LLC v. Patent of Michael Arnouse. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11342,7 +11359,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 6
+      "paper": 6,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-d26995b2371ffbb1",
@@ -11353,7 +11371,7 @@
       "titleZh": "Ex parte Bayer Cropscience, LP",
       "titleOrig": "Ex parte Bayer Cropscience, LP",
       "decisionDate": "2012-02-29",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
@@ -11379,7 +11397,8 @@
       "archived": true,
       "paper": null,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "reexamination rejection affirmed"
+      "outcomePhrase": "reexamination rejection affirmed",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c648cf14902d300f",
@@ -11390,14 +11409,14 @@
       "titleZh": "Odman v. Kent",
       "titleOrig": "Odman v. Kent",
       "decisionDate": "2011-03-28",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Odman v. Kent，案号 Int. 105,748, Paper 34，决定日 2011-03-28。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Odman v. Kent. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11408,7 +11427,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 34
+      "paper": 34,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-320de59472f6cdae",
@@ -11419,7 +11439,7 @@
       "titleZh": "Ex parte Antor Media Corp.",
       "titleOrig": "Ex parte Antor Media Corp.",
       "decisionDate": "2011-03-23",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
@@ -11447,7 +11467,8 @@
       "archived": true,
       "paper": null,
       "outcomeHint": "all-invalid",
-      "outcomePhrase": "reexamination rejection affirmed"
+      "outcomePhrase": "reexamination rejection affirmed",
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f8f699b2a7b0db30",
@@ -11458,14 +11479,14 @@
       "titleZh": "Ex parte Borden",
       "titleOrig": "Ex parte Borden",
       "decisionDate": "2010-01-07",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Borden，案号 2008-004312，决定日 2010-01-07。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Borden. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11476,7 +11497,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-0da017d50ad87bd8",
@@ -11487,14 +11509,14 @@
       "titleZh": "Ex parte Gutta",
       "titleOrig": "Ex parte Gutta",
       "decisionDate": "2009-08-10",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Gutta，案号 2008-4366，决定日 2009-08-10。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Gutta. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11505,7 +11527,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-fc9569158b8a3256",
@@ -11516,14 +11539,14 @@
       "titleZh": "Ex parte Toth",
       "titleOrig": "Ex parte Toth",
       "decisionDate": "2009-06-15",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Toth，案号 2009-009323，决定日 2009-06-15。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Toth. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11534,7 +11557,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-71461480010241aa",
@@ -11545,14 +11569,14 @@
       "titleZh": "Ex parte Toth",
       "titleOrig": "Ex parte Toth",
       "decisionDate": "2009-06-15",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "ex-parte-appeal"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Toth，案号 2008-004543，决定日 2009-06-15。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Toth. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11563,7 +11587,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-d81f015d6cc880d1",
@@ -11574,14 +11599,14 @@
       "titleZh": "Ex parte Yamaguchi",
       "titleOrig": "Ex parte Yamaguchi",
       "decisionDate": "2008-08-29",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Yamaguchi，案号 2007-4412，决定日 2008-08-29。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Yamaguchi. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11592,7 +11617,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-e27abfd7a4538240",
@@ -11603,14 +11629,14 @@
       "titleZh": "Ex parte Wasynczuk",
       "titleOrig": "Ex parte Wasynczuk",
       "decisionDate": "2008-06-02",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Wasynczuk，案号 2008-1496，决定日 2008-06-02。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Wasynczuk. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11621,7 +11647,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-332e399eed347fcf",
@@ -11632,14 +11659,14 @@
       "titleZh": "Ex parte Langemyr",
       "titleOrig": "Ex parte Langemyr",
       "decisionDate": "2008-05-28",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Langemyr，案号 2008-1495，决定日 2008-05-28。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Langemyr. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11650,7 +11677,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c4df2d3c6be6a680",
@@ -11661,14 +11689,14 @@
       "titleZh": "Ex parte Ghuman",
       "titleOrig": "Ex parte Ghuman",
       "decisionDate": "2008-05-01",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Ghuman，案号 2008-1175，决定日 2008-05-01。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Ghuman. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11679,7 +11707,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-cf5d476849a8160d",
@@ -11690,14 +11719,14 @@
       "titleZh": "Ex parte Scholl",
       "titleOrig": "Ex parte Scholl",
       "decisionDate": "2008-03-13",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Scholl，案号 2007-3653，决定日 2008-03-13。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Scholl. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11708,7 +11737,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-99d82a1931a68046",
@@ -11719,14 +11749,14 @@
       "titleZh": "Ex parte Casey",
       "titleOrig": "Ex parte Casey",
       "decisionDate": "2008-02-28",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Casey，案号 2007-4317，决定日 2008-02-28。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Casey. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11737,7 +11767,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c0c441c989180686",
@@ -11748,14 +11779,14 @@
       "titleZh": "Ex parte Bradshaw",
       "titleOrig": "Ex parte Bradshaw",
       "decisionDate": "2007-07-19",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Bradshaw，案号 2006-2744，决定日 2007-07-19。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Bradshaw. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11766,7 +11797,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-cc2a5623027d4955",
@@ -11777,14 +11809,14 @@
       "titleZh": "Ex parte Lazzara",
       "titleOrig": "Ex parte Lazzara",
       "decisionDate": "2007-05-30",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Lazzara，案号 2007-0192，决定日 2007-05-30。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Lazzara. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11795,7 +11827,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c85e1c1837813012",
@@ -11806,14 +11839,14 @@
       "titleZh": "Ex parte Liebermann",
       "titleOrig": "Ex parte Liebermann",
       "decisionDate": "2007-05-17",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Liebermann，案号 2007-0012，决定日 2007-05-17。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Liebermann. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11824,7 +11857,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-15207b5bd1a08a6e",
@@ -11835,14 +11869,14 @@
       "titleZh": "Ex parte Shealy",
       "titleOrig": "Ex parte Shealy",
       "decisionDate": "2007-04-23",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Shealy，案号 2006-1601，决定日 2007-04-23。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Shealy. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11853,7 +11887,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f8babd9b73595f3b",
@@ -11864,14 +11899,14 @@
       "titleZh": "Ex parte Bilski",
       "titleOrig": "Ex parte Bilski",
       "decisionDate": "2006-03-08",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Bilski，案号 2002-2257，决定日 2006-03-08。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Bilski. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11882,7 +11917,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-fcb295e1a074ab31",
@@ -11893,14 +11929,14 @@
       "titleZh": "Ex parte Lundgren",
       "titleOrig": "Ex parte Lundgren",
       "decisionDate": "2004-04-20",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Lundgren，案号 2003-2088，决定日 2004-04-20。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Lundgren. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11911,7 +11947,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-5aac8252b923af59",
@@ -11922,14 +11959,14 @@
       "titleZh": "Correa v. Roberts",
       "titleOrig": "Correa v. Roberts",
       "decisionDate": "2003-09-30",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Correa v. Roberts，案号 Int. 105,019, Paper 72，决定日 2003-09-30。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Correa v. Roberts. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11940,7 +11977,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 72
+      "paper": 72,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-10e377f4fbc4ebaf",
@@ -11951,14 +11989,14 @@
       "titleZh": "Ex parte Eggert",
       "titleOrig": "Ex parte Eggert",
       "decisionDate": "2003-05-29",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Eggert，案号 2001-0790，决定日 2003-05-29。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Eggert. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11969,7 +12007,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-bda6eacca70c7232",
@@ -11980,14 +12019,14 @@
       "titleZh": "Genise v. Desautels",
       "titleOrig": "Genise v. Desautels",
       "decisionDate": "2003-05-22",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Genise v. Desautels，案号 Int. 104,835, Paper 71，决定日 2003-05-22。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Genise v. Desautels. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -11998,7 +12037,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 71
+      "paper": 71,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-3b56c1e66c182d0f",
@@ -12009,14 +12049,14 @@
       "titleZh": "Zhou v. Keagy",
       "titleOrig": "Zhou v. Keagy",
       "decisionDate": "2002-12-23",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Zhou v. Keagy，案号 Int. 104,649, Paper 53，决定日 2002-12-23。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Zhou v. Keagy. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12027,7 +12067,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 53
+      "paper": 53,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f160d6316c34c1c0",
@@ -12038,14 +12079,14 @@
       "titleZh": "Sauer, Inc. v. Kanzaki Kokyukoki Mfg.",
       "titleOrig": "Sauer, Inc. v. Kanzaki Kokyukoki Mfg.",
       "decisionDate": "2002",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Sauer, Inc. v. Kanzaki Kokyukoki Mfg.，案号 Int. 104,311, Paper 293，决定日 2002。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Sauer, Inc. v. Kanzaki Kokyukoki Mfg.. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12056,7 +12097,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 293
+      "paper": 293,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-a0e9f5003d62250c",
@@ -12067,14 +12109,14 @@
       "titleZh": "Scott v. Gbur",
       "titleOrig": "Scott v. Gbur",
       "decisionDate": "2002",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Scott v. Gbur，案号 Int. 104,763, Paper 31，决定日 2002。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Scott v. Gbur. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12085,7 +12127,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 31
+      "paper": 31,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-69e9707991780b4b",
@@ -12096,14 +12139,14 @@
       "titleZh": "University of New Mexico v. Fordham University",
       "titleOrig": "University of New Mexico v. Fordham University",
       "decisionDate": "2001-12-10",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。University of New Mexico v. Fordham University，案号 Int. 104,761, Paper 21，决定日 2001-12-10。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "University of New Mexico v. Fordham University. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12114,7 +12157,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 21
+      "paper": 21,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-0b004a4aabb0dc1b",
@@ -12125,7 +12169,7 @@
       "titleZh": "Bronshtein v. Roser",
       "titleOrig": "Bronshtein v. Roser",
       "decisionDate": "2001-10-01",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
@@ -12144,7 +12188,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 27
+      "paper": 27,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c80a359ee9f9f9b2",
@@ -12155,14 +12200,14 @@
       "titleZh": "Ex parte Yamaguchi",
       "titleOrig": "Ex parte Yamaguchi",
       "decisionDate": "2001-07-31",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Ex parte Yamaguchi，案号 2001-1596，决定日 2001-07-31。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Ex parte Yamaguchi. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12173,7 +12218,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-b6d9af3742d2ace1",
@@ -12184,14 +12230,14 @@
       "titleZh": "Johnston v. Beachy",
       "titleOrig": "Johnston v. Beachy",
       "decisionDate": "2001-07-30",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Johnston v. Beachy，案号 Int. 104,286, Paper 200，决定日 2001-07-30。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Johnston v. Beachy. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12202,7 +12248,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 200
+      "paper": 200,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f6068f6cc16e814a",
@@ -12213,14 +12260,14 @@
       "titleZh": "Cabilly v. Boss",
       "titleOrig": "Cabilly v. Boss",
       "decisionDate": "2001-07-25",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Cabilly v. Boss，案号 Int. 102,572, Paper 70，决定日 2001-07-25。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Cabilly v. Boss. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12231,7 +12278,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 70
+      "paper": 70,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c4758769e8ebecf3",
@@ -12242,12 +12290,12 @@
       "titleZh": "XX v. YY",
       "titleOrig": "XX v. YY",
       "decisionDate": "1999-04-01",
-      "status": "待核验",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [],
-      "summaryZh": "本条由 PTAB 先例与指导性决定目录导入。官方目录未提供可核对的决定书 PDF，摘要待核验。",
+      "summaryZh": "暂无官方文本。XX v. YY，案号 Int. 1xx,XXX，决定日 1999-04-01。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "XX v. YY",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12258,7 +12306,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-c224698c4a616c91",
@@ -12269,14 +12318,14 @@
       "titleZh": "Giatras v. Fukuda",
       "titleOrig": "Giatras v. Fukuda",
       "decisionDate": "1999-02-10",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Giatras v. Fukuda，案号 Int. 103,618, Paper 21，决定日 1999-02-10。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Giatras v. Fukuda. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12287,7 +12336,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 21
+      "paper": 21,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-f4a84355479bebfb",
@@ -12298,14 +12348,14 @@
       "titleZh": "Bamberger v. Cheruvu",
       "titleOrig": "Bamberger v. Cheruvu",
       "decisionDate": "1998-02-18",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Bamberger v. Cheruvu，案号 Int. 103,844, Paper 405，决定日 1998-02-18。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Bamberger v. Cheruvu. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12316,7 +12366,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 405
+      "paper": 405,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-2eef44cbef8fca66",
@@ -12327,14 +12378,14 @@
       "titleZh": "Singer v. Rehfuss",
       "titleOrig": "Singer v. Rehfuss",
       "decisionDate": "1998-01-21",
-      "status": "former-informative · archived",
+      "status": "已撤销指定（原指导性裁决）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Singer v. Rehfuss，案号 Int. 103,711, Paper 208，决定日 1998-01-21。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Singer v. Rehfuss. Designation: former-informative.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12345,7 +12396,8 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 208
+      "paper": 208,
+      "effectLevelHint": "withdrawn-designation"
     },
     {
       "id": "us-ptab-ec8b570a043d25e6",
@@ -12356,14 +12408,14 @@
       "titleZh": "Reitz v. Inoue",
       "titleOrig": "Reitz v. Inoue",
       "decisionDate": "1995-05-03",
-      "status": "former-precedential · archived",
+      "status": "已撤销指定（原先例）",
       "topics": [
         "discretionary-institution"
       ],
       "legalBasis": [
         "See official PTAB decision"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
+      "summaryZh": "暂无官方文本。Reitz v. Inoue，案号 Int. 102,644, Paper 174，决定日 1995-05-03。本库未取得可核对的 USPTO 决定书，摘要不摘录裁决内容。",
       "headnoteOrig": "Reitz v. Inoue. Designation: former-precedential.",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
@@ -12374,7 +12426,8 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 174
+      "paper": 174,
+      "effectLevelHint": "withdrawn-designation"
     }
   ]
 }

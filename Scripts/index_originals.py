@@ -18,13 +18,13 @@ CONTENT = ROOT / "Content"
 FOLDER = CONTENT / "Originals"
 CACHE = ROOT / ".build" / "original-text"
 FAMILIES = {
-    "usc35": "usc35", "usc28": "usc28", "cfr": "cfr", "epca": "epc",
-    "epcr": "epc-rules", "epgl": "epo-guidelines", "rpba": "rpba", "upca": "unitary",
-    "unipat": "unitary", "frcp": "frcp", "frap": "frap", "cand": "cand", "patg": "patg",
+    "usc35": "usc35", "cfr": "cfr", "epca": "epc",
+    "epcr": "epc-rules", "epgl": "epo-guidelines", "rpba": "rpba",
+    "cand": "cand",
 }
 DOCUMENT_FOR = {
-    "mintro": "mpep-intro", "m201": "mpep-200", "m707": "mpep-700", "m2131": "mpep-2100",
-    "pct3": "pct", "pct22": "pct", "paris4": "paris", "upr6": "upr",
+    "mintro": "mpep-intro", "m2131": "mpep-2100",
+    "upr6": "upr",
 }
 
 

@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDANCE = ROOT / "Data" / "catalogs" / "official_guidance.json"
 PTAB = ROOT / "Data" / "catalogs" / "us_ptab_catalog.json"
 CN_CASES = ROOT / "Data" / "cases" / "cn.json"
-DECISIONS = ROOT / "Content" / "PTAB Links" / "decisions.json"
+DECISIONS = ROOT / "Data" / "catalogs" / "us_ptab_catalog.json"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 LISTING_PAGES = (
     "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",

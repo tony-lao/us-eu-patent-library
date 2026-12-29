@@ -20,8 +20,8 @@
 - 规范化案号重复：0
 - 与 PTAB 目录或 Precedents.json 重叠：13
 - EPO 扩大委员会目录决定数：145
-- 合并主库记录数：3862
-- 合并导出：[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)。CSV 不入库，需要时运行 `python3 -B Scripts/build_case_dataset.py --csv`。
+- 合并主库记录数：3454
+- 合并主库在构建时生成，不提交 `Data/exports/all_cases_merged.jsonl`。需要时运行 `python3 -B Scripts/build_case_dataset.py`。CSV 不入库，需要时加 `--csv`。
 
 ## 按法域
 

@@ -35,6 +35,8 @@ def check_storage():
     tracked = tracked_files()
     if "Data/exports/all_cases_merged.csv" in tracked or MERGED_CSV.is_file() and "Data/exports/all_cases_merged.csv" in tracked:
         problems.append("重复导出已提交：Data/exports/all_cases_merged.csv")
+    if "Data/exports/all_cases_merged.jsonl" in tracked:
+        problems.append("合并主库不应提交：Data/exports/all_cases_merged.jsonl")
     if any(path.endswith(".md") and path.startswith("Data/fulltext/") and (ROOT / path).is_file() for path in tracked):
         problems.append("Data/fulltext 仍提交了 Markdown 全文副本")
     if list(FULLTEXT.glob("*.md")):
@@ -81,8 +83,40 @@ def check_storage():
         elif texts:
             problems.append(f"缺少阅读页：Web/docs/{doc_id}.html")
 
+    sha_seen = {}
+    number_seen = {}
+    for document in manifest.get("documents") or []:
+        digest = document.get("pdfSha256")
+        if digest:
+            if digest in sha_seen:
+                problems.append(f"全文 PDF 哈希重复：{sha_seen[digest]} 与 {document['id']}")
+            else:
+                sha_seen[digest] = document["id"]
+        number = normalized_decision_number(document)
+        if number:
+            if number in number_seen and number_seen[number] != document["id"]:
+                problems.append(f"同一决定号保存了两份全文：{number_seen[number]} 与 {document['id']}")
+            else:
+                number_seen[number] = document["id"]
+
     if problems:
         raise StorageError("；".join(problems[:12]))
+
+
+def normalized_decision_number(document):
+    blob = f"{document.get('id') or ''} {document.get('title') or ''}"
+    match = re.search(r"\b([GTR])\s*0*(\d+)\s*/\s*(\d{2,4})\b", blob, re.I)
+    if match:
+        year = match.group(3)
+        year = year[-2:]
+        return f"{match.group(1).upper()} {int(match.group(2))}/{year}"
+    match = re.search(r"\b(IPR|PGR|CBM)\d{4}-\d{5}\b", blob, re.I)
+    if match:
+        return match.group(0).upper()
+    match = re.search(r"UPC_CFI_0*(\d+)/(\d{4})", blob, re.I)
+    if match:
+        return f"UPC_CFI_{int(match.group(1))}/{match.group(2)}"
+    return ""
 
 
 def main():

@@ -15,8 +15,6 @@ REGIONS = {"US": "美国", "EP": "欧洲", "INT": "国际"}
 FAMILIES = {
     "usc35": ("35 U.S.C.", "US", "法律",
               "https://uscode.house.gov/us/usc/t35/s{}/"),
-    "usc28": ("28 U.S.C.", "US", "法律",
-              "https://uscode.house.gov/us/usc/t28/s{}/"),
     "cfr": ("37 C.F.R.", "US", "实施规则",
             "https://www.ecfr.gov/current/title-37/chapter-I/{}"),
     "mpep": ("USPTO MPEP", "US", "审查手册",
@@ -33,14 +31,8 @@ FAMILIES = {
              "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A42013A0620%2801%29"),
     "uprop": ("UPC Rules of Procedure", "EP", "法院及上诉规则",
               "https://www.unifiedpatentcourt.org/en/court/legal-documents"),
-    "frcp": ("Federal Rules of Civil Procedure", "US", "法院及上诉规则",
-             "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure"),
-    "frap": ("Federal Rules of Appellate Procedure", "US", "法院及上诉规则",
-             "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-appellate-procedure"),
     "cand": ("N.D. California Patent Local Rules", "US", "法院及上诉规则",
              "https://cand.uscourts.gov/sites/default/files/local-rules/Patent_Local_Rules_08-11-2026.pdf"),
-    "patg": ("德国专利法 · PatG（官方发布英译）", "EP", "法律",
-             "https://www.gesetze-im-internet.de/englisch_patg/"),
     "unipat": ("Regulation (EU) No 1257/2012", "EP", "法律",
                "https://eur-lex.europa.eu/eli/reg/2012/1257/oj/eng"),
 }

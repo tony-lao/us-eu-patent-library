@@ -45,7 +45,7 @@ MERGED_CSV_PATH = EXPORT_DIR / "all_cases_merged.csv"
 MERGED_JSONL_PATH = EXPORT_DIR / "all_cases_merged.jsonl"
 PTAB_CATALOG_PATH = CATALOGS_DIR / "us_ptab_catalog.json"
 EPO_FULL_PATH = CATALOGS_DIR / "epo_boa_catalog.jsonl"
-PTAB_PATH = ROOT / "Content" / "PTAB Links" / "decisions.json"
+PTAB_PATH = CATALOGS_DIR / "us_ptab_catalog.json"
 PRECEDENTS_PATH = ROOT / "Sources" / "PatentPractice" / "Resources" / "Precedents.json"
 DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
 GUIDANCE_PATH = CATALOGS_DIR / "official_guidance.json"
@@ -380,9 +380,10 @@ def cross_catalog_overlap(cases):
     ptab = load_json(PTAB_PATH)
     precedents = load_json(PRECEDENTS_PATH)
     ptab_numbers = set()
-    for decision in ptab.get("decisions", []):
-        for number in decision.get("caseNumbers", []):
-            ptab_numbers.add(re.sub(r"\s+", "", str(number).upper()))
+    for decision in ptab.get("records", []):
+        number = decision.get("caseNumber") or ""
+        if number:
+            ptab_numbers.add(re.sub(r"\s+", "", str(number).split(",")[0].upper()))
     precedent_text = []
     for item in precedents.get("cases", []):
         precedent_text.append(
@@ -412,7 +413,7 @@ def cross_catalog_overlap(cases):
         else:
             fresh.append(record["id"])
     return {
-        "ptabCount": len(ptab.get("decisions", [])),
+        "ptabCount": len(ptab.get("records", [])),
         "precedentCount": len(precedents.get("cases", [])),
         "overlap": overlap,
         "fresh": fresh,
@@ -534,7 +535,7 @@ def dedup_report_text(cases, catalogs, overlap, stats, pending, decision_points)
         "",
         "## 与既有仓库目录的重叠",
         "",
-        "下列案件已能在 `Content/PTAB Links/decisions.json` 或 `Sources/PatentPractice/Resources/Precedents.json` 中对上案号或标题。重叠表示仓库已跟踪该决定，不表示 `Data/cases` 内部重复。",
+        "下列案件已能在 `Data/catalogs/us_ptab_catalog.json` 或 `Sources/PatentPractice/Resources/Precedents.json` 中对上案号或标题。重叠表示仓库已跟踪该决定，不表示 `Data/cases` 内部重复。",
         "",
     ]
     if overlap["overlap"]:
@@ -595,7 +596,7 @@ def index_text(cases, topics, catalogs, overlap, stats):
         f"- 与 PTAB 目录或 Precedents.json 重叠：{len(overlap['overlap'])}",
         f"- EPO 扩大委员会目录决定数：{catalogs['epo']['decisionCount']}",
         f"- 合并主库记录数：{stats['final']}",
-        "- 合并导出：[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)。CSV 不入库，需要时运行 `python3 -B Scripts/build_case_dataset.py --csv`。",
+        "- 合并主库在构建时生成，不提交 `Data/exports/all_cases_merged.jsonl`。需要时运行 `python3 -B Scripts/build_case_dataset.py`。CSV 不入库，需要时加 `--csv`。",
         "",
         "## 按法域",
         "",
@@ -726,9 +727,16 @@ def catalog_case(record, jurisdiction, authority, procedure):
             "verifiedOn": record.get("verifiedOn") or "2026-12-29",
             "relatedIds": [],
             "outcomeHint": record.get("outcomeHint") or "",
+            "appealKind": record.get("appealKind") or "",
+            "procedureIdHint": record.get("procedureIdHint") or "",
+            "documentTypeHint": record.get("documentTypeHint") or "",
         }
     )
     classified.pop("outcomeHint", None)
+    classified.pop("appealKind", None)
+    classified.pop("procedureIdHint", None)
+    classified.pop("documentTypeHint", None)
+    classified.pop("effectLevelHint", None)
     return classified
 
 
@@ -850,7 +858,8 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
                 "legalBasis": item.get("legalBasis") if "legalBasis" in item else [],
                 "outcomeHint": item.get("outcomeHint") or "",
                 "officialUrl": item["officialUrl"],
-                "topics": item.get("topics") or (["ex-parte-appeal"] if item["caseCode"] in {"T", "J", "D", "W"} else ["amendment-limits"]),
+                "topics": item.get("topics") or (["ex-parte-appeal"] if item["caseCode"] == "T" else ["amendment-limits"]),
+                "appealKind": item.get("appealKind") or "",
             },
             "EU",
             "EPO Boards of Appeal",
@@ -1082,7 +1091,8 @@ def main(argv=None):
     merged_coverage = coverage_stats(merged)
 
     if args.check:
-        mismatches = check_artifacts(artifacts)
+        checked = {path: value for path, value in artifacts.items() if path != MERGED_JSONL_PATH}
+        mismatches = check_artifacts(checked)
         if mismatches:
             raise DatasetError("；".join(mismatches))
         print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases · generated files match sources")

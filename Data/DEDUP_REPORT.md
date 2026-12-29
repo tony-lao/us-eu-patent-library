@@ -18,7 +18,7 @@
 - 其中已列入 Content/Documents.txt：2
 - 开源数据集条目：10
 - EPO 扩大委员会去重决定：145
-- EPO 全委员会去重决定：3087
+- EPO 全委员会去重决定：2679
 - PTAB 目录记录：346
 - 中国决定要点：206
 - 中国待核验：72
@@ -34,29 +34,29 @@
 | 欧洲专利局 | 6 | 6 |
 | 统一专利法院 | 3 | 5 |
 | 精选合计 | 49 | 64 |
-| 合并主库 | 3469 | 3862 |
+| 合并主库 | 3469 | 3454 |
 
 ## 合并流水线
 
 - 精选案件：64
 - PTAB 源记录：346 → 目录保留 346 → 合并时因案号与决定日重复而跳过 8 → 并入 338
-- EPO 目录决定：3087 → 合并时因案号与决定日重复而跳过 5 → 并入 3082
+- EPO 目录决定：2679 → 合并时因案号与决定日重复而跳过 5 → 并入 2674
 - UPC 撤销目录：9 → 合并时因案号重复而跳过 3 → 并入 6
-- 合并后唯一记录：3862
+- 合并后唯一记录：3454
 - Zenodo 源 CSV 行数：5773
 - 仓库 PTAB 目录：346
 - 仓库 Precedents.json 判例：14
 
 ## 与既有仓库目录的重叠
 
-下列案件已能在 `Content/PTAB Links/decisions.json` 或 `Sources/PatentPractice/Resources/Precedents.json` 中对上案号或标题。重叠表示仓库已跟踪该决定，不表示 `Data/cases` 内部重复。
+下列案件已能在 `Data/catalogs/us_ptab_catalog.json` 或 `Sources/PatentPractice/Resources/Precedents.json` 中对上案号或标题。重叠表示仓库已跟踪该决定，不表示 `Data/cases` 内部重复。
 
 | 案件 ID | 既有目录 |
 | --- | --- |
 | `us-ex-parte-frye` | PTAB:2009-006013 |
 | `us-tianma-v-lg-display` | PTAB:IPR2025-01579, Precedents.json |
-| `us-pacificorp-v-birchtech` | PTAB:IPR2025-00687, PTAB:IPR2025-00688, PTAB:IPR2025-00717, PTAB:IPR2025-00718, Precedents.json |
-| `us-light-wonder-v-evolution-malta` | PTAB:IPR2025-01072, PTAB:IPR2025-01073, PTAB:IPR2025-01078, Precedents.json |
+| `us-pacificorp-v-birchtech` | PTAB:IPR2025-00687, Precedents.json |
+| `us-light-wonder-v-evolution-malta` | PTAB:IPR2025-01072, Precedents.json |
 | `us-magnolia-v-kurin` | PTAB:IPR2026-00097, Precedents.json |
 | `us-lifevac-v-dcstar` | PTAB:IPR2025-00454 |
 | `us-multicolor-v-brook-whittle` | PTAB:PGR2025-00025 |

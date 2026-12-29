@@ -148,10 +148,10 @@ struct InvalidationCasesView: View {
     private var effectTitleBinding: Binding<String> {
         Binding(
             get: {
-                ["precedential-informative": "先例/指导性", "typical-top-case": "典型/十大案件", "ordinary": "普通"][effectLevel] ?? ""
+                ["precedential-informative": "先例/指导性", "typical-top-case": "典型/十大案件", "withdrawn-designation": "已撤销指定", "ordinary": "普通"][effectLevel] ?? ""
             },
             set: { title in
-                effectLevel = ["先例/指导性": "precedential-informative", "典型/十大案件": "typical-top-case", "普通": "ordinary"][title] ?? ""
+                effectLevel = ["先例/指导性": "precedential-informative", "典型/十大案件": "typical-top-case", "已撤销指定": "withdrawn-designation", "普通": "ordinary"][title] ?? ""
             }
         )
     }

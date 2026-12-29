@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PTAB_PATH = ROOT / "Content" / "PTAB Links" / "decisions.json"
+PTAB_PATH = ROOT / "Data" / "catalogs" / "us_ptab_catalog.json"
 PRECEDENTS_PATH = ROOT / "Sources" / "PatentPractice" / "Resources" / "Precedents.json"
 OUTPUT = ROOT / "Data" / "catalogs" / "us_ptab_catalog.json"
 FALLBACK_URL = "https://www.uspto.gov/patents/ptab/precedential-informative-decisions"

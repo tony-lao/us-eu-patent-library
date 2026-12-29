@@ -80,7 +80,7 @@ struct LegalSearchLibrary {
             let supplement = LegalSearchSources.supplements[reference.id]
             let anchor = supplement?.anchor ?? catalogue.anchors[reference.id]
             let document = anchor.flatMap { originals[$0.documentID] }
-            let precedent = reference.id == "g124" ? catalogCases["epo-g1-24"] : nil
+            let precedent = reference.id == "eu-eba-g-1-24" ? catalogCases["epo-g1-24"] : nil
             let title = supplement?.title ?? (kind == .caseDecision ? document?.title : nil) ?? reference.title
             let citation = kind == .caseDecision ? reference.locator : "\(reference.title) \(reference.locator)"
             let subtitle = [document?.issuer, document?.edition ?? precedent?.date].compactMap { $0 }
@@ -341,55 +341,50 @@ private enum LegalSearchSources {
         var anchor: OriginalAnchor? = nil
     }
 
-    static let featured = ["u112a", "amgen", "e83", "u103", "ksr", "e56", "epo-g2-21",
-                           "phillips", "g124", "e69", "e84", "glinterp", "markman"]
+    static let featured = ["u112a", "us-amgen-v-sanofi", "e83", "u103", "us-ksr-v-teleflex", "e56", "epo-g2-21",
+                           "us-phillips-v-awh", "eu-eba-g-1-24", "e69", "e84", "glinterp", "markman"]
 
     static let supplements: [String: Supplement] = [
         "usc35": .init(aliases: ["35 U.S.C.", "美国专利法", "美国法典第35编", "Title 35"]),
-        "usc28": .init(aliases: ["28 U.S.C.", "美国法典第28编", "Title 28"]),
         "cfr": .init(aliases: ["37 CFR", "美国专利实施规则"]),
         "epc": .init(aliases: ["EPC", "欧洲专利公约"]),
         "epc-rules": .init(aliases: ["EPC Rules", "EPC 实施细则", "欧洲专利公约实施细则"]),
         "epo-guidelines": .init(aliases: ["EPO Guidelines", "EPO 审查指南", "欧洲专利局审查指南"]),
         "epo-case-law": .init(aliases: ["EPO 判例汇编", "EPO 上诉委员会判例汇编"]),
-        "patg": .init(aliases: ["德国专利法", "PatG"]),
         "rpba": .init(aliases: ["RPBA", "EPO 上诉委员会程序规则"]),
-        "paris": .init(aliases: ["巴黎公约"]),
-        "pct": .init(aliases: ["PCT", "专利合作条约"]),
-        "unitary": .init(aliases: ["UPCA", "统一专利法院协定", "单一专利"]),
         "upr": .init(aliases: ["UPR", "单一专利保护规则"]),
         "u112a": .init(title: "充分公开 · Enablement",
                        aliases: ["充分公开", "enablement", "充分披露", "充分揭露", "可实施性", "sufficiency of disclosure"]),
         "e83": .init(title: "发明的公开 · Disclosure of the invention",
                      aliases: ["充分公开", "充分披露", "充分揭露", "enablement", "sufficiency of disclosure"]),
-        "amgen": .init(aliases: ["安进诉赛诺菲", "安进", "赛诺菲", "充分公开", "enablement"],
+        "us-amgen-v-sanofi": .init(aliases: ["安进诉赛诺菲", "安进", "赛诺菲", "充分公开", "enablement"],
                        citationKeys: ["21-757", "598 U.S. 594"]),
         "u103": .init(title: "非显而易见性 · Nonobviousness",
                       aliases: ["创造性", "进步性", "显而易见性", "non-obviousness", "obviousness", "inventive step"]),
         "e56": .init(title: "创造性 · Inventive step",
                      aliases: ["进步性", "显而易见性", "非显而易见性", "obviousness", "nonobviousness"]),
-        "ksr": .init(aliases: ["创造性", "非显而易见性", "显而易见性", "obviousness", "inventive step"],
+        "us-ksr-v-teleflex": .init(aliases: ["创造性", "非显而易见性", "显而易见性", "obviousness", "inventive step"],
                      citationKeys: ["04-1350", "550 U.S. 398"],
-                     anchor: OriginalAnchor(documentID: "ksr", page: 19,
+                     anchor: OriginalAnchor(documentID: "us-ksr-v-teleflex", page: 19,
                                             marker: "according to known methods is likely to be obvious")),
         "e69": .init(title: "保护范围 · Extent of protection",
                      aliases: ["权利要求解释", "解释权利要求", "claim construction", "claim interpretation"]),
         "e84": .init(title: "权利要求 · Claims",
                      aliases: ["权利要求解释", "权利要求清楚性", "claim interpretation", "claim clarity"]),
-        "g124": .init(aliases: ["权利要求解释", "权项解释", "claim interpretation", "claim construction"],
+        "eu-eba-g-1-24": .init(aliases: ["权利要求解释", "权项解释", "claim interpretation", "claim construction"],
                       citationKeys: ["G 1/24", "G 0001/24"]),
-        "g314": .init(citationKeys: ["G 3/14", "G 0003/14"]),
-        "phillips": .init(aliases: ["权利要求解释", "权项解释", "claim interpretation", "claim construction"],
+        "eu-eba-g-3-14": .init(citationKeys: ["G 3/14", "G 0003/14"]),
+        "us-phillips-v-awh": .init(aliases: ["权利要求解释", "权项解释", "claim interpretation", "claim construction"],
                           citationKeys: ["03-1269", "03-1286", "415 F.3d 1303"]),
         "markman": .init(aliases: ["权利要求解释", "权项解释", "claim interpretation", "claim construction"],
                          citationKeys: ["95-26", "517 U.S. 370"]),
         "teva": .init(aliases: ["权利要求解释", "claim construction"], citationKeys: ["13-854", "574 U.S. 318"]),
-        "alice": .init(aliases: ["爱丽丝案", "专利适格性", "patent eligibility"],
+        "us-alice-v-cls-bank": .init(aliases: ["爱丽丝案", "专利适格性", "patent eligibility"],
                        citationKeys: ["13-298", "573 U.S. 208"]),
         "ebay": .init(citationKeys: ["05-130", "547 U.S. 388"]),
         "brand": .init(citationKeys: ["2006-1419"]),
-        "frye": .init(citationKeys: ["2009-006013"]),
-        "upsyngenta": .init(citationKeys: ["UPC_CFI_201/2024"]),
+        "us-ex-parte-frye": .init(citationKeys: ["2009-006013"]),
+        "upc-cfi-201-2024-syngenta": .init(citationKeys: ["UPC_CFI_201/2024"]),
         "glinterp": .init(aliases: ["权利要求解释", "claim interpretation", "claim construction"]),
         "epgl5": .init(aliases: ["创造性", "问题解决法", "inventive step", "problem-solution approach"]),
         "epo-g2-21": .init(aliases: ["创造性", "inventive step", "plausibility"]),
@@ -403,16 +398,16 @@ private enum LegalSearchSources {
     ]
 
     private static let relatedPairs: [(String, String, String)] = [
-        ("u112a", "amgen", "判决引用"),
-        ("e83", "amgen", "同主题"),
-        ("u103", "ksr", "判决引用"),
-        ("e56", "ksr", "同主题"),
+        ("u112a", "us-amgen-v-sanofi", "判决引用"),
+        ("e83", "us-amgen-v-sanofi", "同主题"),
+        ("u103", "us-ksr-v-teleflex", "判决引用"),
+        ("e56", "us-ksr-v-teleflex", "同主题"),
         ("e56", "epo-g2-21", "判决引用"),
-        ("e69", "g124", "判决引用"),
-        ("e84", "g124", "判决引用"),
-        ("e69", "phillips", "同主题"),
-        ("phillips", "g124", "同主题"),
-        ("glinterp", "g124", "同主题")
+        ("e69", "eu-eba-g-1-24", "判决引用"),
+        ("e84", "eu-eba-g-1-24", "判决引用"),
+        ("e69", "us-phillips-v-awh", "同主题"),
+        ("us-phillips-v-awh", "eu-eba-g-1-24", "同主题"),
+        ("glinterp", "eu-eba-g-1-24", "同主题")
     ]
 
     static func relations(for id: String, in results: [String: LegalSearchResult]) -> [LegalSearchRelation] {
@@ -427,14 +422,14 @@ private enum LegalSearchSources {
 
     static func defaultRegion(_ document: OriginalDocument) -> LegalRegion {
         if document.issuer == "WIPO" { return .international }
-        if document.issuer.hasPrefix("EPO") || ["patg", "depath", "upsyngenta"].contains(document.id) {
+        if document.issuer.hasPrefix("EPO") || ["depath", "upc-cfi-201-2024-syngenta"].contains(document.id) {
             return .europe
         }
         return .unitedStates
     }
 
     static func defaultKind(_ id: String) -> LegalMaterialKind {
-        let guidance = ["mpep-intro", "mpep-200", "mpep-700", "mpep-2100", "epo-guidelines",
+        let guidance = ["mpep-intro", "mpep-2100", "epo-guidelines",
                         "epo-case-law", "wiposcope", "depath"]
         return guidance.contains(id) ? .guidance : .law
     }

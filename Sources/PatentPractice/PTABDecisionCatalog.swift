@@ -7,7 +7,7 @@ struct PTABDecisionLink: Decodable, Identifiable {
     var id: String { url.absoluteString }
 }
 
-struct PTABDecision: Decodable, Identifiable {
+struct PTABDecision: Identifiable {
     let id: String
     let title: String
     let caseNumbers: [String]
@@ -29,13 +29,12 @@ struct PTABDecision: Decodable, Identifiable {
     }
 
     var statusLabel: String {
-        if archived {
+        if archived || designations.contains(where: { $0.hasPrefix("former-") }) {
             if designations.contains("former-precedential") { return "已撤销指定（原先例）" }
             if designations.contains("former-informative") { return "已撤销指定（原指导性裁决）" }
             return "已撤销指定"
         }
         if designations.contains("precedential") && designations.contains("informative") {
-            // A dual listing alone does not establish a limited precedential scope.
             return note?.contains("先例范围") == true ? "部分具有先例效力 · 指导性裁决" : "先例与指导性目录均收录"
         }
         if designations.contains("precedential") { return "具有先例效力" }
@@ -44,26 +43,58 @@ struct PTABDecision: Decodable, Identifiable {
     }
 }
 
-struct PTABDecisionCatalog: Decodable {
+private struct PTABCatalogFile: Decodable {
+    let verifiedOn: String?
+    let records: [PTABCatalogRecord]
+}
+
+private struct PTABCatalogRecord: Decodable {
+    let id: String
+    let titleZh: String?
+    let titleOrig: String?
+    let caseNumber: String?
+    let paper: Int?
+    let decisionDate: String?
+    let designations: [String]?
+    let archived: Bool?
+    let topics: [String]?
+    let officialUrl: String?
+    let status: String?
+}
+
+struct PTABDecisionCatalog {
     let decisions: [PTABDecision]
-    private let sources: [PTABDecisionLink]
 
     static func load() throws -> Self {
         guard let url = Bundle.main.url(forResource: "PTABDecisions", withExtension: "json") else {
             throw CocoaError(.fileNoSuchFile)
         }
-        let catalog = try JSONDecoder().decode(Self.self, from: Data(contentsOf: url))
-        let ids = Set(catalog.decisions.map(\.id))
-        guard ids.count == catalog.decisions.count,
-              catalog.sources.allSatisfy({ isOfficial($0.url) }),
-              catalog.decisions.allSatisfy({ decision in
-                  (!decision.links.isEmpty || (decision.archived && !decision.sourceUrls.isEmpty))
-                  && decision.links.allSatisfy { isOfficial($0.url) }
-                  && decision.sourceUrls.allSatisfy(isOfficial)
-              }) else {
+        let catalog = try JSONDecoder().decode(PTABCatalogFile.self, from: Data(contentsOf: url))
+        let decisions = try catalog.records.map { record -> PTABDecision in
+            guard let official = record.officialUrl, let link = URL(string: official), isOfficial(link) else {
+                throw CocoaError(.fileReadCorruptFile)
+            }
+            let title = record.titleOrig ?? record.titleZh ?? record.id
+            let numbers = (record.caseNumber ?? "").split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+            return PTABDecision(
+                id: record.id,
+                title: title,
+                caseNumbers: numbers.isEmpty ? [record.id] : numbers,
+                paper: record.paper,
+                decisionDate: record.decisionDate,
+                designations: record.designations ?? [],
+                archived: record.archived ?? false,
+                topics: record.topics ?? [],
+                links: [PTABDecisionLink(url: link, label: "USPTO 官方文本")],
+                sourceUrls: [link],
+                note: record.status
+            )
+        }
+        let ids = Set(decisions.map(\.id))
+        guard ids.count == decisions.count else {
             throw CocoaError(.fileReadCorruptFile)
         }
-        return catalog
+        return PTABDecisionCatalog(decisions: decisions)
     }
 
     private static func isOfficial(_ url: URL) -> Bool {

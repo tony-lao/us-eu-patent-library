@@ -102,9 +102,9 @@ def effect_from_text(*parts):
     text = " ".join(part for part in parts if part)
     if re.search(r"典型案例|十大案件", text):
         return "typical-top-case"
+    if re.search(r"former-precedential|former-informative|已撤销指定", text, re.I):
+        return "withdrawn-designation"
     if re.search(r"precedential|informative|Precedential|指导性|先例", text, re.I):
-        if re.search(r"former-precedential|former-informative", text, re.I):
-            return "ordinary"
         return "precedential-informative"
     if text.strip():
         return "ordinary"
@@ -183,12 +183,11 @@ def classify_curated(record):
             "G": ("enlarged-board-referral", "g-decision"),
             "T": ("technical-appeal", "t-decision"),
             "R": ("petition-for-review", "r-decision"),
-            "J": ("legal-appeal", "j-decision"),
-            "D": ("disciplinary-appeal", "d-decision"),
-            "W": ("protest", "w-decision"),
         }
         if prefix in mapping:
             procedure_id, document_type = mapping[prefix]
+        if prefix == "T" and record.get("appealKind") in {"examination-appeal", "opposition-appeal"}:
+            procedure_id = record["appealKind"]
     elif jurisdiction == "UPC":
         authority_kind = "judicial"
         if "Court of Appeal" in authority:
@@ -247,27 +246,55 @@ def classify_catalog(record):
             "G": ("enlarged-board-referral", "g-decision"),
             "T": ("technical-appeal", "t-decision"),
             "R": ("petition-for-review", "r-decision"),
-            "J": ("legal-appeal", "j-decision"),
-            "D": ("disciplinary-appeal", "d-decision"),
-            "W": ("protest", "w-decision"),
         }
         if prefix in mapping:
             procedure_id, document_type = mapping[prefix]
+        if prefix == "T":
+            split = record.get("appealKind") or ""
+            if split == "examination-appeal":
+                procedure_id = "examination-appeal"
+            elif split == "opposition-appeal":
+                procedure_id = "opposition-appeal"
     elif jurisdiction == "US":
         authority_kind = "administrative"
         authority_id = "uspto-ptab"
         upper = case_number.upper()
         title_upper = title.upper()
-        if "DIRECTOR REVIEW" in procedure.upper() or "DIRECTOR REVIEW" in status.upper():
+        hint_procedure = record.get("procedureIdHint") or ""
+        hint_document = record.get("documentTypeHint") or ""
+        if hint_procedure:
+            procedure_id = hint_procedure
+            document_type = hint_document
+            if not document_type:
+                blob = f"{record.get('summaryZh') or ''} {record.get('headnoteOrig') or ''}".upper()
+                if "INSTITUTION" in blob and hint_procedure in {"ipr", "pgr", "cbm"}:
+                    document_type = "institution-decision"
+                elif hint_procedure == "ipr" and "FINAL WRITTEN" in blob:
+                    document_type = "ipr-final-written-decision"
+                elif hint_procedure == "pgr" and "FINAL WRITTEN" in blob:
+                    document_type = "pgr-final-written-decision"
+                elif hint_procedure == "ex-parte-appeal":
+                    document_type = "ex-parte-appeal-decision"
+                elif hint_procedure == "director-review":
+                    document_type = "director-review-decision"
+        elif "DIRECTOR REVIEW" in procedure.upper() or "DIRECTOR REVIEW" in status.upper():
             procedure_id = "director-review"
             document_type = "director-review-decision"
-        elif re.search(r"\bPGR\d{4}-", upper):
+        elif re.search(r"\bPGR\d{4}-", upper) or re.search(r"\bPGR\d{4}-", title_upper):
             procedure_id = "pgr"
-        elif re.search(r"\bIPR\d{4}-", upper):
+            document_type = "pgr-final-written-decision"
+        elif re.search(r"\bIPR\d{4}-", upper) or re.search(r"\bIPR\d{4}-", title_upper):
             procedure_id = "ipr"
+            document_type = "ipr-final-written-decision"
+        elif re.search(r"\bCBM\d{4}-", upper) or re.search(r"\bCBM\d{4}-", title_upper):
+            procedure_id = "cbm"
+            document_type = "cbm-final-written-decision"
         elif title_upper.startswith("EX PARTE") or re.fullmatch(r"\d{4}-\d{6}", case_number.split(",")[0].strip()):
             procedure_id = "ex-parte-appeal"
             document_type = "ex-parte-appeal-decision"
+        elif upper.startswith("INT.") or "INTERFERENCE" in title_upper or " V. " in title_upper:
+            procedure_id = "interference"
+            document_type = "interference-decision"
     elif jurisdiction == "UPC":
         authority_kind = "judicial"
         if "Appeal" in authority:

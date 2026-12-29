@@ -7,6 +7,7 @@ build_dir="$project/.build"
 mkdir -p "$build_dir"
 
 python3 -B Scripts/build_references.py
+python3 -B Scripts/build_case_dataset.py
 
 developer_dir_choice="$(xcode-select -p)"
 sdk_path="$(xcrun --sdk macosx --show-sdk-path)"
@@ -89,7 +90,7 @@ PY
 cp "Scripts/Info.plist" "$bundle/Contents/Info.plist"
 cp "Sources/PatentPractice/Resources/References.json" "$resources/References.json"
 cp "Sources/PatentPractice/Resources/Precedents.json" "$resources/Precedents.json"
-cp "Content/PTAB Links/decisions.json" "$resources/PTABDecisions.json"
+cp "Data/catalogs/us_ptab_catalog.json" "$resources/PTABDecisions.json"
 mkdir -p "$resources/InvalidationData"
 cp "Data/schema/topics.json" "$resources/InvalidationData/topics.json"
 cp "Data/cases/cn.json" "$resources/InvalidationData/cn.json"

@@ -13,30 +13,6 @@
       ]
     },
     {
-      "id": "mpep-200",
-      "fileName": "mpep-200.pdf",
-      "title": "MPEP · Chapter 200 · Applications, Benefit and Priority",
-      "issuer": "USPTO",
-      "edition": "9th ed., Rev. 01.2024",
-      "pageCount": 120,
-      "sha256": "0e8a3a91b851811073aff58b0d5a90277ee978ab1380f23cbf2f2db037031dbc",
-      "publisherURLs": [
-        "https://www.uspto.gov/web/offices/pac/mpep/mpep-0200.pdf"
-      ]
-    },
-    {
-      "id": "mpep-700",
-      "fileName": "mpep-700.pdf",
-      "title": "MPEP · Chapter 700 · Examination of Applications",
-      "issuer": "USPTO",
-      "edition": "9th ed., Rev. 01.2024",
-      "pageCount": 312,
-      "sha256": "bb3e9e43f169ae0fc5c84126c4fad8614b064187743d74ff404c3088ef643047",
-      "publisherURLs": [
-        "https://www.uspto.gov/web/offices/pac/mpep/mpep-0700.pdf"
-      ]
-    },
-    {
       "id": "mpep-2100",
       "fileName": "mpep-2100.pdf",
       "title": "MPEP · Chapter 2100 · Patentability",
@@ -58,18 +34,6 @@
       "sha256": "57e6f7930d8bac34ae2d30acf60a5460bae49f4cd84152dbb92bb83622d153b2",
       "publisherURLs": [
         "https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc35%40119-142.zip"
-      ]
-    },
-    {
-      "id": "usc28",
-      "fileName": "usc28.pdf",
-      "title": "United States Code · Title 28 · Judiciary and Judicial Procedure",
-      "issuer": "U.S. House Office of the Law Revision Counsel",
-      "edition": "Release point 119-142",
-      "pageCount": 1109,
-      "sha256": "a9ad466665214f237b059b9de8de3ec092836ba8c0633675657f8f36331272b0",
-      "publisherURLs": [
-        "https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc28%40119-142.zip"
       ]
     },
     {
@@ -146,18 +110,6 @@
       ]
     },
     {
-      "id": "unitary",
-      "fileName": "unitary.pdf",
-      "title": "Legal texts relating to the Unitary Patent system",
-      "issuer": "EPO",
-      "edition": "May 2023 collection",
-      "pageCount": 386,
-      "sha256": "933ec55b333b977e5913ca2871bae1ee8ad174c9b02c1f3fecb2a0f192210f93",
-      "publisherURLs": [
-        "https://link.epo.org/web/legal_texts_relation_to_the_unitary_patent_system_2023_en.pdf"
-      ]
-    },
-    {
       "id": "upr",
       "fileName": "upr.pdf",
       "title": "Rules relating to Unitary Patent Protection",
@@ -167,18 +119,6 @@
       "sha256": "177cecb8579f2596b5e39c38b6764e77238eac1dc6bdd2a55be50acf0d171f8a",
       "publisherURLs": [
         "https://www.epo.org/xx/legal/up-upc/2022/en/up_rules_2022_20221201_en.pdf"
-      ]
-    },
-    {
-      "id": "pct",
-      "fileName": "pct.pdf",
-      "title": "Patent Cooperation Treaty · Treaty text",
-      "issuer": "WIPO",
-      "edition": "English official treaty text",
-      "pageCount": 53,
-      "sha256": "31c1cf128ff573843d55604890af939ae6c196343d52ece7d2fd2e75eeec5a0e",
-      "publisherURLs": [
-        "https://www.wipo.int/documents/d/pct-system/docs-en-texts-pct.pdf"
       ]
     },
     {
@@ -194,42 +134,6 @@
       ]
     },
     {
-      "id": "paris",
-      "fileName": "paris.pdf",
-      "title": "Paris Convention for the Protection of Industrial Property",
-      "issuer": "WIPO",
-      "edition": "WIPO Publication No. 201",
-      "pageCount": 45,
-      "sha256": "d7b82e55f2717ac016bda4c4fedc2daea20eab84129df18036d7aa1e0137cb52",
-      "publisherURLs": [
-        "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_201.pdf"
-      ]
-    },
-    {
-      "id": "frcp",
-      "fileName": "frcp.pdf",
-      "title": "Federal Rules of Civil Procedure",
-      "issuer": "Administrative Office of the U.S. Courts",
-      "edition": "December 1, 2025",
-      "pageCount": 142,
-      "sha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
-      "publisherURLs": [
-        "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf"
-      ]
-    },
-    {
-      "id": "frap",
-      "fileName": "frap.pdf",
-      "title": "Federal Rules of Appellate Procedure · Federal Circuit Rules of Practice",
-      "issuer": "U.S. Court of Appeals for the Federal Circuit",
-      "edition": "October 6, 2026",
-      "pageCount": 239,
-      "sha256": "8355ba375177b344e90da55a4fe720b2b90279c248e8a089b30a8b564a4e5b9b",
-      "publisherURLs": [
-        "https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FederalCircuitRules/FederalCircuitRulesofPractice.pdf"
-      ]
-    },
-    {
       "id": "cand",
       "fileName": "cand.pdf",
       "title": "Patent Local Rules · Northern District of California",
@@ -239,18 +143,6 @@
       "sha256": "726deb2d573fa4d6eeb7d776524ba2136a6229149d1e24b575f73f7cfb7e055c",
       "publisherURLs": [
         "https://cand.uscourts.gov/sites/default/files/local-rules/Patent_Local_Rules_08-11-2026.pdf"
-      ]
-    },
-    {
-      "id": "patg",
-      "fileName": "patg.pdf",
-      "title": "German Patent Act · PatG",
-      "issuer": "German Federal Ministry of Justice / Federal Office of Justice",
-      "edition": "Official English translation covering the October 23, 2024 amendment",
-      "pageCount": 50,
-      "sha256": "1ce063f736ff41f13e3e5b8e8f4e7f0c0475cda0904d2ab2062dc81cba64da35",
-      "publisherURLs": [
-        "https://www.gesetze-im-internet.de/englisch_patg/englisch_patg.pdf"
       ]
     },
     {
@@ -266,8 +158,8 @@
       ]
     },
     {
-      "id": "frye",
-      "fileName": "frye.pdf",
+      "id": "us-ex-parte-frye",
+      "fileName": "us-ex-parte-frye.pdf",
       "title": "Ex parte Frye",
       "issuer": "USPTO Board of Patent Appeals and Interferences",
       "edition": "Appeal 2009-006013, 2010",
@@ -278,8 +170,8 @@
       ]
     },
     {
-      "id": "alice",
-      "fileName": "alice.pdf",
+      "id": "us-alice-v-cls-bank",
+      "fileName": "us-alice-v-cls-bank.pdf",
       "title": "Alice Corp. v. CLS Bank International",
       "issuer": "U.S. Supreme Court / GovInfo",
       "edition": "573 U.S. 208 (2014)",
@@ -290,8 +182,8 @@
       ]
     },
     {
-      "id": "ksr",
-      "fileName": "ksr.pdf",
+      "id": "us-ksr-v-teleflex",
+      "fileName": "us-ksr-v-teleflex.pdf",
       "title": "KSR International Co. v. Teleflex Inc.",
       "issuer": "U.S. Supreme Court / GovInfo",
       "edition": "550 U.S. 398 (2007)",
@@ -302,8 +194,8 @@
       ]
     },
     {
-      "id": "amgen",
-      "fileName": "amgen.pdf",
+      "id": "us-amgen-v-sanofi",
+      "fileName": "us-amgen-v-sanofi.pdf",
       "title": "Amgen Inc. v. Sanofi",
       "issuer": "U.S. Supreme Court",
       "edition": "No. 21-757 (2023)",
@@ -314,8 +206,8 @@
       ]
     },
     {
-      "id": "g124",
-      "fileName": "g124.pdf",
+      "id": "eu-eba-g-1-24",
+      "fileName": "eu-eba-g-1-24.pdf",
       "title": "EPO Enlarged Board of Appeal · G 1/24",
       "issuer": "EPO",
       "edition": "Decision of June 18, 2025",
@@ -326,8 +218,8 @@
       ]
     },
     {
-      "id": "g314",
-      "fileName": "g314.pdf",
+      "id": "eu-eba-g-3-14",
+      "fileName": "eu-eba-g-3-14.pdf",
       "title": "EPO Enlarged Board of Appeal · G 3/14",
       "issuer": "EPO",
       "edition": "Decision of March 24, 2015",
@@ -350,8 +242,8 @@
       ]
     },
     {
-      "id": "phillips",
-      "fileName": "phillips.pdf",
+      "id": "us-phillips-v-awh",
+      "fileName": "us-phillips-v-awh.pdf",
       "title": "Phillips v. AWH Corp.",
       "issuer": "U.S. Court of Appeals for the Federal Circuit",
       "edition": "En banc, Nos. 03-1269, 03-1286 (2005)",
@@ -398,8 +290,8 @@
       ]
     },
     {
-      "id": "upsyngenta",
-      "fileName": "upsyngenta.pdf",
+      "id": "upc-cfi-201-2024-syngenta",
+      "fileName": "upc-cfi-201-2024-syngenta.pdf",
       "title": "Syngenta v. Sumi Agro · UPC_CFI_201/2024",
       "issuer": "Unified Patent Court, Munich Local Division",
       "edition": "Court-published English version, 2024",
@@ -421,8 +313,8 @@
       "page": 73,
       "marker": "would have been obvious before the effective filing date of the claimed invention"
     },
-    "frye": {
-      "documentID": "frye",
+    "us-ex-parte-frye": {
+      "documentID": "us-ex-parte-frye",
       "page": 9,
       "marker": "reviews the obviousness rejection for error based upon the issues identified by appellant"
     },
@@ -451,21 +343,6 @@
       "page": 15,
       "marker": "for the examination of appeals from decisions of the Receiving Section"
     },
-    "paris4": {
-      "documentID": "paris",
-      "page": 9,
-      "marker": "patents and utility"
-    },
-    "pct3": {
-      "documentID": "pct",
-      "page": 9,
-      "marker": "may be filed as international applications under this Treaty"
-    },
-    "pct22": {
-      "documentID": "pct",
-      "page": 32,
-      "marker": "at the expiration of 30 months from the priority date"
-    },
     "e87": {
       "documentID": "epc",
       "page": 38,
@@ -485,11 +362,6 @@
       "documentID": "epc",
       "page": 31,
       "marker": "the same rights as would be conferred by a national patent granted in that State"
-    },
-    "uni3": {
-      "documentID": "unitary",
-      "page": 21,
-      "marker": "It shall provide uniform protection and shall have equal effect"
     },
     "u111a": {
       "documentID": "usc35",
@@ -521,20 +393,10 @@
       "page": 93,
       "marker": "two or more independent and distinct inventions are claimed in one application"
     },
-    "m201": {
-      "documentID": "mpep-200",
-      "page": 41,
-      "marker": "adding matter not disclosed in the prior-filed application"
-    },
     "u122b": {
       "documentID": "usc35",
       "page": 94,
       "marker": "promptly after the expiration of a period of 18 months"
-    },
-    "m707": {
-      "documentID": "mpep-700",
-      "page": 62,
-      "marker": "reasons for any adverse action"
     },
     "c111": {
       "documentID": "cfr",
@@ -636,11 +498,6 @@
       "page": 5,
       "marker": "no later than one month after publication of the mention of grant"
     },
-    "uni4": {
-      "documentID": "unitary",
-      "page": 21,
-      "marker": "on the date of publication of the mention of the grant"
-    },
     "e69": {
       "documentID": "epc",
       "page": 33,
@@ -671,8 +528,8 @@
       "page": 68,
       "marker": "any new and useful process, machine, manufacture, or composition of matter"
     },
-    "alice": {
-      "documentID": "alice",
+    "us-alice-v-cls-bank": {
+      "documentID": "us-alice-v-cls-bank",
       "page": 16,
       "marker": "the mere recitation of a generic computer cannot transform a patent-ineligible abstract idea"
     },
@@ -706,8 +563,8 @@
       "page": 28,
       "marker": "an evident abuse in relation to the applicant or his legal predecessor"
     },
-    "ksr": {
-      "documentID": "ksr",
+    "us-ksr-v-teleflex": {
+      "documentID": "us-ksr-v-teleflex",
       "page": 4,
       "marker": "a combination of familiar elements according to known methods is likely to be obvious"
     },
@@ -721,8 +578,8 @@
       "page": 900,
       "marker": "establishing the objective technical problem to be solved"
     },
-    "amgen": {
-      "documentID": "amgen",
+    "us-amgen-v-sanofi": {
+      "documentID": "us-amgen-v-sanofi",
       "page": 17,
       "marker": "The more one claims, the more one must enable."
     },
@@ -731,8 +588,8 @@
       "page": 37,
       "marker": "in a manner sufficiently clear and complete for it to be carried out by a person skilled in the art"
     },
-    "g124": {
-      "documentID": "g124",
+    "eu-eba-g-1-24": {
+      "documentID": "eu-eba-g-1-24",
       "page": 12,
       "marker": "The description and drawings shall always be consulted to interpret the claims when assessing the patentability of an invention"
     },
@@ -981,8 +838,8 @@
       "page": 55,
       "marker": "may not be amended in such a way as to extend the protection it confers"
     },
-    "g314": {
-      "documentID": "g314",
+    "eu-eba-g-3-14": {
+      "documentID": "eu-eba-g-3-14",
       "page": 96,
       "marker": "only when, and then only to the extent that, the amendment introduces non-compliance with Article 84 EPC"
     },
@@ -1001,33 +858,13 @@
       "page": 49,
       "marker": "any other fundamental procedural defect defined in the Implementing Regulations"
     },
-    "j1338": {
-      "documentID": "usc28",
-      "page": 643,
-      "marker": "original jurisdiction of any civil action arising under any Act of Congress relating to patents"
-    },
-    "j1400": {
-      "documentID": "usc28",
-      "page": 674,
-      "marker": "where the defendant has committed acts of infringement and has a regular and established place of business"
-    },
-    "fr8": {
-      "documentID": "frcp",
-      "page": 34,
-      "marker": "a short and plain statement of the claim showing that the pleader is entitled to relief"
-    },
-    "fr13": {
-      "documentID": "frcp",
-      "page": 40,
-      "marker": "arises out of the transaction or occurrence that is the subject matter of the opposing party's claim"
-    },
     "markman": {
       "documentID": "markman",
       "page": 3,
       "marker": "is exclusively within the province of the court"
     },
-    "phillips": {
-      "documentID": "phillips",
+    "us-phillips-v-awh": {
+      "documentID": "us-phillips-v-awh",
       "page": 18,
       "marker": "the specification is always highly relevant to the claim construction analysis"
     },
@@ -1040,21 +877,6 @@
       "documentID": "cand",
       "page": 10,
       "marker": "a list of claim terms which that party contends should be construed"
-    },
-    "fr26": {
-      "documentID": "frcp",
-      "page": 60,
-      "marker": "relevant to any party’s claim or defense and proportional to the needs"
-    },
-    "fr34": {
-      "documentID": "frcp",
-      "page": 77,
-      "marker": "any designated documents or electronically stored information"
-    },
-    "fr56": {
-      "documentID": "frcp",
-      "page": 101,
-      "marker": "there is no genuine dispute as to any material fact"
     },
     "u282b": {
       "documentID": "usc35",
@@ -1086,95 +908,10 @@
       "page": 186,
       "marker": "in no event less than a reasonable royalty for the use made of the invention by the infringer"
     },
-    "up3": {
-      "documentID": "unitary",
-      "page": 80,
-      "marker": "Scope of application"
-    },
-    "up32": {
-      "documentID": "unitary",
-      "page": 97,
-      "marker": "actions for revocation of patents"
-    },
-    "up334": {
-      "documentID": "unitary",
-      "page": 99,
-      "marker": "Actions referred to in Article 32(1)(b) and (d) shall be brought before the central division"
-    },
-    "up83": {
-      "documentID": "unitary",
-      "page": 124,
-      "marker": "opt out from the exclusive competence of the Court"
-    },
-    "up52": {
-      "documentID": "unitary",
-      "page": 109,
-      "marker": "a written, an interim and an oral procedure"
-    },
-    "up53": {
-      "documentID": "unitary",
-      "page": 109,
-      "marker": "hearing witnesses"
-    },
-    "up58": {
-      "documentID": "unitary",
-      "page": 111,
-      "marker": "access to such evidence be restricted to specific persons"
-    },
-    "up59": {
-      "documentID": "unitary",
-      "page": 111,
-      "marker": "specified evidence which lies in the control of the opposing party or a third party"
-    },
-    "up25": {
-      "documentID": "unitary",
-      "page": 92,
-      "marker": "making, offering, placing on the market or using a product"
-    },
-    "up26": {
-      "documentID": "unitary",
-      "page": 93,
-      "marker": "means, relating to an essential element of that invention"
-    },
-    "up27": {
-      "documentID": "unitary",
-      "page": 93,
-      "marker": "acts done for experimental purposes relating to the subject matter of the patented invention"
-    },
-    "up65": {
-      "documentID": "unitary",
-      "page": 116,
-      "marker": "the patent shall be limited by a corresponding amendment of the claims"
-    },
-    "de9": {
-      "documentID": "patg",
-      "page": 4,
-      "marker": "the proprietor of the patent alone is entitled to use the patented invention"
-    },
-    "de81": {
-      "documentID": "patg",
-      "page": 29,
-      "marker": "as long as a notice of opposition can still be filed or opposition proceedings are still pending"
-    },
-    "de139": {
-      "documentID": "patg",
-      "page": 44,
-      "marker": "in the event of the risk of recurrent infringement"
-    },
-    "de110": {
-      "documentID": "patg",
-      "page": 36,
-      "marker": "An appeal on points of fact and law (Berufung) from judgments of the nullity boards"
-    },
     "depath": {
       "documentID": "depath",
       "page": 18,
       "marker": "An action for the declaration of a patent’s nullity at the Federal Patent Court"
-    },
-    "j1295pt": {
-      "documentID": "usc28",
-      "page": 622,
-      "marker": "the Patent Trial and Appeal Board of the United States Patent and Trademark Office"
     },
     "u141a": {
       "documentID": "usc35",
@@ -1191,55 +928,15 @@
       "page": 111,
       "marker": "civil action against the Director in the United States District Court for the Eastern District of Virginia"
     },
-    "j1295dc": {
-      "documentID": "usc28",
-      "page": 622,
-      "marker": "from a final decision of a district court of the United States"
-    },
-    "fa4": {
-      "documentID": "frap",
-      "page": 24,
-      "marker": "within 30 days after entry of the judgment or order appealed from"
-    },
-    "fa28": {
-      "documentID": "frap",
-      "page": 118,
-      "marker": "for each issue, a concise statement of the applicable standard of review"
-    },
     "teva": {
       "documentID": "teva",
       "page": 15,
       "marker": "must be reviewed for clear error on appeal"
     },
-    "up731": {
-      "documentID": "unitary",
-      "page": 119,
-      "marker": "within two months of the date of the notification of the decision"
-    },
-    "up734": {
-      "documentID": "unitary",
-      "page": 120,
-      "marker": "on points of law and matters of fact"
-    },
-    "up74": {
-      "documentID": "unitary",
-      "page": 120,
-      "marker": "An appeal shall not have suspensive effect"
-    },
-    "up75": {
-      "documentID": "unitary",
-      "page": 120,
-      "marker": "The Court of Appeal may in exceptional cases"
-    },
     "brand": {
       "documentID": "brand",
       "page": 9,
       "marker": "findings of fact by the Board must in all cases be supported by substantial evidence in the record"
-    },
-    "fr52": {
-      "documentID": "frcp",
-      "page": 96,
-      "marker": "Findings of fact, whether based on oral or other evidence, must not be set aside unless clearly erroneous"
     },
     "u315a1": {
       "documentID": "usc35",
@@ -1261,26 +958,6 @@
       "page": 213,
       "marker": "stay, transfer, consolidation, or termination"
     },
-    "up333": {
-      "documentID": "unitary",
-      "page": 99,
-      "marker": "proceed with both the action for infringement and with the counterclaim for revocation"
-    },
-    "up3310": {
-      "documentID": "unitary",
-      "page": 100,
-      "marker": "when a rapid decision may be expected from the European Patent Office"
-    },
-    "up831": {
-      "documentID": "unitary",
-      "page": 123,
-      "marker": "may still be brought before national courts"
-    },
-    "up34": {
-      "documentID": "unitary",
-      "page": 100,
-      "marker": "Contracting Member States for which the European patent has effect"
-    },
     "e643": {
       "documentID": "epc",
       "page": 31,
@@ -1291,30 +968,10 @@
       "page": 177,
       "marker": "supplies or causes to be supplied in or from the United States"
     },
-    "up60": {
-      "documentID": "unitary",
-      "page": 112,
-      "marker": "provisional measures to preserve relevant evidence"
-    },
-    "up62": {
-      "documentID": "unitary",
-      "page": 114,
-      "marker": "prevent any imminent infringement"
-    },
-    "upsyngenta": {
-      "documentID": "upsyngenta",
+    "upc-cfi-201-2024-syngenta": {
+      "documentID": "upc-cfi-201-2024-syngenta",
       "page": 20,
       "marker": "Such \"sufficient certainty\" is lacking if the court considers it more likely than not that the patent in suit is invalid"
-    },
-    "up67": {
-      "documentID": "unitary",
-      "page": 116,
-      "marker": "the origin and distribution channels of the infringing products or processes"
-    },
-    "up68": {
-      "documentID": "unitary",
-      "page": 117,
-      "marker": "However, damages shall not be punitive."
     }
   }
 }

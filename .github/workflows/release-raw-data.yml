@@ -45,6 +45,7 @@ jobs:
           mkdir -p dist
           cp /tmp/raw-data/ep_appeal_decisions.csv dist/
           cp /tmp/raw-data/epo-bdds-product-21.json dist/
+          python3 -B Scripts/build_case_dataset.py --csv
           cp Data/exports/all_cases_merged.csv dist/
           cp Data/exports/all_cases_merged.jsonl dist/
           cp Data/exports/cases.csv dist/

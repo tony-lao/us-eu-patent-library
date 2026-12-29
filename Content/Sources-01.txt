@@ -7,9 +7,6 @@ u6|usc35|§ 6(b)(1)|6|review adverse decisions of examiners upon applications fo
 e18|epca|Art. 18(1)|18|responsible for the examination of European patent applications|EPO 审查部负责欧洲专利申请的审查。
 e19|epca|Art. 19(1)|19|responsible for the examination of oppositions against any European patent|EPO 异议部审查针对欧洲专利的异议。
 e21|epca|Art. 21(1)|21|for the examination of appeals from decisions of the Receiving Section|EPO 上诉委员会复核规定的 EPO 部门作出的决定。
-paris4|custom|Art. 4 C(1)|https://www.wipo.int/wipolex/en/text/288514|twelve months for patents and utility models|巴黎公约的专利和实用新型优先权期限为十二个月。|巴黎公约|INT|公约
-pct3|custom|Art. 3(1)|https://www.wipo.int/en/web/pct-system/texts/articles/a3|may be filed as international applications under this Treaty|PCT 允许以国际申请的方式提交寻求保护的申请。|专利合作条约 · PCT|INT|公约
-pct22|custom|Art. 22(1)|https://www.wipo.int/en/web/pct-system/texts/articles/a22|at the expiration of 30 months from the priority date|PCT 第 22 条用优先权日起三十个月作为条约中的一般参照。应另外核对各指定局适用的要求。|专利合作条约 · PCT|INT|公约
 e87|epca|Art. 87(1)|87|for the purpose of filing a European patent application in respect of the same invention|欧洲同一发明的优先权以符合规定的在先申请为基础。
 u154|usc35|§ 154(a)(1)|154|the right to exclude others from making, using, offering for sale, or selling|美国专利授予的是排除他人实施特定行为的权利。
 u261|usc35|§ 261|261|shall be assignable in law by an instrument in writing|美国专利和申请中的权益可以用书面文书转让。
@@ -21,9 +18,7 @@ u112a|usc35|§ 112(a)|112|to make and use the same|充分公开要求使所属�
 u119e|usc35|§ 119(e)(1)|119|not later than 12 months after the date on which the provisional application was filed|依赖美国临时申请日期的通常期限从临时申请日计算，同时还要满足披露等条件。
 u120|usc35|§ 120|120|a specific reference to the earlier filed application|主张美国在先申请日利益要求对在先申请作明确引用，并满足共同发明人、披露、连续性等条件。
 u121|usc35|§ 121|121|two or more independent and distinct inventions are claimed in one application|美国审查员可在一件申请包含两个或多个独立且不同的发明时提出限制要求。
-m201|mpep|§ 201.08 · Continuation-in-Part|s201|adding matter not disclosed in the prior-filed application|部分继续申请在承接原内容的同时加入原申请没有披露的内容。
 u122b|usc35|§ 122(b)(1)(A)|122|promptly after the expiration of a period of 18 months|美国申请通常在所主张权益的最早申请日后十八个月期满后尽快公布，并有法定例外。
-m707|mpep|§ 707 · Examiner’s Letter or Action|s707|reasons for any adverse action|审查意见需要交代不利处理的理由和权利要求状态。
 c111|cfr|§ 1.111(b)|part-1/section-1.111|must reply to every ground of objection and rejection|针对美国非终局审查意见的书面答复应逐项回应 objection 和 rejection。
 u112b|usc35|§ 112(b)|112|particularly pointing out and distinctly claiming the subject matter|美国权利要求应具体指出并清楚界定发明人视为发明的主题。
 u132|usc35|§ 132(a)|132|No amendment shall introduce new matter into the disclosure of the invention.|美国申请的修改不得将新事项引入发明披露。

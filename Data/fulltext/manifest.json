@@ -1,6 +1,6 @@
 {
   "noteZh": "全文只保存在 Data/fulltext/*.js。文本已去掉排版空格，页码为〔p.12〕。超过 5 MB 的文档按页拆分。OCR 文本标注“OCR识别，以原文为准”。阅读页通过脚本加载同一份文件。",
-  "documentCount": 3280,
+  "documentCount": 3258,
   "skipped": [
     {
       "id": "cn-invalidation-581892-cmet-polymorph",
@@ -113,11 +113,11 @@
       "source": "https://www.cnipa.gov.cn/art/2022/5/27/art_2648_175770.html"
     }
   ],
-  "totalSize": 131933988,
+  "totalSize": 120515130,
   "methods": {
-    "pdftotext": 529,
-    "mixed": 50,
-    "ocr": 8,
+    "pdftotext": 2785,
+    "mixed": 47,
+    "ocr": 268,
     "html": 158
   },
   "documents": [
@@ -139,44 +139,6 @@
         }
       ],
       "size": 10339
-    },
-    {
-      "id": "mpep-200",
-      "title": "MPEP · Chapter 200 · Applications, Benefit and Priority",
-      "kind": "regulation",
-      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-0200.pdf",
-      "pages": 120,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "0e8a3a91b851811073aff58b0d5a90277ee978ab1380f23cbf2f2db037031dbc",
-      "pdfSize": 1157934,
-      "parts": [
-        {
-          "file": "mpep-200.js",
-          "size": 560308,
-          "sha256": "140d0d66736141d2c5b049363ceeb79d4361c20b84ec7590ea585c8baa562554"
-        }
-      ],
-      "size": 560308
-    },
-    {
-      "id": "mpep-700",
-      "title": "MPEP · Chapter 700 · Examination of Applications",
-      "kind": "regulation",
-      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-0700.pdf",
-      "pages": 312,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "bb3e9e43f169ae0fc5c84126c4fad8614b064187743d74ff404c3088ef643047",
-      "pdfSize": 5339594,
-      "parts": [
-        {
-          "file": "mpep-700.js",
-          "size": 1242279,
-          "sha256": "302e4dcecddd8c3fd80e554258f90740ba7e136e2c671179e3fef9f41ebcb5d3"
-        }
-      ],
-      "size": 1242279
     },
     {
       "id": "mpep-2100",
@@ -215,25 +177,6 @@
         }
       ],
       "size": 969687
-    },
-    {
-      "id": "usc28",
-      "title": "United States Code · Title 28 · Judiciary and Judicial Procedure",
-      "kind": "regulation",
-      "source": "https://uscode.house.gov/download/releasepoints/us/pl/119/142/pdf_usc28%40119-142.zip",
-      "pages": 1109,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "a9ad466665214f237b059b9de8de3ec092836ba8c0633675657f8f36331272b0",
-      "pdfSize": 3031096,
-      "parts": [
-        {
-          "file": "usc28.js",
-          "size": 4260220,
-          "sha256": "ce962231b2b327dc03eb9cb4d1232a6199dbda419a0240d644445d21269c4f4f"
-        }
-      ],
-      "size": 4260220
     },
     {
       "id": "cfr",
@@ -418,36 +361,6 @@
       "size": 90465
     },
     {
-      "id": "unitary",
-      "title": "Legal texts relating to the Unitary Patent system",
-      "kind": "regulation",
-      "source": "https://link.epo.org/web/legal_texts_relation_to_the_unitary_patent_system_2023_en.pdf",
-      "pages": 386,
-      "method": "mixed",
-      "ocrPages": [
-        6,
-        8,
-        42,
-        62,
-        68,
-        340,
-        352,
-        358,
-        370,
-        376
-      ],
-      "pdfSha256": "933ec55b333b977e5913ca2871bae1ee8ad174c9b02c1f3fecb2a0f192210f93",
-      "pdfSize": 7118015,
-      "parts": [
-        {
-          "file": "unitary.js",
-          "size": 2064827,
-          "sha256": "de189b10152fd14992afddef4815c5ba142516e19e16ec82228dbe39853e617c"
-        }
-      ],
-      "size": 2064827
-    },
-    {
       "id": "upr",
       "title": "Rules relating to Unitary Patent Protection",
       "kind": "regulation",
@@ -465,25 +378,6 @@
         }
       ],
       "size": 31132
-    },
-    {
-      "id": "pct",
-      "title": "Patent Cooperation Treaty · Treaty text",
-      "kind": "regulation",
-      "source": "https://www.wipo.int/documents/d/pct-system/docs-en-texts-pct.pdf",
-      "pages": 53,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "31c1cf128ff573843d55604890af939ae6c196343d52ece7d2fd2e75eeec5a0e",
-      "pdfSize": 455402,
-      "parts": [
-        {
-          "file": "pct.js",
-          "size": 107958,
-          "sha256": "b913361b8cdbe6cd4d87d342345acfd580d8d1701d19394d2e228180e73a16e6"
-        }
-      ],
-      "size": 107958
     },
     {
       "id": "wiposcope",
@@ -509,69 +403,6 @@
       "size": 53604
     },
     {
-      "id": "paris",
-      "title": "Paris Convention for the Protection of Industrial Property",
-      "kind": "regulation",
-      "source": "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_201.pdf",
-      "pages": 45,
-      "method": "mixed",
-      "ocrPages": [
-        1
-      ],
-      "pdfSha256": "d7b82e55f2717ac016bda4c4fedc2daea20eab84129df18036d7aa1e0137cb52",
-      "pdfSize": 1776914,
-      "parts": [
-        {
-          "file": "paris.js",
-          "size": 74132,
-          "sha256": "8a6b23bc2fe604f8aa756852c8bf9ab72416912182948a03b6e53a50db77f40f"
-        }
-      ],
-      "size": 74132
-    },
-    {
-      "id": "frcp",
-      "title": "Federal Rules of Civil Procedure",
-      "kind": "regulation",
-      "source": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
-      "pages": 142,
-      "method": "mixed",
-      "ocrPages": [
-        5,
-        19,
-        123
-      ],
-      "pdfSha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
-      "pdfSize": 415707,
-      "parts": [
-        {
-          "file": "frcp.js",
-          "size": 404796,
-          "sha256": "80b2a61a7e172c3d5d106696aca8854dda0902508eeee086cceaf60e33ee3751"
-        }
-      ],
-      "size": 404796
-    },
-    {
-      "id": "frap",
-      "title": "Federal Rules of Appellate Procedure · Federal Circuit Rules of Practice",
-      "kind": "regulation",
-      "source": "https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FederalCircuitRules/FederalCircuitRulesofPractice.pdf",
-      "pages": 240,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "2bd2707e3a72bc907f1577fd3ea41069fffa33d791bf51e92d03ce86402e1d2d",
-      "pdfSize": 1638071,
-      "parts": [
-        {
-          "file": "frap.js",
-          "size": 418499,
-          "sha256": "ad1cea4a4451d00234c63482774817c8ad77db67fc0e3fcb3b3bfd014ee2a214"
-        }
-      ],
-      "size": 418499
-    },
-    {
       "id": "cand",
       "title": "Patent Local Rules · Northern District of California",
       "kind": "regulation",
@@ -589,25 +420,6 @@
         }
       ],
       "size": 37001
-    },
-    {
-      "id": "patg",
-      "title": "German Patent Act · PatG",
-      "kind": "regulation",
-      "source": "https://www.gesetze-im-internet.de/englisch_patg/englisch_patg.pdf",
-      "pages": 50,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "1ce063f736ff41f13e3e5b8e8f4e7f0c0475cda0904d2ab2062dc81cba64da35",
-      "pdfSize": 677136,
-      "parts": [
-        {
-          "file": "patg.js",
-          "size": 182397,
-          "sha256": "3401e7f14fdd3ba29dc3ec503d4dc4d392ce9c4b7d845732b1bec02b484f710a"
-        }
-      ],
-      "size": 182397
     },
     {
       "id": "depath",
@@ -639,120 +451,6 @@
       "size": 41303
     },
     {
-      "id": "frye",
-      "title": "Ex parte Frye",
-      "kind": "regulation",
-      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf",
-      "pages": 19,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "91dc61b66e97c5b21417a17a95899875fd1c0c4d5937964fdadc6784763d26c4",
-      "pdfSize": 385232,
-      "parts": [
-        {
-          "file": "frye.js",
-          "size": 27818,
-          "sha256": "e104843cb95ac62cbc0b1d231a8d51a364ee9072cb9f0d34e77f505952b451ea"
-        }
-      ],
-      "size": 27818
-    },
-    {
-      "id": "alice",
-      "title": "Alice Corp. v. CLS Bank International",
-      "kind": "regulation",
-      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
-      "pages": 20,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "c72387a21243d98df34c4efd153a0d7965dd047b4f412ad49489eac9e8dd7b18",
-      "pdfSize": 328907,
-      "parts": [
-        {
-          "file": "alice.js",
-          "size": 45154,
-          "sha256": "7e4af3a22a606fffa408efc14d0ad1a035d70ef13f465015ed11576ab7e5ce4f"
-        }
-      ],
-      "size": 45154
-    },
-    {
-      "id": "ksr",
-      "title": "KSR International Co. v. Teleflex Inc.",
-      "kind": "regulation",
-      "source": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
-      "pages": 31,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "e229b306d86602b0b497daf2b8ce890b8289a56a2299188f5fd22128f02d6379",
-      "pdfSize": 312255,
-      "parts": [
-        {
-          "file": "ksr.js",
-          "size": 71811,
-          "sha256": "192da78408334a291afc7640084244ca4d51fdd739027c593485acabad6b9c97"
-        }
-      ],
-      "size": 71811
-    },
-    {
-      "id": "amgen",
-      "title": "Amgen Inc. v. Sanofi",
-      "kind": "regulation",
-      "source": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
-      "pages": 23,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "319eaaf9b881f7316ced44970c5b1629bcc4dcb8d7f8f471cf03d8b58b07dcf8",
-      "pdfSize": 148659,
-      "parts": [
-        {
-          "file": "amgen.js",
-          "size": 50660,
-          "sha256": "9d08df898e2ac3ceebe07bd286e657be719fb8042e3fc33731a1780f3ed90a6e"
-        }
-      ],
-      "size": 50660
-    },
-    {
-      "id": "g124",
-      "title": "EPO Enlarged Board of Appeal · G 1/24",
-      "kind": "regulation",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf",
-      "pages": 12,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "06ed12df8e9e38bfff1e51a5b5fc63cc83c409ea0978caf547c0e10706545dc2",
-      "pdfSize": 401919,
-      "parts": [
-        {
-          "file": "g124.js",
-          "size": 16010,
-          "sha256": "70df4dffe3ab45d5956d12947579ccfb7433f71f4293baf8cd8cd427ce330839"
-        }
-      ],
-      "size": 16010
-    },
-    {
-      "id": "g314",
-      "title": "EPO Enlarged Board of Appeal · G 3/14",
-      "kind": "regulation",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
-      "pages": 96,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "d3cfbb2e4f7e83a8cacdc37cc7e837431d9c5ea81354ef88201ad436e7f41f01",
-      "pdfSize": 169962,
-      "parts": [
-        {
-          "file": "g314.js",
-          "size": 153718,
-          "sha256": "3f551792a1756848bf7b0a92420439af39bfd7a4591f1ade88e427afd3541a56"
-        }
-      ],
-      "size": 153718
-    },
-    {
       "id": "markman",
       "title": "Markman v. Westview Instruments",
       "kind": "regulation",
@@ -770,25 +468,6 @@
         }
       ],
       "size": 49580
-    },
-    {
-      "id": "phillips",
-      "title": "Phillips v. AWH Corp.",
-      "kind": "regulation",
-      "source": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
-      "pages": 56,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "7f5c9bddb94fddf67157e14efdb255e3653fbd91c3be0a7c9f3a7d10ba9712b0",
-      "pdfSize": 259420,
-      "parts": [
-        {
-          "file": "phillips.js",
-          "size": 109392,
-          "sha256": "db76ec2e1b7c49af34a22791a483b36d2b544fdb2f59da054b38d64122ed5131"
-        }
-      ],
-      "size": 109392
     },
     {
       "id": "ebay",
@@ -846,25 +525,6 @@
         }
       ],
       "size": 26664
-    },
-    {
-      "id": "upsyngenta",
-      "title": "Syngenta v. Sumi Agro · UPC_CFI_201/2024",
-      "kind": "regulation",
-      "source": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
-      "pages": 33,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "pdfSha256": "da7940b28fd516baa7d6bfc9e5580b8d6ad4145d9441bc5e41eb86409ddac134",
-      "pdfSize": 1533420,
-      "parts": [
-        {
-          "file": "upsyngenta.js",
-          "size": 112541,
-          "sha256": "258ec8ad9f430c164441ce8e2ceb7308db3df594edbd87e9cd84e4fa864e3087"
-        }
-      ],
-      "size": 112541
     },
     {
       "id": "cn-invalidation-580897-bottle-design",
@@ -1555,348 +1215,348 @@
     },
     {
       "id": "cn-top10-207021",
-      "title": "<!--<$[标题]>begin-->案例一：“一种制备异源三倍体扇贝的方法”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B1%EF%BC%9A1F598613%E5%A4%8D%E5%AE%A1%E5%86%B3%E5%AE%9A.pdf&filename=7018171e7d99459fb706f57d75d1e3da.pdf",
-      "pages": 8,
-      "method": "pdftotext",
+      "title": "案例一：“一种制备异源三倍体扇贝的方法”发明专利申请复审请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207021.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207021.js",
-          "size": 22134,
-          "sha256": "fd66e0e93c2c910f5876398cf1010b1b961aec0fdd0e46d0da046bdc100d5490"
+          "size": 12572,
+          "sha256": "e813d5668b92db4bee17fbb792137704b9300c96a8bfde6aa9049d6a0e722c88"
         }
       ],
-      "size": 22134
+      "size": 12572
     },
     {
       "id": "cn-top10-207020",
-      "title": "<!--<$[标题]>begin-->案例二：“一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B2%EF%BC%9A4W119517%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=1764dd51c32c4ce792db41aafc1fbe15.pdf",
-      "pages": 24,
-      "method": "mixed",
+      "title": "案例二：“一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207020.js",
-          "size": 85061,
-          "sha256": "ab06d704177bd9095861f6ba89d4a5e876ad426b95f1f0c56648717fa60a642f"
+          "size": 12494,
+          "sha256": "97c0ec649af7378ad561c78e8d6ce24d7bc5ac7ebd3a639fff83ef1fc7fc1a8d"
         }
       ],
-      "size": 85061
+      "size": 12494
     },
     {
       "id": "cn-top10-207019",
-      "title": "<!--<$[标题]>begin-->案例三：“核苷氨基磷酸酯前药”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B3%EF%BC%9A4W118971%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=08c3088a031c432e8897feb580d479c7.pdf",
-      "pages": 30,
-      "method": "pdftotext",
+      "title": "案例三：“核苷氨基磷酸酯前药”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207019.js",
-          "size": 90705,
-          "sha256": "547fd91d29910657c896a3be92115edf5a62f416628c9b81a7c750138885e587"
+          "size": 12148,
+          "sha256": "561f5072c5251b24a38f713cde0821a283f7bedf5e4e0029acf501158367b9da"
         }
       ],
-      "size": 90705
+      "size": 12148
     },
     {
       "id": "cn-top10-207018",
-      "title": "<!--<$[标题]>begin-->案例四：“C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B4%EF%BC%9A4W118141%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=baf16e5eac0a436196033652bee82e27.pdf",
-      "pages": 27,
-      "method": "pdftotext",
+      "title": "案例四：“C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207018.js",
-          "size": 83963,
-          "sha256": "62b9b924ce89a158b0ee70196e68e635c3b27dcb7dc9899fcc9b86cebf30bb49"
+          "size": 11861,
+          "sha256": "45aefd8cae3642bc9f18e7e25c0b10a6f4a0da63f228007cd4bc3a1f28757f48"
         }
       ],
-      "size": 83963
+      "size": 11861
     },
     {
       "id": "cn-top10-207017",
-      "title": "<!--<$[标题]>begin-->案例五：“瓶子”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B5%EF%BC%9A6W128254%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=facbaf31dd434066bde6a2c9048e5b52.pdf",
-      "pages": 7,
-      "method": "pdftotext",
+      "title": "案例五：“瓶子”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207017.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207017.js",
-          "size": 14298,
-          "sha256": "473e4aeb3dafc827240815fe71bbb70faccae05bacf74aa2921c4f9bf682fa52"
+          "size": 12082,
+          "sha256": "b6e1176050f5b0a44ae0a9d833f4f6ba25de3029560409d8ef38af146e462209"
         }
       ],
-      "size": 14298
+      "size": 12082
     },
     {
       "id": "cn-top10-207016",
-      "title": "<!--<$[标题]>begin-->案例六：“偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B6%EF%BC%9A4W116431%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=404ccfc5228146da83a7d07b775e7348.pdf",
-      "pages": 33,
-      "method": "pdftotext",
+      "title": "案例六：“偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207016.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207016.js",
-          "size": 104662,
-          "sha256": "1ced2e0000d89ad1845ff86548fda539dc7211f20592914331afd4f6c5e32bd1"
+          "size": 12122,
+          "sha256": "be0dbdba8ef2d0ebe7214f5a1a9bab8fd7a25dbaf8069a29bb44a9691f31548b"
         }
       ],
-      "size": 104662
+      "size": 12122
     },
     {
       "id": "cn-top10-207015",
-      "title": "<!--<$[标题]>begin-->案例七：“基于音频生成动态图像的方法、装置、设备及存储介质”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B7%EF%BC%9A4W118569%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=22c1b00a299047168f8cf5c7df7a1a0e.pdf",
-      "pages": 18,
-      "method": "pdftotext",
+      "title": "案例七：“基于音频生成动态图像的方法、装置、设备及存储介质”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207015.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207015.js",
-          "size": 62597,
-          "sha256": "ca75c4066724c76f85b486378a946974da09c484971769b9cc2fad9a39f8962d"
+          "size": 12015,
+          "sha256": "3cbcb29c4c929e06e726c9cba122e0ced7b24fdcd34573f44aa8471aa5440d2e"
         }
       ],
-      "size": 62597
+      "size": 12015
     },
     {
       "id": "cn-top10-207014",
-      "title": "<!--<$[标题]>begin-->案例八：“无线网络调整方法及装置”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B8%EF%BC%9A4W120605%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=0ba5d68d83e34358aaaff03c9e995837.pdf",
-      "pages": 2,
-      "method": "pdftotext",
+      "title": "案例八：“无线网络调整方法及装置”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207014.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207014.js",
-          "size": 6136,
-          "sha256": "da431b4877b19f8147d58438c045271049f1219d49b25a19974f91f0c7233d09"
+          "size": 12246,
+          "sha256": "0083173d568ac8a16d831c65792ca265b3c27f0168a3b6a65fb8f192a7fda920"
         }
       ],
-      "size": 6136
+      "size": 12246
     },
     {
       "id": "cn-top10-207013",
-      "title": "<!--<$[标题]>begin-->案例九：“光学成像系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B9%EF%BC%9A4W117759%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=3772b2f264f041f794cf894163dce5a9.pdf",
-      "pages": 25,
-      "method": "pdftotext",
+      "title": "案例九：“光学成像系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207013.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207013.js",
-          "size": 87559,
-          "sha256": "09457d05bbf024cc261a47cdc807ad7bc206cfb9c87778467fd1157090627cb6"
+          "size": 13697,
+          "sha256": "457330f96d2bc226b1cb058caffa36e0f2ad50de5a2bc851f082dd90282b434f"
         }
       ],
-      "size": 87559
+      "size": 13697
     },
     {
       "id": "cn-top10-207010",
-      "title": "<!--<$[标题]>begin-->案例十：“一种钨锆合金的金相制备方法”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E6%A1%88%E4%BE%8B10%EF%BC%9A1F490428%E5%A4%8D%E5%AE%A1%E5%86%B3%E5%AE%9A%20.pdf&filename=dfd6aadd5a634cd19aac71b12f1f4774.pdf",
-      "pages": 9,
-      "method": "pdftotext",
+      "title": "案例十：“一种钨锆合金的金相制备方法”发明专利申请复审请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2026/7/1/art_2648_207010.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-207010.js",
-          "size": 23460,
-          "sha256": "427320a7257f54bd076d068a2079c2bb3084ae1ed232a5b08ad146ae6fada256"
+          "size": 10470,
+          "sha256": "debbfc862221e25f98c73b2424fe8f8c25223f98fba27b7816e19f3be3722c59"
         }
       ],
-      "size": 23460
+      "size": 10470
     },
     {
       "id": "cn-top10-200012",
-      "title": "<!--<$[标题]>begin-->案例一：“磷酸芦可替尼”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=1-%E7%AC%AC580173%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=a5570b5cca42486d81271be47c0c020d.pdf",
-      "pages": 19,
-      "method": "mixed",
+      "title": "案例一：“磷酸芦可替尼”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200012.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200012.js",
-          "size": 54766,
-          "sha256": "4739674feb1cb10c3533d1663e117f28e6813efd44a2e620ddf9d7e54bd115a8"
+          "size": 11574,
+          "sha256": "25a65e0d74053e084553a3200d05a83c58514d6c0f62b414760988fe9c8ee761"
         }
       ],
-      "size": 54766
+      "size": 11574
     },
     {
       "id": "cn-top10-200011",
-      "title": "<!--<$[标题]>begin-->案例二：“地加瑞克在制备治疗转移期前列腺癌的药物中的应用”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=2-%E7%AC%AC568709%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=4e9197022bf447a182352bfa41e4214f.pdf",
-      "pages": 11,
-      "method": "pdftotext",
+      "title": "案例二：“地加瑞克在制备治疗转移期前列腺癌的药物中的应用”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200011.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200011.js",
-          "size": 35348,
-          "sha256": "111070df21a34ec22d4f793cdb4b17bde2f67c329af818da2b50a17b65ece4a1"
+          "size": 13089,
+          "sha256": "f48b4a2021a616335d135f08b40ff38e958d935dc1fdbeab4cde263a7e095c85"
         }
       ],
-      "size": 35348
+      "size": 13089
     },
     {
       "id": "cn-top10-200010",
-      "title": "<!--<$[标题]>begin-->案例三：“用于操纵用户界面元件的装置、方法和计算机可读存储介质”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=3-%E7%AC%AC568592%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=bca7cba50d794618a521139d2df03c4b.pdf",
-      "pages": 19,
-      "method": "pdftotext",
+      "title": "案例三：“用于操纵用户界面元件的装置、方法和计算机可读存储介质”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200010.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200010.js",
-          "size": 70786,
-          "sha256": "172da1dd123694aae031ef69038a35c7a34d2c4f3161d52bda117ce7c311f4e2"
+          "size": 12258,
+          "sha256": "09395952dd07133025908e4a3bf289444312a42c5f40836ee52906a864f694d3"
         }
       ],
-      "size": 70786
+      "size": 12258
     },
     {
       "id": "cn-top10-200009",
-      "title": "<!--<$[标题]>begin-->案例四：“机电式后拨链器”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=4-%E7%AC%AC566944%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=5558c6d8cd634f639d7965d7f9bccadc.pdf",
-      "pages": 14,
-      "method": "pdftotext",
+      "title": "案例四：“机电式后拨链器”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200009.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200009.js",
-          "size": 50154,
-          "sha256": "485ace1d0621c09710e81833cace7eb0251c48278c70570dfb958689aa0e7a16"
+          "size": 11829,
+          "sha256": "3e43af5077bdc54039db89cad3a7793284343e99854b63f17a5385035816f5c7"
         }
       ],
-      "size": 50154
+      "size": 11829
     },
     {
       "id": "cn-top10-200008",
-      "title": "<!--<$[标题]>begin-->案例五：“载波聚合反馈方法、装置及系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=5-%E7%AC%AC566877%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=336efc7d27eb43d190c47896f87df642.pdf",
-      "pages": 53,
-      "method": "pdftotext",
+      "title": "案例五：“载波聚合反馈方法、装置及系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200008.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200008.js",
-          "size": 157200,
-          "sha256": "ec722e243827d724e1dffb59e0291dae4bfe9424a1bcb9b4dc8b4faeb3d1831f"
+          "size": 11112,
+          "sha256": "3aecb2fccd6d255b61281e94eefb7290b52f4d2e57cd7631e463731ae6039afc"
         }
       ],
-      "size": 157200
+      "size": 11112
     },
     {
       "id": "cn-top10-200007",
-      "title": "<!--<$[标题]>begin-->案例六：“呋喹替尼晶型”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=6-%E7%AC%AC581990%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=603ed143175848d6a90b154f625c9b97.pdf",
-      "pages": 17,
-      "method": "mixed",
+      "title": "案例六：“呋喹替尼晶型”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200007.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200007.js",
-          "size": 53994,
-          "sha256": "fa0bc7e1eac61ec0194a2a14fb70ac76b871cd055be9882018f6cd6beeb800ec"
+          "size": 10358,
+          "sha256": "5c61403764a4bd180a9cd01bc1482fc96ff308c98ead140b949ac02d972b6618"
         }
       ],
-      "size": 53994
+      "size": 10358
     },
     {
       "id": "cn-top10-200006",
-      "title": "<!--<$[标题]>begin-->案例七：“玩具（泡泡战车）”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=7-%E7%AC%AC567442%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=89dc863048d7451e8248f6821c721e35.pdf",
-      "pages": 7,
-      "method": "mixed",
+      "title": "案例七：“玩具（泡泡战车）”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200006.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200006.js",
-          "size": 13787,
-          "sha256": "86478ba7ddf93884d0bd9a3fd87aab4abffa4f559c30afd1f25adf7b4d57b4fb"
+          "size": 10551,
+          "sha256": "60615512b29584eac99f82529485be6f94e39af447e90bf38d835aaf9688424b"
         }
       ],
-      "size": 13787
+      "size": 10551
     },
     {
       "id": "cn-top10-200005",
-      "title": "<!--<$[标题]>begin-->案例八：“涂装后耐蚀性优异的热压成形的高强度部件及其制造方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=8-%E7%AC%AC567474%E5%8F%B7%E6%97%A0%E6%95%88%E5%86%B3%E5%AE%9A.pdf&filename=b206da59c6e84a5e929cfefda90d1d3a.pdf",
-      "pages": 18,
-      "method": "ocr",
+      "title": "案例八：“涂装后耐蚀性优异的热压成形的高强度部件及其制造方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200005.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200005.js",
-          "size": 46974,
-          "sha256": "4324adb3e7b39b1a036221689e6ba22323f9d2974a0deef277c1328c96c3da00"
+          "size": 13385,
+          "sha256": "6df407bec57e53277aa57204189669a35bcb807028ef2d2f153b6412e7520f20"
         }
       ],
-      "size": 46974
+      "size": 13385
     },
     {
       "id": "cn-top10-200004",
-      "title": "<!--<$[标题]>begin-->案例九：“用于处理图像的方法和装置”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=9-%E7%AC%AC1694596%E5%8F%B7%E5%A4%8D%E5%AE%A1%E5%86%B3%E5%AE%9A.pdf&filename=cecd75e068c74aebbd4451319088be18.pdf",
-      "pages": 8,
-      "method": "pdftotext",
+      "title": "案例九：“用于处理图像的方法和装置”发明专利申请复审请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200004.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200004.js",
-          "size": 24221,
-          "sha256": "0b8089b98c883bec3381ee71436c67628a1df63096d72192264f25ac3e48d22a"
+          "size": 12562,
+          "sha256": "d14ad3fcf79722065fa51d33590c25cb76b1a0ec5205863f84b482737d7d995c"
         }
       ],
-      "size": 24221
+      "size": 12562
     },
     {
       "id": "cn-top10-200002",
-      "title": "<!--<$[标题]>begin-->案例十：“GLF71301”集成电路布图设计专有权撤销请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=10-JC0027%E5%B8%83%E5%9B%BE%E8%AE%BE%E8%AE%A1%E6%92%A4%E9%94%80%E5%86%B3%E5%AE%9A.pdf&filename=1312c277649f48f5bc09e8d4f56e9d22.pdf",
-      "pages": 33,
-      "method": "pdftotext",
+      "title": "案例十：“GLF71301”集成电路布图设计专有权撤销请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200002.html",
+      "pages": 1,
+      "method": "html",
       "ocrPages": [],
       "parts": [
         {
           "file": "cn-top10-200002.js",
-          "size": 84529,
-          "sha256": "e3a4ef6752ce700726732b611557b9c9521268a125e148824b68386621b8cce1"
+          "size": 12692,
+          "sha256": "49d6c89f06bd543bdd04d990546cc1b407dceddfcba21457f4dcc2ee08fcf163"
         }
       ],
-      "size": 84529
+      "size": 12692
     },
     {
       "id": "cn-top10-194171",
-      "title": "<!--<$[标题]>begin-->人工智能能否经受“发明人”考验？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "人工智能能否经受“发明人”考验？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194171.html",
       "pages": 1,
       "method": "html",
@@ -1904,16 +1564,16 @@
       "parts": [
         {
           "file": "cn-top10-194171.js",
-          "size": 10135,
-          "sha256": "1302812d6ee23dbf141b8b40a379afa63181dc0b8c1f17b31708639d2fe8e4c8"
+          "size": 9622,
+          "sha256": "729d2e4089b3c8426cde83c5f39b61977df47cc37b83a1c120fb97f4ca1c76eb"
         }
       ],
-      "size": 10135
+      "size": 9622
     },
     {
       "id": "cn-top10-194170",
-      "title": "<!--<$[标题]>begin-->【十大案件】“食物容器和吸引增强注意力的装置和方法”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“食物容器和吸引增强注意力的装置和方法”发明专利申请复审请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194170.html",
       "pages": 1,
       "method": "html",
@@ -1921,16 +1581,16 @@
       "parts": [
         {
           "file": "cn-top10-194170.js",
-          "size": 11554,
-          "sha256": "34116e89d580db169121ae0da5ed9841db39c612acaaf1ffd9be5d3d362400af"
+          "size": 10947,
+          "sha256": "90883d732cdd082feae08d79e348b5e61f117b0c1be4aa6f8f449e54092c4536"
         }
       ],
-      "size": 11554
+      "size": 10947
     },
     {
       "id": "cn-top10-194169",
-      "title": "<!--<$[标题]>begin-->权利行使切勿“跑”出界<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "权利行使切勿“跑”出界",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194169.html",
       "pages": 1,
       "method": "html",
@@ -1938,16 +1598,16 @@
       "parts": [
         {
           "file": "cn-top10-194169.js",
-          "size": 9571,
-          "sha256": "ff1d0f62331b0f78baa183f0a7aa131585dd17df6e9f9f41d5602728919823b7"
+          "size": 9092,
+          "sha256": "59724e4751a17da23f5fa962eefa12f34032b5099f5f264b54fe81f1ac992fdf"
         }
       ],
-      "size": 9571
+      "size": 9092
     },
     {
       "id": "cn-top10-194168",
-      "title": "<!--<$[标题]>begin-->【十大案件】“运动鞋”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“运动鞋”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194168.html",
       "pages": 1,
       "method": "html",
@@ -1955,16 +1615,16 @@
       "parts": [
         {
           "file": "cn-top10-194168.js",
-          "size": 13464,
-          "sha256": "6cf65db39b2ddefdaa3c568cc0ea76643f7ef2d0514b5cdfa9356450c3022b39"
+          "size": 12914,
+          "sha256": "6623572bb469f813bffd318cfa877d483212be68915dc6ddeaaf6980fb45d3c2"
         }
       ],
-      "size": 13464
+      "size": 12914
     },
     {
       "id": "cn-top10-194167",
-      "title": "<!--<$[标题]>begin-->一件标准必要专利引发通信巨头对垒<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "一件标准必要专利引发通信巨头对垒",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194167.html",
       "pages": 1,
       "method": "html",
@@ -1972,16 +1632,16 @@
       "parts": [
         {
           "file": "cn-top10-194167.js",
-          "size": 9285,
-          "sha256": "77020ad0b7cbbcd057e68b92986f8a3acb27355f0ad1cd239cc8b601f8120876"
+          "size": 8777,
+          "sha256": "9edd2d45a7c80d18f5090b448965e6472bd90a448f9f00fa6dd6e1fae758375c"
         }
       ],
-      "size": 9285
+      "size": 8777
     },
     {
       "id": "cn-top10-194166",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于高速下行链路分组接入的附加调制信息信令”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于高速下行链路分组接入的附加调制信息信令”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194166.html",
       "pages": 1,
       "method": "html",
@@ -1989,16 +1649,16 @@
       "parts": [
         {
           "file": "cn-top10-194166.js",
-          "size": 12930,
-          "sha256": "5828bea16efb7c865b9befc17178e404b559cc26f7f8d72c64af6fbfffc71a5e"
+          "size": 12296,
+          "sha256": "1823613221c85c24e02c4482accc3264445bb90d8b9649e1fdb3bd4fe6d6fac0"
         }
       ],
-      "size": 12930
+      "size": 12296
     },
     {
       "id": "cn-top10-193636",
-      "title": "<!--<$[标题]>begin-->复合装饰板专利引发数起争议<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "复合装饰板专利引发数起争议",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193636.html",
       "pages": 1,
       "method": "html",
@@ -2006,16 +1666,16 @@
       "parts": [
         {
           "file": "cn-top10-193636.js",
-          "size": 10569,
-          "sha256": "15cc2bb26eea77966f419ca4ead25dd32afc572c859a203758601d1c79fbed83"
+          "size": 10087,
+          "sha256": "ee37bfa05e2b0c05548520e774e1b45db9b639fca11c42f5ca856d56347b6b13"
         }
       ],
-      "size": 10569
+      "size": 10087
     },
     {
       "id": "cn-top10-193635",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种复合装饰板”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种复合装饰板”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193635.html",
       "pages": 1,
       "method": "html",
@@ -2023,16 +1683,16 @@
       "parts": [
         {
           "file": "cn-top10-193635.js",
-          "size": 12023,
-          "sha256": "4346c21af6d5618a4d8cc7feb0d280702aa39c095eaeaff32751875a1ff41b6c"
+          "size": 11442,
+          "sha256": "4367ec823e20778e043f5a381568759429de7fa28082b20b3c05ce15a293642c"
         }
       ],
-      "size": 12023
+      "size": 11442
     },
     {
       "id": "cn-top10-193637",
-      "title": "<!--<$[标题]>begin-->工程塑料阻绝“无效”风险<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "工程塑料阻绝“无效”风险",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193637.html",
       "pages": 1,
       "method": "html",
@@ -2040,16 +1700,16 @@
       "parts": [
         {
           "file": "cn-top10-193637.js",
-          "size": 8182,
-          "sha256": "cf17c87572005075eb79fcb62e0fa3fd772b308887b5ef5c9116feac4c7280b9"
+          "size": 7698,
+          "sha256": "9f20e578fa81bba9e67a51c869fc919b1da493be8d1851a570cf3400ae15e4b2"
         }
       ],
-      "size": 8182
+      "size": 7698
     },
     {
       "id": "cn-top10-193634",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种复合装饰板”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种复合装饰板”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193634.html",
       "pages": 1,
       "method": "html",
@@ -2057,16 +1717,16 @@
       "parts": [
         {
           "file": "cn-top10-193634.js",
-          "size": 12023,
-          "sha256": "f16363aac8f108c07b3c581fd591aa27c208069ab10d836c620c85eb8a1c95d5"
+          "size": 11442,
+          "sha256": "ea3eda613e4959c920e00fdc9f00e5e0107034e25444f73afb454ede6c3150c3"
         }
       ],
-      "size": 12023
+      "size": 11442
     },
     {
       "id": "cn-top10-193633",
-      "title": "<!--<$[标题]>begin-->工程塑料阻绝“无效”风险<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "工程塑料阻绝“无效”风险",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193633.html",
       "pages": 1,
       "method": "html",
@@ -2074,16 +1734,16 @@
       "parts": [
         {
           "file": "cn-top10-193633.js",
-          "size": 8182,
-          "sha256": "196b0c0c90b467a23527580ebc17fcd22e23832d80751cde15d398008ddd72e0"
+          "size": 7698,
+          "sha256": "9489be5475c63c947243dc646bbcc3ad865c2f1b565b2d737e9358ebf873fa8c"
         }
       ],
-      "size": 8182
+      "size": 7698
     },
     {
       "id": "cn-top10-193632",
-      "title": "<!--<$[标题]>begin-->【十大案件】“聚(亚芳基醚)共聚物”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“聚(亚芳基醚)共聚物”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193632.html",
       "pages": 1,
       "method": "html",
@@ -2091,16 +1751,16 @@
       "parts": [
         {
           "file": "cn-top10-193632.js",
-          "size": 13280,
-          "sha256": "332b0a94bc14d3d15ab2a453c68987894dafa64f5872242621ceeaa2f209f650"
+          "size": 12707,
+          "sha256": "20aee2823303d08ad1530c0b63471d47820aaed19d109aef13978881bcf29e63"
         }
       ],
-      "size": 13280
+      "size": 12707
     },
     {
       "id": "cn-top10-193631",
-      "title": "<!--<$[标题]>begin-->基因编辑领域核心专利遭遇无效挑战——“基因魔剪”能否剪去无效烦恼？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "基因编辑领域核心专利遭遇无效挑战——“基因魔剪”能否剪去无效烦恼？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193631.html",
       "pages": 1,
       "method": "html",
@@ -2108,16 +1768,16 @@
       "parts": [
         {
           "file": "cn-top10-193631.js",
-          "size": 9308,
-          "sha256": "0d07f80905844dcde5a09b725e15bee63b3ac062b429f4414b719e0c6efee7ee"
+          "size": 8700,
+          "sha256": "59fbafd3a2db9b98ad51805df661a10628528a73f583eeadf10d8e80db49f729"
         }
       ],
-      "size": 9308
+      "size": 8700
     },
     {
       "id": "cn-top10-193630",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于序列操纵的系统、方法和优化的指导组合物的工程化”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于序列操纵的系统、方法和优化的指导组合物的工程化”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193630.html",
       "pages": 1,
       "method": "html",
@@ -2125,16 +1785,16 @@
       "parts": [
         {
           "file": "cn-top10-193630.js",
-          "size": 12244,
-          "sha256": "a89080d8e6717edce0ef162032761aa103533a2e35f8dcfe839e2db15b73b37f"
+          "size": 11566,
+          "sha256": "8962b50dde6c30bbbbee4cdd85995e7f47f98da65439c3f28205e1417e22cbbd"
         }
       ],
-      "size": 12244
+      "size": 11566
     },
     {
       "id": "cn-top10-193629",
-      "title": "<!--<$[标题]>begin-->抗糖尿病专利能否“抗住”无效考验？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "抗糖尿病专利能否“抗住”无效考验？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193629.html",
       "pages": 1,
       "method": "html",
@@ -2142,16 +1802,16 @@
       "parts": [
         {
           "file": "cn-top10-193629.js",
-          "size": 10202,
-          "sha256": "dfe0c553b0cc437d70fb11563518c0f109306f7ebf076a8233bb184edff0b7c5"
+          "size": 9694,
+          "sha256": "de9c47907772ddd0ddd469a6aa4d7a4a704f0382824729365edffad08aa6ef2c"
         }
       ],
-      "size": 10202
+      "size": 9694
     },
     {
       "id": "cn-top10-193628",
-      "title": "<!--<$[标题]>begin-->【十大案件】“能够控释活性成分的可分割的盖仑制剂形式”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“能够控释活性成分的可分割的盖仑制剂形式”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193628.html",
       "pages": 1,
       "method": "html",
@@ -2159,16 +1819,16 @@
       "parts": [
         {
           "file": "cn-top10-193628.js",
-          "size": 12555,
-          "sha256": "9b2d69f9e09da8550882d6fe5268d3e91fcc9d7f9be096dfb83c928f95b119c2"
+          "size": 11914,
+          "sha256": "9928fde897f26e95b4a8c05119604fea3bd5f9458bf92399ff12d7bdecb27aa2"
         }
       ],
-      "size": 12555
+      "size": 11914
     },
     {
       "id": "cn-top10-193627",
-      "title": "<!--<$[标题]>begin-->半导体抛光垫打磨创新“精度”<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "半导体抛光垫打磨创新“精度”",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193627.html",
       "pages": 1,
       "method": "html",
@@ -2176,16 +1836,16 @@
       "parts": [
         {
           "file": "cn-top10-193627.js",
-          "size": 8490,
-          "sha256": "d5828ab5a33414290d71ebc2a4615c2f97c7605f5e212055906aad26001834ab"
+          "size": 7993,
+          "sha256": "75d6f30f0960628d82c1bcf453518cffbf844b2345ea11436182a9edc450af0a"
         }
       ],
-      "size": 8490
+      "size": 7993
     },
     {
       "id": "cn-top10-193626",
-      "title": "<!--<$[标题]>begin-->【十大案件】“聚氨酯抛光垫”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“聚氨酯抛光垫”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193626.html",
       "pages": 1,
       "method": "html",
@@ -2193,16 +1853,16 @@
       "parts": [
         {
           "file": "cn-top10-193626.js",
-          "size": 13220,
-          "sha256": "4b851d9d4ce1940712a1e493c925f0cf5f9e23d28976566305d4056cd4bc09fb"
+          "size": 12659,
+          "sha256": "66400cf67e64d73ad8b47737a8165f7976422bb48c6491be260f7c11d1757e0b"
         }
       ],
-      "size": 13220
+      "size": 12659
     },
     {
       "id": "cn-top10-193625",
-      "title": "<!--<$[标题]>begin-->精准审理护航锂电产业发展<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "精准审理护航锂电产业发展",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193625.html",
       "pages": 1,
       "method": "html",
@@ -2210,16 +1870,16 @@
       "parts": [
         {
           "file": "cn-top10-193625.js",
-          "size": 9647,
-          "sha256": "531466aff90e0ebda482960b07be112507f135bdd11c3198ea4467449d673f21"
+          "size": 9169,
+          "sha256": "6fc56e0f8f503d072ddb7bacdb4a7735411239bd17361270a2d8b886505875fe"
         }
       ],
-      "size": 9647
+      "size": 9169
     },
     {
       "id": "cn-top10-193624",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种安全锂离子电池单元及安全锂离子电池组”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种安全锂离子电池单元及安全锂离子电池组”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193624.html",
       "pages": 1,
       "method": "html",
@@ -2227,16 +1887,16 @@
       "parts": [
         {
           "file": "cn-top10-193624.js",
-          "size": 12237,
-          "sha256": "026a593ba4b29c78b9c7e1b85d1d6fc0f8b532408e9012b00064467f9bfdbd41"
+          "size": 11582,
+          "sha256": "eceaa1d1cc11cfd488fe0608252dea26dd5363d74b54098c2ead54d298635fb7"
         }
       ],
-      "size": 12237
+      "size": 11582
     },
     {
       "id": "cn-top10-193623",
-      "title": "<!--<$[标题]>begin-->一件标准必要专利引发通信巨头之争<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "一件标准必要专利引发通信巨头之争",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193623.html",
       "pages": 1,
       "method": "html",
@@ -2244,16 +1904,16 @@
       "parts": [
         {
           "file": "cn-top10-193623.js",
-          "size": 10016,
-          "sha256": "f9ba9f51b98ed7a2454e8f75e09af8ee9a7633709b238a98d9c187bccdf7c3f9"
+          "size": 9512,
+          "sha256": "e9e4832d966cd6661121f0ca2a6b6dd7f676e59b37b70b4f3ab07bce17899148"
         }
       ],
-      "size": 10016
+      "size": 9512
     },
     {
       "id": "cn-top10-193622",
-      "title": "<!--<$[标题]>begin-->【十大案件】“发送控制信令的方法和装置”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“发送控制信令的方法和装置”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193622.html",
       "pages": 1,
       "method": "html",
@@ -2261,16 +1921,16 @@
       "parts": [
         {
           "file": "cn-top10-193622.js",
-          "size": 13124,
-          "sha256": "1f313e9c7977110b79762e397f14805a827df846d80a1eaf40a27652d1e1a5c9"
+          "size": 12519,
+          "sha256": "1674953966443fbe898c952d335d8e4c4006d87bea219bb7d784343bc367797d"
         }
       ],
-      "size": 13124
+      "size": 12519
     },
     {
       "id": "cn-top10-186539",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于提供有效不连续通信的方法和设备”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于提供有效不连续通信的方法和设备”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186539.html",
       "pages": 1,
       "method": "html",
@@ -2278,16 +1938,16 @@
       "parts": [
         {
           "file": "cn-top10-186539.js",
-          "size": 13009,
-          "sha256": "4176bdff6b3499ad144508efa002638bc250c5061872da24f30362525fb7222c"
+          "size": 12396,
+          "sha256": "03b1bb0b2f95df646c40d5dc3020ea21db5ebdc18ef9237bf0bfead2b16e5a35"
         }
       ],
-      "size": 13009
+      "size": 12396
     },
     {
       "id": "cn-top10-186538",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种建立废钢等级划分神经网络模型方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种建立废钢等级划分神经网络模型方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186538.html",
       "pages": 1,
       "method": "html",
@@ -2295,16 +1955,16 @@
       "parts": [
         {
           "file": "cn-top10-186538.js",
-          "size": 13379,
-          "sha256": "47f9b1621514cdf296322a195080fda7beade86109c5ca55147d5bcd425d0f9a"
+          "size": 12743,
+          "sha256": "c648d294460b9b79b1150d1017c8a1b981e408dd7331b8b38096468598c14f0f"
         }
       ],
-      "size": 13379
+      "size": 12743
     },
     {
       "id": "cn-top10-186537",
-      "title": "<!--<$[标题]>begin-->【十大案件】“电动平衡车及其支撑盖体、启动方法、转弯方法”发明专利权无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“电动平衡车及其支撑盖体、启动方法、转弯方法”发明专利权无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186537.html",
       "pages": 1,
       "method": "html",
@@ -2312,16 +1972,16 @@
       "parts": [
         {
           "file": "cn-top10-186537.js",
-          "size": 12856,
-          "sha256": "a4ba64a46047547312b0bb925312b332302acea3abc6fb731aa5538eea03be3a"
+          "size": 12189,
+          "sha256": "6f049ac2247a5689b2ed98d218bd4cfc93cf4b9cc3fb0ffe176665750b353665"
         }
       ],
-      "size": 12856
+      "size": 12189
     },
     {
       "id": "cn-top10-186114",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于在用户设备（UE）中配置链路最大传输单元（MTU）的方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于在用户设备（UE）中配置链路最大传输单元（MTU）的方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/7/5/art_2648_186114.html",
       "pages": 1,
       "method": "html",
@@ -2329,16 +1989,16 @@
       "parts": [
         {
           "file": "cn-top10-186114.js",
-          "size": 12599,
-          "sha256": "f41350eae13e3573f23fcbb91169159cac367b803be2e7c7c1ad9afdc8c12b5f"
+          "size": 11916,
+          "sha256": "3fb3cac9899ce3031000433f0eb84c4ba7230eabbfbfd248730b563074a8f83d"
         }
       ],
-      "size": 12599
+      "size": 11916
     },
     {
       "id": "cn-top10-185803",
-      "title": "<!--<$[标题]>begin-->【十大案件】“作为血清素再摄取抑制剂的苯基哌嗪衍生物”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“作为血清素再摄取抑制剂的苯基哌嗪衍生物”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185803.html",
       "pages": 1,
       "method": "html",
@@ -2346,16 +2006,16 @@
       "parts": [
         {
           "file": "cn-top10-185803.js",
-          "size": 13564,
-          "sha256": "09cca1b9ac5b4d1f3bc0a1deafe6a282a24f43530d54203bcc379bb4a2baa90b"
+          "size": 12922,
+          "sha256": "99e4deb130668e2ea7c6b7acedac34500da526cb81457f6ef0092304d0c8008c"
         }
       ],
-      "size": 13564
+      "size": 12922
     },
     {
       "id": "cn-top10-185802",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种可伸缩的传动总成装置及升降立柱”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种可伸缩的传动总成装置及升降立柱”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185802.html",
       "pages": 1,
       "method": "html",
@@ -2363,16 +2023,16 @@
       "parts": [
         {
           "file": "cn-top10-185802.js",
-          "size": 13014,
-          "sha256": "0711e750c47fd3a6616b8a0ec24a92f372f94257b936e7301a8f0c65f38f466a"
+          "size": 12369,
+          "sha256": "5e16918f7ea4d730cb197eb0c40f37510696f33ecf40c79feb855c8006b33a57"
         }
       ],
-      "size": 13014
+      "size": 12369
     },
     {
       "id": "cn-top10-185801",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种电极片及含有该电极片的锂离子电池”发明专利权无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种电极片及含有该电极片的锂离子电池”发明专利权无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185801.html",
       "pages": 1,
       "method": "html",
@@ -2380,16 +2040,16 @@
       "parts": [
         {
           "file": "cn-top10-185801.js",
-          "size": 12848,
-          "sha256": "230f485fedc41229466d832685be9eccaea91244f657f10739b0baf37b520129"
+          "size": 12195,
+          "sha256": "3871817bd9eeac4ff61da8c32c34568fecd4450c8ead9a97f166de4a35fa2bdd"
         }
       ],
-      "size": 12848
+      "size": 12195
     },
     {
       "id": "cn-top10-185800",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种复方血栓通中药制剂及其制备方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种复方血栓通中药制剂及其制备方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185800.html",
       "pages": 1,
       "method": "html",
@@ -2397,16 +2057,16 @@
       "parts": [
         {
           "file": "cn-top10-185800.js",
-          "size": 13063,
-          "sha256": "0e51ab26b09cefa117fc39961705c43d7fc6041ddd7de7b343a9e225aa37c9ac"
+          "size": 12432,
+          "sha256": "b0784fe8ef3e553bb948047a89935b0d22182af115870b297a5e84360292d6b3"
         }
       ],
-      "size": 13063
+      "size": 12432
     },
     {
       "id": "cn-top10-185799",
-      "title": "<!--<$[标题]>begin-->【十大案件】“B型肝炎病毒（HBV）iRNA组合物及其使用方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“B型肝炎病毒（HBV）iRNA组合物及其使用方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185799.html",
       "pages": 1,
       "method": "html",
@@ -2414,16 +2074,16 @@
       "parts": [
         {
           "file": "cn-top10-185799.js",
-          "size": 12762,
-          "sha256": "d1adf5c6be768ac760a38b6138bfb6dd572280c68516ac6ed37ac3947154f8df"
+          "size": 12124,
+          "sha256": "b4bee7d7cf9b3cdb6f83157e6b2b87d115b683fa2f522612ba2d345b117cab82"
         }
       ],
-      "size": 12762
+      "size": 12124
     },
     {
       "id": "cn-top10-176868",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种用于给排水的活接接头”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种用于给排水的活接接头”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/7/27/art_2648_176868.html",
       "pages": 1,
       "method": "html",
@@ -2431,16 +2091,16 @@
       "parts": [
         {
           "file": "cn-top10-176868.js",
-          "size": 11227,
-          "sha256": "8e965b3f1908573d490b615f35705f45db2e8342fa32d46521ad4453db8b7703"
+          "size": 10594,
+          "sha256": "c45b742e0b29d71903aba52f92f7832a73f63d63b7dd1cc81c707869348de4a8"
         }
       ],
-      "size": 11227
+      "size": 10594
     },
     {
       "id": "cn-top10-176685",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“用于治疗潜伏性结核的喹啉衍生物”等发明专利无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“用于治疗潜伏性结核的喹啉衍生物”等发明专利无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/7/20/art_2648_176685.html",
       "pages": 1,
       "method": "html",
@@ -2448,16 +2108,16 @@
       "parts": [
         {
           "file": "cn-top10-176685.js",
-          "size": 11027,
-          "sha256": "9027f8a99aabc18b5fd7f7b4f9ddfb61367f7d35c26f616a3461aaf89b4d4ed7"
+          "size": 10372,
+          "sha256": "44d169f50563ad845781b1b6c3976846aeae10681fd425a13ebbe4f4f62adc54"
         }
       ],
-      "size": 11027
+      "size": 10372
     },
     {
       "id": "cn-top10-176529",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“防爆装置”实用新型专利权无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“防爆装置”实用新型专利权无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/7/13/art_2648_176529.html",
       "pages": 1,
       "method": "html",
@@ -2465,16 +2125,16 @@
       "parts": [
         {
           "file": "cn-top10-176529.js",
-          "size": 10481,
-          "sha256": "9fef511ef723d5a7bd7084e1b12b7f18f0a9e2555aac580ae2a47fb4a9c5c20f"
+          "size": 9921,
+          "sha256": "27636cf069c2a2ef38277965b572afbf2f49253b52194195ac47e6b66e3fadfe"
         }
       ],
-      "size": 10481
+      "size": 9921
     },
     {
       "id": "cn-top10-176403",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“仪表机壳”外观设计专利权无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“仪表机壳”外观设计专利权无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/7/6/art_2648_176403.html",
       "pages": 1,
       "method": "html",
@@ -2482,16 +2142,16 @@
       "parts": [
         {
           "file": "cn-top10-176403.js",
-          "size": 11844,
-          "sha256": "92a6118928bbe26b57eb24bf68429e1da64d3b9afbbaf494dcf2eecb84bf7fa7"
+          "size": 11283,
+          "sha256": "314809c02ea6e3eed6347f6ac1f6eb3d569bc4da7b05c3635183d77b9c014f99"
         }
       ],
-      "size": 11844
+      "size": 11283
     },
     {
       "id": "cn-top10-176266",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“图像传感器CS3825C”集成电路布图设计专有权撤销程序案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“图像传感器CS3825C”集成电路布图设计专有权撤销程序案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/6/29/art_2648_176266.html",
       "pages": 1,
       "method": "html",
@@ -2499,16 +2159,16 @@
       "parts": [
         {
           "file": "cn-top10-176266.js",
-          "size": 11305,
-          "sha256": "bfdab3bf73cdb03079d79a55c30b169736eeb67afa106a83a42e811139a71320"
+          "size": 10698,
+          "sha256": "f16912cf84ea561203e4b4f7ee625ce1717dd0a237184d85c3bdb630d2100316"
         }
       ],
-      "size": 11305
+      "size": 10698
     },
     {
       "id": "cn-top10-176140",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“轴流风轮”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“轴流风轮”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/6/22/art_2648_176140.html",
       "pages": 1,
       "method": "html",
@@ -2516,16 +2176,16 @@
       "parts": [
         {
           "file": "cn-top10-176140.js",
-          "size": 11605,
-          "sha256": "e4d39e74ffe0bcb5c0a8bf344bfe8d557faadab3b8e7cc4c1f668556670ceaa7"
+          "size": 11035,
+          "sha256": "cdd4e4b1a2460b12ef741e6774e5a76350927d880c6d3a750e0bd5707283a9e1"
         }
       ],
-      "size": 11605
+      "size": 11035
     },
     {
       "id": "cn-top10-176031",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“左心耳封堵器”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“左心耳封堵器”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/6/15/art_2648_176031.html",
       "pages": 1,
       "method": "html",
@@ -2533,16 +2193,16 @@
       "parts": [
         {
           "file": "cn-top10-176031.js",
-          "size": 11290,
-          "sha256": "f2b91ee16bb352cdee0b59277c5204580f9101073a91185571d39ee82d4cad73"
+          "size": 10709,
+          "sha256": "e8d9fb5d0d118c52334a242267f3c0d85ba6057cdafa98bb1c354ffa8da1f69d"
         }
       ],
-      "size": 11290
+      "size": 10709
     },
     {
       "id": "cn-top10-175938",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/6/8/art_2648_175938.html",
       "pages": 1,
       "method": "html",
@@ -2550,16 +2210,16 @@
       "parts": [
         {
           "file": "cn-top10-175938.js",
-          "size": 10845,
-          "sha256": "0707ebe439c9f0b55a72ab78b6cf3bf7cceecfcf5e86c60c16951b5f66f2e9c8"
+          "size": 10191,
+          "sha256": "70f18ce50f546a60ca0c6a12f8bbbe5766921c56d092a3ee16891d9a2acca8e7"
         }
       ],
-      "size": 10845
+      "size": 10191
     },
     {
       "id": "cn-top10-175839",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“被取代的多环性氨基甲酰基吡啶酮衍生物的前药”发明专利权无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“被取代的多环性氨基甲酰基吡啶酮衍生物的前药”发明专利权无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/6/1/art_2648_175839.html",
       "pages": 1,
       "method": "html",
@@ -2567,16 +2227,16 @@
       "parts": [
         {
           "file": "cn-top10-175839.js",
-          "size": 11289,
-          "sha256": "8229081108f23fc7a41b89dec64e647553ac7eebf4c18292dd76541bea4967d6"
+          "size": 10641,
+          "sha256": "79d1e59f354b57bf59da5116ec9645af4cf8290ba523185084e64e484ff4ec7a"
         }
       ],
-      "size": 11289
+      "size": 10641
     },
     {
       "id": "cn-top10-175770",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“新颖的磺酰胺类化合物及其作为内皮素受体拮抗剂的应用”发明专利权无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“新颖的磺酰胺类化合物及其作为内皮素受体拮抗剂的应用”发明专利权无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/5/27/art_2648_175770.html",
       "pages": 1,
       "method": "html",
@@ -2584,16 +2244,16 @@
       "parts": [
         {
           "file": "cn-top10-175770.js",
-          "size": 11633,
-          "sha256": "e35e07f17bb6c476aea5b68f30b1d0f9e03b975bc8b881a318f9d5f0f732be22"
+          "size": 10963,
+          "sha256": "44bcee2c4863303d0027edd1b34041db56b8b2e752cac6080e26dbc771896cb5"
         }
       ],
-      "size": 11633
+      "size": 10963
     },
     {
       "id": "cn-top10-175769",
-      "title": "<!--<$[标题]>begin-->【十大案件】“活接接头”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“活接接头”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175769.html",
       "pages": 1,
       "method": "html",
@@ -2601,16 +2261,16 @@
       "parts": [
         {
           "file": "cn-top10-175769.js",
-          "size": 2220,
-          "sha256": "4fc8aad18cb75d0b55dc09a27d38797e84e1fbfe6f39146396df13ad98664287"
+          "size": 1632,
+          "sha256": "bf68474326be9a47f963145b7a0c939f4cbf20a05db7b5a699fb859c7979071e"
         }
       ],
-      "size": 2220
+      "size": 1632
     },
     {
       "id": "cn-top10-175768",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于治疗潜伏性结核的喹啉衍生物”“取代的喹啉衍生物在治疗耐药性分枝杆菌性疾病中的用途”发明专利权无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于治疗潜伏性结核的喹啉衍生物”“取代的喹啉衍生物在治疗耐药性分枝杆菌性疾病中的用途”发明专利权无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175768.html",
       "pages": 1,
       "method": "html",
@@ -2618,16 +2278,16 @@
       "parts": [
         {
           "file": "cn-top10-175768.js",
-          "size": 2891,
-          "sha256": "a0e981ff43dd1cc07817633db31d419fbdbb883aa79e5ef656b0415a7632d607"
+          "size": 2075,
+          "sha256": "ea95b2cf64a7310ae6861b944afbb25223656c9f112321cda4cc646749851049"
         }
       ],
-      "size": 2891
+      "size": 2075
     },
     {
       "id": "cn-top10-175767",
-      "title": "<!--<$[标题]>begin-->【十大案件】“防爆装置”实用新型专利权无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“防爆装置”实用新型专利权无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175767.html",
       "pages": 1,
       "method": "html",
@@ -2635,16 +2295,16 @@
       "parts": [
         {
           "file": "cn-top10-175767.js",
-          "size": 2487,
-          "sha256": "4ea061443e6dc6da75bf7bb1f629cb0dd4566c8e9a7fdc5d9036eb6f691c31a2"
+          "size": 1887,
+          "sha256": "7b7a6bd727a1e42c0ddacfeaeb175a39c2d3d01437d8872d35ce2eda215176f3"
         }
       ],
-      "size": 2487
+      "size": 1887
     },
     {
       "id": "cn-top10-175766",
-      "title": "<!--<$[标题]>begin-->【十大案件】“仪表机壳”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“仪表机壳”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175766.html",
       "pages": 1,
       "method": "html",
@@ -2652,16 +2312,16 @@
       "parts": [
         {
           "file": "cn-top10-175766.js",
-          "size": 2421,
-          "sha256": "ed5c4e2970eba331bac36c3f62fbb5d00a4cd680a86aceeab2a1d7244169927d"
+          "size": 1833,
+          "sha256": "ea25f4ea7eae50891ba913ad96c3eaf0267d01a5646cc231fcd89966405d101b"
         }
       ],
-      "size": 2421
+      "size": 1833
     },
     {
       "id": "cn-top10-175765",
-      "title": "<!--<$[标题]>begin-->【十大案件】“图像传感器CS3825C”集成电路布图设计专有权撤销程序案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“图像传感器CS3825C”集成电路布图设计专有权撤销程序案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175765.html",
       "pages": 1,
       "method": "html",
@@ -2669,16 +2329,16 @@
       "parts": [
         {
           "file": "cn-top10-175765.js",
-          "size": 2493,
-          "sha256": "16dabb5ce4e73d78fc0d82d6184daac2763ee1c392755a825169f323bb6e2fb5"
+          "size": 1873,
+          "sha256": "866dbdf19ef462c2120b4e8f421ea1be9dbacd22c31b05ad760dc1569663fcd8"
         }
       ],
-      "size": 2493
+      "size": 1873
     },
     {
       "id": "cn-top10-175764",
-      "title": "<!--<$[标题]>begin-->【十大案件】“轴流风轮”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“轴流风轮”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175764.html",
       "pages": 1,
       "method": "html",
@@ -2686,16 +2346,16 @@
       "parts": [
         {
           "file": "cn-top10-175764.js",
-          "size": 2505,
-          "sha256": "b5dfd3e520fa58e4b14e1684a20a80a182cb3eccbf6370cd8713e3e7e2873e79"
+          "size": 1929,
+          "sha256": "98f148ac459e5c8d1c86b2a293f2bce7ab4f1ee0160adc695435168e7e3a2229"
         }
       ],
-      "size": 2505
+      "size": 1929
     },
     {
       "id": "cn-top10-175763",
-      "title": "<!--<$[标题]>begin-->【十大案件】“左心耳封堵器”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“左心耳封堵器”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175763.html",
       "pages": 1,
       "method": "html",
@@ -2703,16 +2363,16 @@
       "parts": [
         {
           "file": "cn-top10-175763.js",
-          "size": 2454,
-          "sha256": "8b40af1e66ac97eb68ef24770d57466695b4fc045feefe389d4f8a3d509de233"
+          "size": 1866,
+          "sha256": "d45071a6e6cf8e4a6bd1b73dc1e0f215c49845c61d619fe8cc49bbcbb509326f"
         }
       ],
-      "size": 2454
+      "size": 1866
     },
     {
       "id": "cn-top10-175762",
-      "title": "<!--<$[标题]>begin-->【十大案件】“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175762.html",
       "pages": 1,
       "method": "html",
@@ -2720,16 +2380,16 @@
       "parts": [
         {
           "file": "cn-top10-175762.js",
-          "size": 2589,
-          "sha256": "dff3eda63d967c5f4824be2a60ab41528a21c88c69660d11ae282061b5b8f117"
+          "size": 1899,
+          "sha256": "267cf03410c25a4900592a7b06afc048cd0b0b75cf133bcafb0fbf81c8d3cdb9"
         }
       ],
-      "size": 2589
+      "size": 1899
     },
     {
       "id": "cn-top10-175761",
-      "title": "<!--<$[标题]>begin-->【十大案件】“被取代的多环性氨基甲酰基吡啶酮衍生物的前药”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“被取代的多环性氨基甲酰基吡啶酮衍生物的前药”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175761.html",
       "pages": 1,
       "method": "html",
@@ -2737,16 +2397,16 @@
       "parts": [
         {
           "file": "cn-top10-175761.js",
-          "size": 2571,
-          "sha256": "5f2a90576456abbd07c687011e6149d9abb54c3a6a655c5f83496cd5944e6d60"
+          "size": 1893,
+          "sha256": "aea0e178d1c9ac25f453c3bbe8846d27e797ccd6f818ce370899e8310ab9c79c"
         }
       ],
-      "size": 2571
+      "size": 1893
     },
     {
       "id": "cn-top10-175760",
-      "title": "<!--<$[标题]>begin-->【十大案件】“新颖的磺酰胺类化合物及其作为内皮素受体拮抗剂的应用”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“新颖的磺酰胺类化合物及其作为内皮素受体拮抗剂的应用”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175760.html",
       "pages": 1,
       "method": "html",
@@ -2754,16 +2414,16 @@
       "parts": [
         {
           "file": "cn-top10-175760.js",
-          "size": 2910,
-          "sha256": "be33bcdcf116153a325569ff94844ce02bf3fa42f155211d32a7532f82d83147"
+          "size": 2208,
+          "sha256": "5ea59c41960df82726c2231e8ca7d6edb0e6972ae1e259595c4f1948494c8b19"
         }
       ],
-      "size": 2910
+      "size": 2208
     },
     {
       "id": "cn-top10-167400",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种驱动液态镜头的音圈马达及其镜头组”发明专利权无效宣告请求案 相同主题与同样发明创造的判断<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种驱动液态镜头的音圈马达及其镜头组”发明专利权无效宣告请求案 相同主题与同样发明创造的判断",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/7/30/art_2648_167400.html",
       "pages": 1,
       "method": "html",
@@ -2771,16 +2431,16 @@
       "parts": [
         {
           "file": "cn-top10-167400.js",
-          "size": 11719,
-          "sha256": "898b4e2472fbd1feaecb3aa3cea75ec46e137d6b5076519937bce8a469f3a158"
+          "size": 10970,
+          "sha256": "59f3f52396d5876589d44f8b968bfd8ec521e3d0a7f6a2ec43b4f4fc80a99b45"
         }
       ],
-      "size": 11719
+      "size": 10970
     },
     {
       "id": "cn-top10-167399",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“平针针织机”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“平针针织机”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/7/14/art_2648_167399.html",
       "pages": 1,
       "method": "html",
@@ -2788,16 +2448,16 @@
       "parts": [
         {
           "file": "cn-top10-167399.js",
-          "size": 11525,
-          "sha256": "4456a860f16a8cfad4764e1c9f6be7930d67bdb4afd95d95bd497b4fcd3afc1c"
+          "size": 10944,
+          "sha256": "ffba5d787e86ebbe43f6eef0c637c695218124db24f106ae457e1e4fbe097fd9"
         }
       ],
-      "size": 11525
+      "size": 10944
     },
     {
       "id": "cn-top10-167398",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“取代的噁唑烷酮和其在血液凝固领域中的应用”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“取代的噁唑烷酮和其在血液凝固领域中的应用”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/7/8/art_2648_167398.html",
       "pages": 1,
       "method": "html",
@@ -2805,16 +2465,16 @@
       "parts": [
         {
           "file": "cn-top10-167398.js",
-          "size": 11478,
-          "sha256": "1dfacaca1886e63b642151cf8a211e7d0b4709a7a7347546897074a2d5e122c4"
+          "size": 10806,
+          "sha256": "7da02c56e9ea90469fc43addda2844c9553fa0ca862b69a4e1c0705a04b9c908"
         }
       ],
-      "size": 11478
+      "size": 10806
     },
     {
       "id": "cn-top10-167397",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种移动电源的租借方法、系统及租借终端”发明专利权无效宣告请求案新业态新方法推动审查理念创新<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种移动电源的租借方法、系统及租借终端”发明专利权无效宣告请求案新业态新方法推动审查理念创新",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/7/1/art_2648_167397.html",
       "pages": 1,
       "method": "html",
@@ -2822,16 +2482,16 @@
       "parts": [
         {
           "file": "cn-top10-167397.js",
-          "size": 11369,
-          "sha256": "b25be69ebbf187d37ac8630351149406a400ba0911ae93d919369191a805f330"
+          "size": 10615,
+          "sha256": "d1dc7880f40986de8188f7b5714cf6eccccc73b476d04217c924793472016e50"
         }
       ],
-      "size": 11369
+      "size": 10615
     },
     {
       "id": "cn-top10-167396",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“丁苯酞环糊精或环糊精衍生物包合物及其制备方法和用途”发明专利权无效宣告请求案技术效果如何影响药品创造性评判？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“丁苯酞环糊精或环糊精衍生物包合物及其制备方法和用途”发明专利权无效宣告请求案技术效果如何影响药品创造性评判？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/6/24/art_2648_167396.html",
       "pages": 1,
       "method": "html",
@@ -2839,16 +2499,16 @@
       "parts": [
         {
           "file": "cn-top10-167396.js",
-          "size": 10121,
-          "sha256": "4b0523bb1740df93e10aae169feb2a877b4914fcf71bf22966e319d387449e29"
+          "size": 9319,
+          "sha256": "33d6acddc1f6a71203afc5ba1a54aa4be152ba1601fe5ff04070073ba87274f1"
         }
       ],
-      "size": 10121
+      "size": 9319
     },
     {
       "id": "cn-top10-167395",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“用于移动通信终端的图形用户界面”外观设计专利权无效宣告请求案相似GUI的保护范围和对比判断<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“用于移动通信终端的图形用户界面”外观设计专利权无效宣告请求案相似GUI的保护范围和对比判断",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/6/18/art_2648_167395.html",
       "pages": 1,
       "method": "html",
@@ -2856,16 +2516,16 @@
       "parts": [
         {
           "file": "cn-top10-167395.js",
-          "size": 10007,
-          "sha256": "a7cf94a7d43d6aa5f1cfacdcb2a8924cf7faca15ac2889f307c24ace31bd55a8"
+          "size": 9270,
+          "sha256": "c0f7e99a4457b1871ad12397b3cb9f5a83f39f6445ef8e3e17c30392d6771060"
         }
       ],
-      "size": 10007
+      "size": 9270
     },
     {
       "id": "cn-top10-167394",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“无线通信系统”发明专利无效案无效程序中与权利要求修改相关的问题<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“无线通信系统”发明专利无效案无效程序中与权利要求修改相关的问题",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/6/11/art_2648_167394.html",
       "pages": 1,
       "method": "html",
@@ -2873,16 +2533,16 @@
       "parts": [
         {
           "file": "cn-top10-167394.js",
-          "size": 11306,
-          "sha256": "c8226b5cf1d50d06cbe08f7260b27a4efc4fb662118983513e1d0e97ca80069b"
+          "size": 10641,
+          "sha256": "97d072a0bf05db662d5f3475b5ca67a6e37b315401a8ee5473f8acbc96598704"
         }
       ],
-      "size": 11306
+      "size": 10641
     },
     {
       "id": "cn-top10-166729",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“板材上下料装置及手机玻璃加工中心”实用新型专利权无效案浅析权利要求的理解对创造性判断的影响<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“板材上下料装置及手机玻璃加工中心”实用新型专利权无效案浅析权利要求的理解对创造性判断的影响",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/6/4/art_2648_166729.html",
       "pages": 1,
       "method": "html",
@@ -2890,16 +2550,16 @@
       "parts": [
         {
           "file": "cn-top10-166729.js",
-          "size": 10850,
-          "sha256": "5b81c36de5e2cdd067b23fd0988aba22ae64da541a988217fa4fcbc9f8b7d0fb"
+          "size": 10101,
+          "sha256": "271e96261b3a8405374cdc6e70d835cdfd61e76a1c0c6918788114bd777c20f5"
         }
       ],
-      "size": 10850
+      "size": 10101
     },
     {
       "id": "cn-top10-166728",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“使用直流电源的分布式功率收集系统”发明专利无效宣告请求系列案权利要求的理解和创造性技术启示的判断<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“使用直流电源的分布式功率收集系统”发明专利无效宣告请求系列案权利要求的理解和创造性技术启示的判断",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/5/28/art_2648_166728.html",
       "pages": 1,
       "method": "html",
@@ -2907,16 +2567,16 @@
       "parts": [
         {
           "file": "cn-top10-166728.js",
-          "size": 11118,
-          "sha256": "b59d26166152a1eb977708272d3afa8ca21805cd580ab8caf47da69e1f55c753"
+          "size": 10349,
+          "sha256": "97611861e8b5d799728758e1cc8190814bd2c9d2c1ed8559e3e70579e8321fa3"
         }
       ],
-      "size": 11118
+      "size": 10349
     },
     {
       "id": "cn-top10-166727",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“β-阻断剂在制备用于治疗血管瘤药物中的用途”专利权无效宣告请求案对制药用途发明予以合理理解和客观评判<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“β-阻断剂在制备用于治疗血管瘤药物中的用途”专利权无效宣告请求案对制药用途发明予以合理理解和客观评判",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/5/21/art_2648_166727.html",
       "pages": 1,
       "method": "html",
@@ -2924,16 +2584,16 @@
       "parts": [
         {
           "file": "cn-top10-166727.js",
-          "size": 13087,
-          "sha256": "0ac2111b1903ba3f0007e1f959d64649182efabad39ad5919c8ede49b968f360"
+          "size": 12326,
+          "sha256": "800043366542fa17d1d9b1643ebc2e91052c5d8fb0ba9a59711495f3bfdd36c7"
         }
       ],
-      "size": 13087
+      "size": 12326
     },
     {
       "id": "cn-top10-166726",
-      "title": "<!--<$[标题]>begin-->【十大案件】“取代的噁唑烷酮和其在血液凝固领域中的应用”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“取代的噁唑烷酮和其在血液凝固领域中的应用”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166726.html",
       "pages": 1,
       "method": "html",
@@ -2941,16 +2601,16 @@
       "parts": [
         {
           "file": "cn-top10-166726.js",
-          "size": 2611,
-          "sha256": "5e1dcc04d1bf38a0e7c561f89e97ef891192419ae1ff5f07aa0080b7c2454374"
+          "size": 1938,
+          "sha256": "c16d607b28d7d21b5922f889146260342a621afd80a24738bf7700b28503df7c"
         }
       ],
-      "size": 2611
+      "size": 1938
     },
     {
       "id": "cn-top10-166725",
-      "title": "<!--<$[标题]>begin-->【十大案件】“平针针织机”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“平针针织机”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166725.html",
       "pages": 1,
       "method": "html",
@@ -2958,16 +2618,16 @@
       "parts": [
         {
           "file": "cn-top10-166725.js",
-          "size": 2471,
-          "sha256": "5b0efa0e0b6dc4a51a8c69e10f92f9ccb4dcdbcfa9b689bab7f2c92d1f4e103f"
+          "size": 1889,
+          "sha256": "fa2eb94c6986a728dc6ee44098a884aa0bceaafa0fea91d5ce76a8a4d152e5c4"
         }
       ],
-      "size": 2471
+      "size": 1889
     },
     {
       "id": "cn-top10-166724",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种移动电源的租借方法、系统及租借终端”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种移动电源的租借方法、系统及租借终端”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166724.html",
       "pages": 1,
       "method": "html",
@@ -2975,16 +2635,16 @@
       "parts": [
         {
           "file": "cn-top10-166724.js",
-          "size": 2555,
-          "sha256": "c2236e32810f8312a5a93572dcd6fc24630b23b295c5533d289b873a6117ca47"
+          "size": 1888,
+          "sha256": "1e7482850ab6b5cc75ebeb65ba40e94f10b609613b3b8536fd41efafc84833c2"
         }
       ],
-      "size": 2555
+      "size": 1888
     },
     {
       "id": "cn-top10-166723",
-      "title": "<!--<$[标题]>begin-->【十大案件】“丁苯酞环糊精或环糊精衍生物包合物及其制备方法和用途”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“丁苯酞环糊精或环糊精衍生物包合物及其制备方法和用途”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166723.html",
       "pages": 1,
       "method": "html",
@@ -2992,16 +2652,16 @@
       "parts": [
         {
           "file": "cn-top10-166723.js",
-          "size": 2592,
-          "sha256": "3baf47713f398b9abfb3cfb23c52265e24c3c6d8469cec8d6c87f2dbd6ac98ef"
+          "size": 1890,
+          "sha256": "0ac8ef589e1016c3b106f8fe623ef7a23098e7d8e9d5c73f0498940ebd5ae55e"
         }
       ],
-      "size": 2592
+      "size": 1890
     },
     {
       "id": "cn-top10-166722",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于移动通信终端的图形用户界面”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“用于移动通信终端的图形用户界面”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166722.html",
       "pages": 1,
       "method": "html",
@@ -3009,16 +2669,16 @@
       "parts": [
         {
           "file": "cn-top10-166722.js",
-          "size": 2514,
-          "sha256": "882b71b0436e9eedf301db928980eb3f305acb4b736b72cf316d86719880ca72"
+          "size": 1860,
+          "sha256": "02d35f6d14233d2087e7993ad3a71565ad702f99b620da437020ed59c0502b95"
         }
       ],
-      "size": 2514
+      "size": 1860
     },
     {
       "id": "cn-top10-166721",
-      "title": "<!--<$[标题]>begin-->【十大案件】“无线通信系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“无线通信系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166721.html",
       "pages": 1,
       "method": "html",
@@ -3026,16 +2686,16 @@
       "parts": [
         {
           "file": "cn-top10-166721.js",
-          "size": 2505,
-          "sha256": "c501c5d3d2f13fcdb3dcdee9eaf5908def67a33ff766c0d1180615c0dccb8b39"
+          "size": 1917,
+          "sha256": "ebce3fb67a976953124465c2567eaa21bf4ba51b33f45054c3ab3cda3203e1f1"
         }
       ],
-      "size": 2505
+      "size": 1917
     },
     {
       "id": "cn-top10-166720",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种驱动液态镜头的音圈马达及其镜头组”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种驱动液态镜头的音圈马达及其镜头组”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166720.html",
       "pages": 1,
       "method": "html",
@@ -3043,16 +2703,16 @@
       "parts": [
         {
           "file": "cn-top10-166720.js",
-          "size": 2424,
-          "sha256": "8b4bf7a8e4ff85983a0cff94694c7784ba3eef55740f8fceef6580a2f8f7a63f"
+          "size": 1752,
+          "sha256": "0076d7ef95c5907b46c1b798e0ca91e45a1f830b34a342e1ce8615ff03a73393"
         }
       ],
-      "size": 2424
+      "size": 1752
     },
     {
       "id": "cn-top10-166719",
-      "title": "<!--<$[标题]>begin-->【十大案件】“板材上下料装置及手机玻璃加工中心”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“板材上下料装置及手机玻璃加工中心”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166719.html",
       "pages": 1,
       "method": "html",
@@ -3060,16 +2720,16 @@
       "parts": [
         {
           "file": "cn-top10-166719.js",
-          "size": 2538,
-          "sha256": "17fd86a6a6da79e82617f8b9dffcc82288f1ca859b6cbc218a128470948f1452"
+          "size": 1890,
+          "sha256": "b71583b90dbbfcc4a2563556832f0291839929c8e382b84a7f0949b85572d123"
         }
       ],
-      "size": 2538
+      "size": 1890
     },
     {
       "id": "cn-top10-166718",
-      "title": "<!--<$[标题]>begin-->【十大案件】“利用直流/DC电源的分布式功率收集系统”发明专利权无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“利用直流/DC电源的分布式功率收集系统”发明专利权无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166718.html",
       "pages": 1,
       "method": "html",
@@ -3077,16 +2737,16 @@
       "parts": [
         {
           "file": "cn-top10-166718.js",
-          "size": 2516,
-          "sha256": "bb041e9a67073279776c0b76dae535e14f6ed430f3e8ef52f375d263923d0f29"
+          "size": 1850,
+          "sha256": "28453f083ba3689751c540a8e4bc5dcf198e282e700aac1ac877c955e09af616"
         }
       ],
-      "size": 2516
+      "size": 1850
     },
     {
       "id": "cn-top10-166717",
-      "title": "<!--<$[标题]>begin-->【十大案件】“β-阻断剂在制备用于治疗血管瘤药物中的用途”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“β-阻断剂在制备用于治疗血管瘤药物中的用途”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166717.html",
       "pages": 1,
       "method": "html",
@@ -3094,16 +2754,16 @@
       "parts": [
         {
           "file": "cn-top10-166717.js",
-          "size": 2620,
-          "sha256": "0bb026459dd90feb3ce1eff6e0af013b3d83d435f3dc16f302fb729bcca23082"
+          "size": 1948,
+          "sha256": "6f50adfa529c8019aed0dcb0860ae6cdcae0b97f8cc78c0e84d8e925b9f64bb5"
         }
       ],
-      "size": 2620
+      "size": 1948
     },
     {
       "id": "cn-top10-166716",
-      "title": "<!--<$[标题]>begin-->2020年度专利复审无效十大案件发布<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "2020年度专利复审无效十大案件发布",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2021/4/26/art_2648_166716.html",
       "pages": 1,
       "method": "html",
@@ -3111,50 +2771,16 @@
       "parts": [
         {
           "file": "cn-top10-166716.js",
-          "size": 5377,
-          "sha256": "ed286cc8333c4feba803d641783c880a6c31220dfc806b42377381710e9dc3fd"
+          "size": 4919,
+          "sha256": "3b02ee1863c658f3c17943b6f3287973984dba84650b1f3089395d632fd17ec2"
         }
       ],
-      "size": 5377
-    },
-    {
-      "id": "cn-top10-166715",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种改善接触孔插塞氧化物凹陷的工艺方法”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/7/17/art_2648_166715.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166715.js",
-          "size": 9788,
-          "sha256": "096105fc7affb58958d1fc7824d1ba3ff2466801970e1d70c25408fa4bc81f2e"
-        }
-      ],
-      "size": 9788
-    },
-    {
-      "id": "cn-top10-166714",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种产生按压声音的键盘开关”无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/7/2/art_2648_166714.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166714.js",
-          "size": 10773,
-          "sha256": "413aaef1ec26058d005e4d95e4dc26776e2fcf9c1c332a86b75ffb07295254db"
-        }
-      ],
-      "size": 10773
+      "size": 4919
     },
     {
       "id": "cn-top10-166713",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“多旋翼无人飞行器”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“多旋翼无人飞行器”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/6/17/art_2648_166713.html",
       "pages": 1,
       "method": "html",
@@ -3162,16 +2788,16 @@
       "parts": [
         {
           "file": "cn-top10-166713.js",
-          "size": 12070,
-          "sha256": "9911f0bb81fb0332c5a1dbd93fda410ba442d3903f37a3a81a6bd1ad6be63fa5"
+          "size": 11467,
+          "sha256": "0416f67e5f6ca3036568cdf130e075514df964e97a7975932472e7e532aeb254"
         }
       ],
-      "size": 12070
+      "size": 11467
     },
     {
       "id": "cn-top10-166712",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种旋流干煤粉气化炉”发明专利无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种旋流干煤粉气化炉”发明专利无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/6/17/art_2648_166712.html",
       "pages": 1,
       "method": "html",
@@ -3179,16 +2805,16 @@
       "parts": [
         {
           "file": "cn-top10-166712.js",
-          "size": 11353,
-          "sha256": "c2de7c8fb7a07d629abbc4e1a25d104509b5c26e4d052048b78df10454e662be"
+          "size": 10773,
+          "sha256": "1ab7386388937affd75901ca88db6aa7a5533aa7485a205ee45f10476e3a7026"
         }
       ],
-      "size": 11353
+      "size": 10773
     },
     {
       "id": "cn-top10-166711",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“用于移动通信设备的图形用户界面（分享）”的外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“用于移动通信设备的图形用户界面（分享）”的外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/6/11/art_2648_166711.html",
       "pages": 1,
       "method": "html",
@@ -3196,50 +2822,16 @@
       "parts": [
         {
           "file": "cn-top10-166711.js",
-          "size": 11314,
-          "sha256": "6af2df42bf3fdb23258f1e36a58535496bbbb5f6014281aca3d7ea4efcfc2970"
+          "size": 10629,
+          "sha256": "1630f448c3e17ed70c6354dd830314b1cafbbc7965e2bb394f64b222629259dc"
         }
       ],
-      "size": 11314
-    },
-    {
-      "id": "cn-top10-166710",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“餐馆服务系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/6/3/art_2648_166710.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166710.js",
-          "size": 11627,
-          "sha256": "ac14654373839eb5203be67b737a5717c0125fae6c0ac0ccad9baab08d2d9048"
-        }
-      ],
-      "size": 11627
-    },
-    {
-      "id": "cn-top10-166709",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“用于治疗糖尿病的二肽基肽酶抑制剂”系列发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/5/28/art_2648_166709.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166709.js",
-          "size": 12328,
-          "sha256": "a41099e03b37734cf04a36a121051741f31c4281c86c6d601bba9dfc1ca00c5e"
-        }
-      ],
-      "size": 12328
+      "size": 10629
     },
     {
       "id": "cn-top10-166708",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析化合物“舒尼替尼”专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析化合物“舒尼替尼”专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/5/22/art_2648_166708.html",
       "pages": 1,
       "method": "html",
@@ -3247,169 +2839,16 @@
       "parts": [
         {
           "file": "cn-top10-166708.js",
-          "size": 11795,
-          "sha256": "2107d374c64144746b00873a039b834eeccfef7c86e61fff1c1c651f7566f9be"
+          "size": 11216,
+          "sha256": "8e76208cd00d350df5aa20b660be70ca571c24d08c0d67be3c6545921f475e8e"
         }
       ],
-      "size": 11795
-    },
-    {
-      "id": "cn-top10-166707",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“发光装置及显示装置”发明专利无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/5/18/art_2648_166707.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166707.js",
-          "size": 10933,
-          "sha256": "749415db4e0fa8350fcbebcd3f0a2da676c2b239655682dab2abaf54cdb8717b"
-        }
-      ],
-      "size": 10933
-    },
-    {
-      "id": "cn-top10-166706",
-      "title": "<!--<$[标题]>begin-->【十大案件】“发光装置及显示装置”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166706.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166706.js",
-          "size": 2456,
-          "sha256": "20e6e96561b79e04afba02a55ae670618cca386cc5fc56164b4a1f070de00310"
-        }
-      ],
-      "size": 2456
-    },
-    {
-      "id": "cn-top10-166705",
-      "title": "<!--<$[标题]>begin-->【十大案件】“吡咯取代的2-二氢吲哚酮蛋白激酶抑制剂”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166705.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166705.js",
-          "size": 2544,
-          "sha256": "27a822cec00d22801238b818d1381fd198bea6bc9215c55d62f2b07005030dd7"
-        }
-      ],
-      "size": 2544
-    },
-    {
-      "id": "cn-top10-166704",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于传送上行链路信号的方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166704.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166704.js",
-          "size": 2550,
-          "sha256": "29b74bec21ad66fd39d5697069d15a911c61def18e57a07525924dfd665523a0"
-        }
-      ],
-      "size": 2550
-    },
-    {
-      "id": "cn-top10-166703",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于治疗糖尿病的二肽基肽酶抑制剂”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166703.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166703.js",
-          "size": 2506,
-          "sha256": "b88828e4f93af3f45e9981ea67ba186f6a8cca6f91ffaeaad64739d43282699a"
-        }
-      ],
-      "size": 2506
-    },
-    {
-      "id": "cn-top10-166702",
-      "title": "<!--<$[标题]>begin-->【十大案件】“餐馆服务系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166702.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166702.js",
-          "size": 2367,
-          "sha256": "2d373852c310da82768dd476bbc5c408d9c7f3740821d11f9546491c338d219a"
-        }
-      ],
-      "size": 2367
-    },
-    {
-      "id": "cn-top10-166701",
-      "title": "<!--<$[标题]>begin-->【十大案件】“用于移动通信设备的图形用户界面（分享）”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166701.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166701.js",
-          "size": 2340,
-          "sha256": "1f6bf13511a1f59a486ca23b0b98af4e4361550e528ab8432ecf5cf8bdb62b7e"
-        }
-      ],
-      "size": 2340
-    },
-    {
-      "id": "cn-top10-166700",
-      "title": "<!--<$[标题]>begin-->【十大案件】“多旋翼无人飞行器”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166700.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166700.js",
-          "size": 2515,
-          "sha256": "9aea9a89f81fe79cc598f1393aeeaddb6007a0afc1bb41d8936cc61941b1cf33"
-        }
-      ],
-      "size": 2515
-    },
-    {
-      "id": "cn-top10-166699",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种旋流干煤粉气化炉”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166699.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166699.js",
-          "size": 2391,
-          "sha256": "bbcebf0f51ba631a9e7851e0d4ec3558a8b81a08f623fcbb629c3769cd6d6d90"
-        }
-      ],
-      "size": 2391
+      "size": 11216
     },
     {
       "id": "cn-top10-166698",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种产生按压声音的键盘开关”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种产生按压声音的键盘开关”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166698.html",
       "pages": 1,
       "method": "html",
@@ -3417,16 +2856,16 @@
       "parts": [
         {
           "file": "cn-top10-166698.js",
-          "size": 2481,
-          "sha256": "44165d1a2e120691dfc5c43fc91d13ef11547062a01fcce0cb20652d74c67126"
+          "size": 1838,
+          "sha256": "7b9012a0f7a64fb6cafd0ea78fb469d8066e16c480b116ebb732d5b6f40301a3"
         }
       ],
-      "size": 2481
+      "size": 1838
     },
     {
       "id": "cn-top10-166697",
-      "title": "<!--<$[标题]>begin-->【十大案件】“一种改善接触孔插塞氧化物凹陷的工艺方法”发明专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】“一种改善接触孔插塞氧化物凹陷的工艺方法”发明专利申请复审请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166697.html",
       "pages": 1,
       "method": "html",
@@ -3434,33 +2873,16 @@
       "parts": [
         {
           "file": "cn-top10-166697.js",
-          "size": 2534,
-          "sha256": "f21a5b7414690d04300643fb4c87583839f13416d76faef3d15a86b3bc7712cd"
+          "size": 1873,
+          "sha256": "bfcfb1ddcbb163409568aa2552eaf1eb3d59b9853bb5b3ccbea9b6729b71b0ad"
         }
       ],
-      "size": 2534
-    },
-    {
-      "id": "cn-top10-166696",
-      "title": "<!--<$[标题]>begin-->2019年度专利复审无效十大案件发布<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2020/4/26/art_2648_166696.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166696.js",
-          "size": 5803,
-          "sha256": "fa2546d800c0ffeccee83dcf63cae0dd5a19a9d806409daf89739c0dfaedb49a"
-        }
-      ],
-      "size": 5803
+      "size": 1873
     },
     {
       "id": "cn-top10-166695",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“艾灸杯”实用新型专利申请复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“艾灸杯”实用新型专利申请复审请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/7/4/art_2648_166695.html",
       "pages": 1,
       "method": "html",
@@ -3468,16 +2890,16 @@
       "parts": [
         {
           "file": "cn-top10-166695.js",
-          "size": 8564,
-          "sha256": "19504df3b52ed1921f54b60accfe3598f32d373dbbb4d7740a8e70cf9a48dbc3"
+          "size": 7983,
+          "sha256": "570896564517fad7f4a9d38c1b3be89bdf0d153fef1e201333b4f557ed5f6d49"
         }
       ],
-      "size": 8564
+      "size": 7983
     },
     {
       "id": "cn-top10-166694",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“具有改变性质的葡糖淀粉酶变体”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“具有改变性质的葡糖淀粉酶变体”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/7/2/art_2648_166694.html",
       "pages": 1,
       "method": "html",
@@ -3485,16 +2907,16 @@
       "parts": [
         {
           "file": "cn-top10-166694.js",
-          "size": 10681,
-          "sha256": "bfc8ead539ee25c01681ced5cb82e1d7b5da70b0fede477119fea64f0b976e90"
+          "size": 10044,
+          "sha256": "1b450929fca80e5de73769642245350a0d13a18e181dedcb5898ce4931c77d42"
         }
       ],
-      "size": 10681
+      "size": 10044
     },
     {
       "id": "cn-top10-166693",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“电动独轮自行车”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“电动独轮自行车”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/6/27/art_2648_166693.html",
       "pages": 1,
       "method": "html",
@@ -3502,16 +2924,16 @@
       "parts": [
         {
           "file": "cn-top10-166693.js",
-          "size": 10468,
-          "sha256": "12c14e3c679c68de83d9c508d23e7fc01e37bb3ef4678c9acd036e017d8554fc"
+          "size": 9877,
+          "sha256": "574cb1f5acbaf53f823bd4eb8a294dfdc160e22f2a8f0f1d9ccdcf531bae430b"
         }
       ],
-      "size": 10468
+      "size": 9877
     },
     {
       "id": "cn-top10-166692",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“化学气相沉积装置”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“化学气相沉积装置”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/6/21/art_2648_166692.html",
       "pages": 1,
       "method": "html",
@@ -3519,16 +2941,16 @@
       "parts": [
         {
           "file": "cn-top10-166692.js",
-          "size": 10568,
-          "sha256": "8c1ea70d1585e1c918d1bc728bc01a5f4b274b93ed958577c7c7add3b3eaa9f9"
+          "size": 9955,
+          "sha256": "3f9ef01824f75892c394965d0f3e7657a0d683d6121f979a4b89a56aaaa424a4"
         }
       ],
-      "size": 10568
+      "size": 9955
     },
     {
       "id": "cn-top10-166691",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“滴眼液”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“滴眼液”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/6/12/art_2648_166691.html",
       "pages": 1,
       "method": "html",
@@ -3536,16 +2958,16 @@
       "parts": [
         {
           "file": "cn-top10-166691.js",
-          "size": 10185,
-          "sha256": "5a297c17fea72072d22301e3961dd95be24f9cb5b90bfc874491ccb326a6ebd0"
+          "size": 9616,
+          "sha256": "1c97939bbcc2f74f0da09615629afda5c6900c314128c829d498544ab7c0caab"
         }
       ],
-      "size": 10185
+      "size": 9616
     },
     {
       "id": "cn-top10-166690",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“充电器租售机”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“充电器租售机”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/6/6/art_2648_166690.html",
       "pages": 1,
       "method": "html",
@@ -3553,16 +2975,16 @@
       "parts": [
         {
           "file": "cn-top10-166690.js",
-          "size": 11226,
-          "sha256": "74bd29f8fcb2b9d673060426c7b8b7ec4e93864912146f444db6cf6d38511430"
+          "size": 10626,
+          "sha256": "3a405a114e65abea6cc03d0ca39835e9ed8cb4ffa5cbead90a866584967c736c"
         }
       ],
-      "size": 11226
+      "size": 10626
     },
     {
       "id": "cn-top10-166689",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“带图形用户界面的电脑”外观设计专利无效宣告请求系列案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“带图形用户界面的电脑”外观设计专利无效宣告请求系列案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/5/29/art_2648_166689.html",
       "pages": 1,
       "method": "html",
@@ -3570,16 +2992,16 @@
       "parts": [
         {
           "file": "cn-top10-166689.js",
-          "size": 11314,
-          "sha256": "81ed8cefa2ceb02cefb3b5e0c5407d825ad94836ee57c8e7ffe0311d03ae14ee"
+          "size": 10688,
+          "sha256": "d4194a0b6d083b6a7ad16776ab2a6cb0b1beb8a966ec863ce0f2e8b81bbd25c5"
         }
       ],
-      "size": 11314
+      "size": 10688
     },
     {
       "id": "cn-top10-166688",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“作为抗病毒化合物的缩合的咪唑基咪唑”发明专利无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“作为抗病毒化合物的缩合的咪唑基咪唑”发明专利无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/5/22/art_2648_166688.html",
       "pages": 1,
       "method": "html",
@@ -3587,16 +3009,16 @@
       "parts": [
         {
           "file": "cn-top10-166688.js",
-          "size": 12247,
-          "sha256": "508cf8612ad0aaed9d8e4261e6f3074b55954e1236f5ea42b62fbe4c09cec333"
+          "size": 11608,
+          "sha256": "1fb1f0723132790975739801e004016387789b9ee980778aed449e7941800356"
         }
       ],
-      "size": 12247
+      "size": 11608
     },
     {
       "id": "cn-top10-166687",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种一体式自拍装置”实用新型专利无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种一体式自拍装置”实用新型专利无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/5/16/art_2648_166687.html",
       "pages": 1,
       "method": "html",
@@ -3604,16 +3026,16 @@
       "parts": [
         {
           "file": "cn-top10-166687.js",
-          "size": 9188,
-          "sha256": "36760a201406efbcf9ec8c3bd19bb33ed4a1bdf9a2f0a7543b918a6137870501"
+          "size": 8573,
+          "sha256": "7c6dc6c504b580ff40df53c1733bec908ab70fa8e4339d00d631ef915cd2f401"
         }
       ],
-      "size": 9188
+      "size": 8573
     },
     {
       "id": "cn-top10-166686",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析高通和苹果系列发明专利无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析高通和苹果系列发明专利无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2019/5/9/art_2648_166686.html",
       "pages": 1,
       "method": "html",
@@ -3621,16 +3043,16 @@
       "parts": [
         {
           "file": "cn-top10-166686.js",
-          "size": 11023,
-          "sha256": "92ff13230bc1dae3009b4a766a909e83a80e0410c80592fb56a1cfd5f737454b"
+          "size": 10458,
+          "sha256": "585415ec8cf58db31014d4bd855e099345866224fc889ecd6555f9c86c278012"
         }
       ],
-      "size": 11023
+      "size": 10458
     },
     {
       "id": "cn-top10-166674",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析含中药成分的面膜系列复审请求案　技术效果的确认对创造性评判的影响<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析含中药成分的面膜系列复审请求案 技术效果的确认对创造性评判的影响",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/7/12/art_2648_166674.html",
       "pages": 1,
       "method": "html",
@@ -3638,16 +3060,16 @@
       "parts": [
         {
           "file": "cn-top10-166674.js",
-          "size": 9579,
-          "sha256": "e28b74374a8b531618220f1f1e3f0c280509a67848366643470ddcf030ea07d3"
+          "size": 8916,
+          "sha256": "529d567de2e56003332833856885949a904d7a7b03dbd01728fc4aece404ecc2"
         }
       ],
-      "size": 9579
+      "size": 8916
     },
     {
       "id": "cn-top10-166673",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种背光模组及液晶显示器件”发明专利申请复审请求案 以最接近现有技术为起点 综合判断发明是否显而易见<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种背光模组及液晶显示器件”发明专利申请复审请求案 以最接近现有技术为起点 综合判断发明是否显而易见",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/7/4/art_2648_166673.html",
       "pages": 1,
       "method": "html",
@@ -3655,16 +3077,16 @@
       "parts": [
         {
           "file": "cn-top10-166673.js",
-          "size": 9189,
-          "sha256": "adb592b808aef8dbfbe16d3b2a4177567175d45bb6f350581b3f72da0a747304"
+          "size": 8418,
+          "sha256": "4aa1ca9c479fed3249d41b684dba5f584ee1e4d979bd1ed169e253c7b714a6cf"
         }
       ],
-      "size": 9189
+      "size": 8418
     },
     {
       "id": "cn-top10-166672",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“带图形用户界面的手机”外观设计专利无效案 如何确定GUI专利的保护范围？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“带图形用户界面的手机”外观设计专利无效案 如何确定GUI专利的保护范围？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/6/28/art_2648_166672.html",
       "pages": 1,
       "method": "html",
@@ -3672,16 +3094,16 @@
       "parts": [
         {
           "file": "cn-top10-166672.js",
-          "size": 10523,
-          "sha256": "e72ff45ce8781408a15ba76c998d1cca4d4615054ec41d5215989dcc925f371e"
+          "size": 9847,
+          "sha256": "37ccc2476814e5d43529bf8b1b91c177baa8361a31b9bb7267b71870fdfdd7b3"
         }
       ],
-      "size": 10523
+      "size": 9847
     },
     {
       "id": "cn-top10-166671",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种物理认证方法及一种电子装置”发明专利无效案 权利要求保护范围的理解对创造性判断的影响<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种物理认证方法及一种电子装置”发明专利无效案 权利要求保护范围的理解对创造性判断的影响",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/6/22/art_2648_166671.html",
       "pages": 1,
       "method": "html",
@@ -3689,16 +3111,16 @@
       "parts": [
         {
           "file": "cn-top10-166671.js",
-          "size": 9842,
-          "sha256": "a68f0e4a6678ba209471e9d442d10ad1bc2adc5c4188c5e1a21a2ded344c9a64"
+          "size": 9101,
+          "sha256": "57816e238a010d55e98589a6383b57d646c2796e0845b13261f00c154902380f"
         }
       ],
-      "size": 9842
+      "size": 9101
     },
     {
       "id": "cn-top10-166670",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“具有全局电子快门控制的条形码读取装置”发明专利无效案　创造性判断应回归技术本质<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“具有全局电子快门控制的条形码读取装置”发明专利无效案 创造性判断应回归技术本质",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/6/14/art_2648_166670.html",
       "pages": 1,
       "method": "html",
@@ -3706,16 +3128,16 @@
       "parts": [
         {
           "file": "cn-top10-166670.js",
-          "size": 10206,
-          "sha256": "ce02bb8e2889e0212c1c90016ce7af7f95552e224edf07b7dba0d32e1eea39ac"
+          "size": 9499,
+          "sha256": "6e4ae071d9224fd499ca8a5b58411bafdcc1f7b91855f4c8876468ca5e0de6e3"
         }
       ],
-      "size": 10206
+      "size": 9499
     },
     {
       "id": "cn-top10-166669",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“烟酰胺类衍生物的甲磺酸盐A晶型及其制备方法和应用”发明专利无效案　现有技术的构成要件探析<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“烟酰胺类衍生物的甲磺酸盐A晶型及其制备方法和应用”发明专利无效案 现有技术的构成要件探析",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/6/8/art_2648_166669.html",
       "pages": 1,
       "method": "html",
@@ -3723,16 +3145,16 @@
       "parts": [
         {
           "file": "cn-top10-166669.js",
-          "size": 11386,
-          "sha256": "895aedc7ff2231972ee72cd4e2b530507564490f4b67ed4e437b84f3c73341c4"
+          "size": 10655,
+          "sha256": "77489f98512c6731bfb16f041df83017ca53c00ae57899da09f32ac4b560f61a"
         }
       ],
-      "size": 11386
+      "size": 10655
     },
     {
       "id": "cn-top10-166668",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“互联网门禁临时用户授权装置和方法”发明专利权无效案　如何审查域外书籍证据的真实性<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“互联网门禁临时用户授权装置和方法”发明专利权无效案 如何审查域外书籍证据的真实性",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/5/25/art_2648_166668.html",
       "pages": 1,
       "method": "html",
@@ -3740,16 +3162,16 @@
       "parts": [
         {
           "file": "cn-top10-166668.js",
-          "size": 11469,
-          "sha256": "2245fc34f5a1e95dced2afec6f578ef42880d6318e59fad50f38820d854181ce"
+          "size": 10756,
+          "sha256": "889c6eb0d5262fb37c4d6c716921b576d1d6a3967894edd07ebfbb696bc42507"
         }
       ],
-      "size": 11469
+      "size": 10756
     },
     {
       "id": "cn-top10-166667",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“含有缬沙坦和NEP抑制剂的药物组合物”发明专利权无效案　申请日后补交实验数据的审查标准<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“含有缬沙坦和NEP抑制剂的药物组合物”发明专利权无效案 申请日后补交实验数据的审查标准",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/5/18/art_2648_166667.html",
       "pages": 1,
       "method": "html",
@@ -3757,16 +3179,16 @@
       "parts": [
         {
           "file": "cn-top10-166667.js",
-          "size": 10137,
-          "sha256": "437db87c02a7ca4c47a2d234f572ddd4c726db00237190a00783518a1f4e4287"
+          "size": 9415,
+          "sha256": "b38076933da2d9a7343e3067cb099c849f2c4d643b1e6cc2e74fb2451550bffd"
         }
       ],
-      "size": 10137
+      "size": 9415
     },
     {
       "id": "cn-top10-166666",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利无效案　公证书缘何未予考虑？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利无效案 公证书缘何未予考虑？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/5/14/art_2648_166666.html",
       "pages": 1,
       "method": "html",
@@ -3774,16 +3196,16 @@
       "parts": [
         {
           "file": "cn-top10-166666.js",
-          "size": 9137,
-          "sha256": "5cffa5f590c4fec54da75053857154d590190f60a46f4900990ebccc2352884e"
+          "size": 8400,
+          "sha256": "15073fd9fe69cf4fb45d2e7bd4bf8287a30269b253fdc3aebad8d24eca337c51"
         }
       ],
-      "size": 9137
+      "size": 8400
     },
     {
       "id": "cn-top10-166665",
-      "title": "<!--<$[标题]>begin-->【十大案件】评析“一种可应用于终端组件显示的处理方法和用户设备”发明专利无效案　如何准确理解权利要求？<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "【十大案件】评析“一种可应用于终端组件显示的处理方法和用户设备”发明专利无效案 如何准确理解权利要求？",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/5/10/art_2648_166665.html",
       "pages": 1,
       "method": "html",
@@ -3791,16 +3213,16 @@
       "parts": [
         {
           "file": "cn-top10-166665.js",
-          "size": 10410,
-          "sha256": "247d1e008b509dd2e570eced05eeed8971392264291a6d2e734ca5986299d5c7"
+          "size": 9686,
+          "sha256": "359fea5a83fee10815f87f70b4e2f382e0d8ce4bd5a6ded26208017a46881703"
         }
       ],
-      "size": 10410
+      "size": 9686
     },
     {
       "id": "cn-top10-166664",
-      "title": "<!--<$[标题]>begin-->创造性判断回归技术本质<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "创造性判断回归技术本质",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166664.html",
       "pages": 1,
       "method": "html",
@@ -3808,16 +3230,16 @@
       "parts": [
         {
           "file": "cn-top10-166664.js",
-          "size": 1743,
-          "sha256": "b4fd62136aff78e9baac6e1c14d5b8633406727702adce2dc01c158f3ca421c9"
+          "size": 1260,
+          "sha256": "fadc232fb655be9d81ab6b8abb653a8069782769cd931a3d58881c131b9bcab6"
         }
       ],
-      "size": 1743
+      "size": 1260
     },
     {
       "id": "cn-top10-166663",
-      "title": "<!--<$[标题]>begin-->无效程序中证据认定的相关问题<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "无效程序中证据认定的相关问题",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166663.html",
       "pages": 1,
       "method": "html",
@@ -3825,33 +3247,16 @@
       "parts": [
         {
           "file": "cn-top10-166663.js",
-          "size": 1758,
-          "sha256": "04b4ff2dc655fa4570ecaf7b188f4a9bfa9ace3f0a78bedfce669332484444c8"
+          "size": 1257,
+          "sha256": "e21c2963b29ffe5a68343e017593cfc0443a53dbd6228571f9da821de26e8e8f"
         }
       ],
-      "size": 1758
-    },
-    {
-      "id": "cn-top10-166662",
-      "title": "<!--<$[标题]>begin-->无效程序中域外证据真实性的审查标准<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166662.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166662.js",
-          "size": 1646,
-          "sha256": "9fd2d5bf36756c0b3cdb369f38abb46965592941ea444fcbe561b3846327f0d6"
-        }
-      ],
-      "size": 1646
+      "size": 1257
     },
     {
       "id": "cn-top10-166661",
-      "title": "<!--<$[标题]>begin-->“烟酰胺类衍生物的甲磺酸盐A晶型及其制备方法和应用”<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "“烟酰胺类衍生物的甲磺酸盐A晶型及其制备方法和应用”",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166661.html",
       "pages": 1,
       "method": "html",
@@ -3859,16 +3264,16 @@
       "parts": [
         {
           "file": "cn-top10-166661.js",
-          "size": 1775,
-          "sha256": "57130ff30b429eb486130d27371088be7157cb508ff4e1dcf5bc3a089923886a"
+          "size": 1205,
+          "sha256": "31bda65a00c9f67163d3940e0c01c0dd550dbec58212a7edf6a3b6ea9d357de8"
         }
       ],
-      "size": 1775
+      "size": 1205
     },
     {
       "id": "cn-top10-166660",
-      "title": "<!--<$[标题]>begin-->含有缬沙坦和NEP抑制剂的药物组合物<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "含有缬沙坦和NEP抑制剂的药物组合物",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166660.html",
       "pages": 1,
       "method": "html",
@@ -3876,33 +3281,16 @@
       "parts": [
         {
           "file": "cn-top10-166660.js",
-          "size": 1756,
-          "sha256": "67d6b536a73be28fe77f00af328350f12bfb8b60343ca6da87ac0e63970ede98"
+          "size": 1242,
+          "sha256": "f5d834ebeb2dd87318a4b2aba68a0ba08f37f5b39aec7c4a35e5ccd44bf038ae"
         }
       ],
-      "size": 1756
-    },
-    {
-      "id": "cn-top10-166659",
-      "title": "<!--<$[标题]>begin-->权利要求理解和互联网证据认定<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166659.html",
-      "pages": 1,
-      "method": "html",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-166659.js",
-          "size": 1992,
-          "sha256": "53f9410a1016ec3a7bf51500e79ddced9e614a9bd4eb605b2fa4b342d7db65a8"
-        }
-      ],
-      "size": 1992
+      "size": 1242
     },
     {
       "id": "cn-top10-166658",
-      "title": "<!--<$[标题]>begin-->一种物理认证方法及一种电子装置<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "一种物理认证方法及一种电子装置",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166658.html",
       "pages": 1,
       "method": "html",
@@ -3910,16 +3298,16 @@
       "parts": [
         {
           "file": "cn-top10-166658.js",
-          "size": 1615,
-          "sha256": "05973d5dc9050886aed67715b690b68f5c5e145407d35570ad4454bfd3b931e6"
+          "size": 1107,
+          "sha256": "6274318d605d3e2e80be304b51c3df718ba5fbc30c07000392ad51c2cf5f599a"
         }
       ],
-      "size": 1615
+      "size": 1107
     },
     {
       "id": "cn-top10-166657",
-      "title": "<!--<$[标题]>begin-->带图形用户界面的手机<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "带图形用户界面的手机",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166657.html",
       "pages": 1,
       "method": "html",
@@ -3927,16 +3315,16 @@
       "parts": [
         {
           "file": "cn-top10-166657.js",
-          "size": 1762,
-          "sha256": "a376a7855286365e3b6647a6fc1b3d656540f990d474f0f5c06f5351c5ab4f59"
+          "size": 1285,
+          "sha256": "5c384ad03a10210e47a7aaf5bb3831ca4daba00bdb104467e37b00411d265f12"
         }
       ],
-      "size": 1762
+      "size": 1285
     },
     {
       "id": "cn-top10-166656",
-      "title": "<!--<$[标题]>begin-->一种背光模组及液晶显示器件<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "一种背光模组及液晶显示器件",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166656.html",
       "pages": 1,
       "method": "html",
@@ -3944,16 +3332,16 @@
       "parts": [
         {
           "file": "cn-top10-166656.js",
-          "size": 1619,
-          "sha256": "fbac051c9cead2ae626b33b6c27bb46b0462fcfbf7c62863a94bef43cdfe040e"
+          "size": 1121,
+          "sha256": "4dc72263ff7aaec0c9f4501c22e319e2e9f4011b9dd6eca7e4b126feeb3f81cf"
         }
       ],
-      "size": 1619
+      "size": 1121
     },
     {
       "id": "cn-top10-166655",
-      "title": "<!--<$[标题]>begin-->一种白芨营养面贴膜用乳液、面贴膜及其制备方法<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "一种白芨营养面贴膜用乳液、面贴膜及其制备方法",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166655.html",
       "pages": 1,
       "method": "html",
@@ -3961,16 +3349,16 @@
       "parts": [
         {
           "file": "cn-top10-166655.js",
-          "size": 1806,
-          "sha256": "a0b5b9cdd164e0eb75ff0d68033e9e4cce27c9b7fc48a2b102da3e00051af26b"
+          "size": 1254,
+          "sha256": "b9f9d5899df171497e7537ff8866004ba64949cf2ad7641af18c2c7081d37aa0"
         }
       ],
-      "size": 1806
+      "size": 1254
     },
     {
       "id": "cn-top10-166653",
-      "title": "<!--<$[标题]>begin-->评析“越野车（陆风E32车型）”及“机动车辆”外观设计专利权无效宣告请求案——外观设计专利的审查判断主体认知水平与判断原则<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "评析“越野车（陆风E32车型）”及“机动车辆”外观设计专利权无效宣告请求案——外观设计专利的审查判断主体认知水平与判断原则",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/1/29/art_2648_166653.html",
       "pages": 1,
       "method": "html",
@@ -3978,16 +3366,16 @@
       "parts": [
         {
           "file": "cn-top10-166653.js",
-          "size": 11591,
-          "sha256": "10e7e05d3cd27b98576e75e325ed605514841daa28a4f96d536378a07c1219ca"
+          "size": 10778,
+          "sha256": "cc3eea101879075dd42a8089953a4861a3d7aa46d92380422c59563ce7c24e61"
         }
       ],
-      "size": 11591
+      "size": 10778
     },
     {
       "id": "cn-top10-166652",
-      "title": "<!--<$[标题]>begin-->评析“新型摄像导轨”实用新型专利权无效宣告请求案——创造性判断中对专业技术术语的考量<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "评析“新型摄像导轨”实用新型专利权无效宣告请求案——创造性判断中对专业技术术语的考量",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2018/1/8/art_2648_166652.html",
       "pages": 1,
       "method": "html",
@@ -3995,16 +3383,16 @@
       "parts": [
         {
           "file": "cn-top10-166652.js",
-          "size": 10614,
-          "sha256": "0272675107a5ca3e367b0b4038cee252cc61b1e4c31e22847c68492fc4ebfdf9"
+          "size": 9898,
+          "sha256": "3d61e15daed9ce31f9cdc4e526833792ec8d55704d9d69db510937c0b1627f71"
         }
       ],
-      "size": 10614
+      "size": 9898
     },
     {
       "id": "cn-top10-166651",
-      "title": "<!--<$[标题]>begin-->准确把握发明构思，确定发明实际解决的技术问题——评析“通过在解锁图像上执行姿态来解锁设备”发明专利申请复审案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "准确把握发明构思，确定发明实际解决的技术问题——评析“通过在解锁图像上执行姿态来解锁设备”发明专利申请复审案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/12/26/art_2648_166651.html",
       "pages": 1,
       "method": "html",
@@ -4012,16 +3400,16 @@
       "parts": [
         {
           "file": "cn-top10-166651.js",
-          "size": 11120,
-          "sha256": "63b57f878c5076db1f636de815e427aaeff099009187796b0e517f03e175fc2c"
+          "size": 10331,
+          "sha256": "ddf7085d0cddde9fba1dad142b342496b5f469e78e009b4c1941927d374b452b"
         }
       ],
-      "size": 11120
+      "size": 10331
     },
     {
       "id": "cn-top10-166650",
-      "title": "<!--<$[标题]>begin-->发明构思对于界定权利要求保护范围的影响——评析“缝纫机”发明专利无效案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "发明构思对于界定权利要求保护范围的影响——评析“缝纫机”发明专利无效案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/12/13/art_2648_166650.html",
       "pages": 1,
       "method": "html",
@@ -4029,16 +3417,16 @@
       "parts": [
         {
           "file": "cn-top10-166650.js",
-          "size": 10057,
-          "sha256": "635e3a8532a98c54f10b4a646b338c44daef66d31458ec582272a3f0a5e9bece"
+          "size": 9385,
+          "sha256": "37e126f433fb0b38ad30853c52d30a9c02617068001991698878ba33330898c4"
         }
       ],
-      "size": 10057
+      "size": 9385
     },
     {
       "id": "cn-top10-166648",
-      "title": "<!--<$[标题]>begin-->创造性评价中补充实验证据的审查<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "创造性评价中补充实验证据的审查",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/12/7/art_2648_166648.html",
       "pages": 1,
       "method": "html",
@@ -4046,16 +3434,16 @@
       "parts": [
         {
           "file": "cn-top10-166648.js",
-          "size": 10359,
-          "sha256": "303d221f749abc120ba5a654b735e683e7d7974e3632f5b5af6603d2ca8c4778"
+          "size": 9810,
+          "sha256": "2b7eeaf7e295fdc1b4b614c7714775863aedb9b93e83e308d37849ec0385478a"
         }
       ],
-      "size": 10359
+      "size": 9810
     },
     {
       "id": "cn-top10-166647",
-      "title": "<!--<$[标题]>begin-->创造性评价中对是否存在反向教导的客观认定<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "创造性评价中对是否存在反向教导的客观认定",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/12/4/art_2648_166647.html",
       "pages": 1,
       "method": "html",
@@ -4063,16 +3451,16 @@
       "parts": [
         {
           "file": "cn-top10-166647.js",
-          "size": 9664,
-          "sha256": "fe9514071f8fe649ed7e720a93dee1e9de4e73dbb41e8aa9b19ae98c9de6c86b"
+          "size": 9084,
+          "sha256": "6ebd0dc11adee6e91d2e5419d9c02a354914055190361613109a41ed4a50bf06"
         }
       ],
-      "size": 9664
+      "size": 9084
     },
     {
       "id": "cn-top10-166646",
-      "title": "<!--<$[标题]>begin-->对来自于互联网出版平台的证据认定<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "对来自于互联网出版平台的证据认定",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/11/30/art_2648_166646.html",
       "pages": 1,
       "method": "html",
@@ -4080,16 +3468,16 @@
       "parts": [
         {
           "file": "cn-top10-166646.js",
-          "size": 10498,
-          "sha256": "88cc6922e48d0b05bb5030703b92211166b35feba3a698fab10cffff4b0e86d2"
+          "size": 9951,
+          "sha256": "80757fa565df24cc66b1ec874c2c295aeb03a95e8f04896ca0d48730784a9788"
         }
       ],
-      "size": 10498
+      "size": 9951
     },
     {
       "id": "cn-top10-166645",
-      "title": "<!--<$[标题]>begin-->如何认定网络证据的真实性和公开日期<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "如何认定网络证据的真实性和公开日期",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/11/30/art_2648_166645.html",
       "pages": 1,
       "method": "html",
@@ -4097,16 +3485,16 @@
       "parts": [
         {
           "file": "cn-top10-166645.js",
-          "size": 11251,
-          "sha256": "82aed553477202f1edec83fd764d027f3b514c799f17a7607f2f1d937e0106e6"
+          "size": 10687,
+          "sha256": "7bed800d88d037aefd83b9e6fa3d920df95885cfa83172fe793eb1121dc8128f"
         }
       ],
-      "size": 11251
+      "size": 10687
     },
     {
       "id": "cn-top10-166643",
-      "title": "<!--<$[标题]>begin-->10、“通过在解锁图像上执行姿态来解锁设备”复审请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "10、“通过在解锁图像上执行姿态来解锁设备”复审请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166643.html",
       "pages": 1,
       "method": "html",
@@ -4114,16 +3502,16 @@
       "parts": [
         {
           "file": "cn-top10-166643.js",
-          "size": 2828,
-          "sha256": "3f693313b8dedbf57c3a65b7dce34dc4c6dcb02d7474e47ffc2360111e2ad1ef"
+          "size": 2257,
+          "sha256": "d87207cb4baf90872665d4f9e7e1b97b2f46b429bab12b8636aced04243638c8"
         }
       ],
-      "size": 2828
+      "size": 2257
     },
     {
       "id": "cn-top10-166642",
-      "title": "<!--<$[标题]>begin-->9、“越野车（陆风E32车型）”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "9、“越野车（陆风E32车型）”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166642.html",
       "pages": 1,
       "method": "html",
@@ -4131,16 +3519,16 @@
       "parts": [
         {
           "file": "cn-top10-166642.js",
-          "size": 3361,
-          "sha256": "172a5859a202d3d29bbbbd976d953cc051897d9d947020d88c3d88cbba63907a"
+          "size": 2783,
+          "sha256": "8f257783ab06f66fd109bbca677ea4de135cbcca26ac8c341aef9d8683ed3a65"
         }
       ],
-      "size": 3361
+      "size": 2783
     },
     {
       "id": "cn-top10-166641",
-      "title": "<!--<$[标题]>begin-->8、“新型摄像导轨”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "8、“新型摄像导轨”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166641.html",
       "pages": 1,
       "method": "html",
@@ -4148,16 +3536,16 @@
       "parts": [
         {
           "file": "cn-top10-166641.js",
-          "size": 2456,
-          "sha256": "79d0718052359c025303f9915d3c33e382e9649421cba5f68cc26c0ee4ad2f4e"
+          "size": 1901,
+          "sha256": "a18d63d8967911f8f6891e8c73c5ec4dbe220794b451e3138038ececcd33940e"
         }
       ],
-      "size": 2456
+      "size": 1901
     },
     {
       "id": "cn-top10-166640",
-      "title": "<!--<$[标题]>begin-->7、“载体装置”实用新型专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "7、“载体装置”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166640.html",
       "pages": 1,
       "method": "html",
@@ -4165,16 +3553,16 @@
       "parts": [
         {
           "file": "cn-top10-166640.js",
-          "size": 2723,
-          "sha256": "369d43f16ffaedd39e07d75d3a61c7c99ff733398fff877d1f8931a8d2538d84"
+          "size": 2180,
+          "sha256": "c266aaf0a91dd6fd18fa5cbdad387ed1fa80d0af735e1703dd8b6fbff1445431"
         }
       ],
-      "size": 2723
+      "size": 2180
     },
     {
       "id": "cn-top10-166639",
-      "title": "<!--<$[标题]>begin-->6、“固体药物剂型”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "6、“固体药物剂型”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166639.html",
       "pages": 1,
       "method": "html",
@@ -4182,16 +3570,16 @@
       "parts": [
         {
           "file": "cn-top10-166639.js",
-          "size": 2716,
-          "sha256": "c31dd83eb5557d615ca15dc3ef4599ceba3ea66bf4e202489e72492d4f9dcd59"
+          "size": 2173,
+          "sha256": "3109ad20e9a869a3a682abeddc8a7da2ab297c0135f7f943cfe96fc1311055e1"
         }
       ],
-      "size": 2716
+      "size": 2173
     },
     {
       "id": "cn-top10-166638",
-      "title": "<!--<$[标题]>begin-->4、“主轴电机”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "4、“主轴电机”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166638.html",
       "pages": 1,
       "method": "html",
@@ -4199,16 +3587,16 @@
       "parts": [
         {
           "file": "cn-top10-166638.js",
-          "size": 2799,
-          "sha256": "2e4e9f5cde510a031ee4a32fa5f547a6cb3274d13c89b1a89a4f22786d8e9c29"
+          "size": 2268,
+          "sha256": "661a5d4af442a6f81e2dca878d48f32082529d25d1c29aeb258c19fc9852fcb0"
         }
       ],
-      "size": 2799
+      "size": 2268
     },
     {
       "id": "cn-top10-166637",
-      "title": "<!--<$[标题]>begin-->3、“一种向应用程序输入艺术字/图形的方法及系统”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "3、“一种向应用程序输入艺术字/图形的方法及系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166637.html",
       "pages": 1,
       "method": "html",
@@ -4216,16 +3604,16 @@
       "parts": [
         {
           "file": "cn-top10-166637.js",
-          "size": 2979,
-          "sha256": "62595b300c4f65d352d77e0c00fdccf9eb81e60a0789ef08cfc20c46b965f91c"
+          "size": 2350,
+          "sha256": "c254759e6631e75a1d88ec253c4bc1ab8c3b8e26e345c548f60d220cc405a989"
         }
       ],
-      "size": 2979
+      "size": 2350
     },
     {
       "id": "cn-top10-166636",
-      "title": "<!--<$[标题]>begin-->2、“缝纫机”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "2、“缝纫机”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166636.html",
       "pages": 1,
       "method": "html",
@@ -4233,16 +3621,16 @@
       "parts": [
         {
           "file": "cn-top10-166636.js",
-          "size": 2537,
-          "sha256": "66c3604c0913035144bba4155509157a91ccd0b43ac0edd89a746586ed348978"
+          "size": 2011,
+          "sha256": "dff92f8b4ff14380101ced9296fcf32ec796923580c49324a69cf4cf20216d2e"
         }
       ],
-      "size": 2537
+      "size": 2011
     },
     {
       "id": "cn-top10-166635",
-      "title": "<!--<$[标题]>begin-->1、“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "1、“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166635.html",
       "pages": 1,
       "method": "html",
@@ -4250,16 +3638,16 @@
       "parts": [
         {
           "file": "cn-top10-166635.js",
-          "size": 3110,
-          "sha256": "c3dbc618de10461a267d00aa94520dda6899fbb6729d264a729e0bab3731e79b"
+          "size": 2453,
+          "sha256": "d992481de21bdc550b58eb40cc0cbcc9e88b6be29b1ad0b9375cf840872ec3ed"
         }
       ],
-      "size": 3110
+      "size": 2453
     },
     {
       "id": "cn-top10-166634",
-      "title": "<!--<$[标题]>begin-->5、“取代的2-(2,6-二氧哌啶-3-基)-邻苯二甲酰亚胺和-1-氧异二氢吲哚及降低肿瘤坏死因子α的方法”发明专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
+      "title": "5、“取代的2-(2,6-二氧哌啶-3-基)-邻苯二甲酰亚胺和-1-氧异二氢吲哚及降低肿瘤坏死因子α的方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
       "source": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166634.html",
       "pages": 1,
       "method": "html",
@@ -4267,11 +3655,11 @@
       "parts": [
         {
           "file": "cn-top10-166634.js",
-          "size": 2843,
-          "sha256": "4a13d6494a8ffa9a46fb2c40057f6498fe13e333bb64d7fc3f88c55225a16152"
+          "size": 2098,
+          "sha256": "78e58cb7337b711e077778cb0aa72199b693f182db8f447bb151af962cc41711"
         }
       ],
-      "size": 2843
+      "size": 2098
     },
     {
       "id": "cn-patent-law-2020",
@@ -4408,23 +3796,6 @@
         }
       ],
       "size": 55565
-    },
-    {
-      "id": "cn-top10-186115",
-      "title": "<!--<$[标题]>begin-->【十大案件】“汽车”外观设计专利权无效宣告请求案<!--<$[标题]>",
-      "kind": "cn-official",
-      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E2%80%9C%E6%B1%BD%E8%BD%A6%E2%80%9D%E5%A4%96%E8%A7%82%E8%AE%BE%E8%AE%A1%E4%B8%93%E5%88%A9%E6%9D%83%E6%97%A0%E6%95%88%E5%AE%A3%E5%91%8A%E8%AF%B7%E6%B1%82%E6%A1%88.pdf&filename=f0961c0a0155479da64cb110d34f7609.pdf",
-      "pages": 8,
-      "method": "mixed",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "cn-top10-186115.js",
-          "size": 13779,
-          "sha256": "7317416193b0dbde19490a47d149fbe6c2c0b7c02dec3d040430fd6ce83d5ca6"
-        }
-      ],
-      "size": 13779
     },
     {
       "id": "cn-invalidation-581892-cmet-polymorph",
@@ -12009,23 +11380,6 @@
       "size": 11415
     },
     {
-      "id": "epo-g-3-2014",
-      "title": "G 3/14",
-      "kind": "epo-gr",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ep1.pdf",
-      "pages": 96,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "epo-g-3-2014.js",
-          "size": 153694,
-          "sha256": "527ba4130676647c116203d7bd950fd151eaeacc299a62ebf642198a9c1892af"
-        }
-      ],
-      "size": 153694
-    },
-    {
       "id": "epo-g-1-2015",
       "title": "G 1/15",
       "kind": "epo-gr",
@@ -12196,23 +11550,6 @@
       "size": 55908
     },
     {
-      "id": "epo-g-2-2021",
-      "title": "G 2/21",
-      "kind": "epo-gr",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf",
-      "pages": 75,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "epo-g-2-2021.js",
-          "size": 142237,
-          "sha256": "3e1af14e11cb3fed17a903c1ff85663cdffbf82dd4fb339c4ac03f774c2c6b0c"
-        }
-      ],
-      "size": 142237
-    },
-    {
       "id": "epo-g-1-2022",
       "title": "G 1/22",
       "kind": "epo-gr",
@@ -12245,57 +11582,6 @@
         }
       ],
       "size": 114430
-    },
-    {
-      "id": "epo-g-1-2023",
-      "title": "G 1/23",
-      "kind": "epo-gr",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf",
-      "pages": 55,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "epo-g-1-2023.js",
-          "size": 92653,
-          "sha256": "bc9b1becee6d425f1efecb8925b6c29f36dedccd24c6ad4379faa6572ec21e57"
-        }
-      ],
-      "size": 92653
-    },
-    {
-      "id": "epo-g-1-2024",
-      "title": "G 1/24",
-      "kind": "epo-gr",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ep1.pdf",
-      "pages": 12,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "epo-g-1-2024.js",
-          "size": 15986,
-          "sha256": "14218180b6ff3e923f69fb543ade55fda21f8c732746096bbd4fba251ed01ea2"
-        }
-      ],
-      "size": 15986
-    },
-    {
-      "id": "epo-g-2-2024",
-      "title": "G 2/24",
-      "kind": "epo-gr",
-      "source": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf",
-      "pages": 51,
-      "method": "pdftotext",
-      "ocrPages": [],
-      "parts": [
-        {
-          "file": "epo-g-2-2024.js",
-          "size": 93570,
-          "sha256": "1ace13f1ad37080fcf30d4cb8ae49ccc31a34f9990ab2b25686253b208564ecd"
-        }
-      ],
-      "size": 93570
     },
     {
       "id": "epo-r-2-2008",
@@ -56139,6 +55425,295 @@
         }
       ],
       "size": 28850
+    },
+    {
+      "id": "cn-top10-166715",
+      "title": "【十大案件】评析“一种改善接触孔插塞氧化物凹陷的工艺方法”发明专利申请复审请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/7/17/art_2648_166715.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166715.js",
+          "size": 9124,
+          "sha256": "1f89e2379cebd2eeb03ee2d10aec4ab2c66b2f0d22bf2c8ed8567ee7c93fec42"
+        }
+      ],
+      "size": 9124
+    },
+    {
+      "id": "cn-top10-166714",
+      "title": "【十大案件】评析“一种产生按压声音的键盘开关”无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/7/2/art_2648_166714.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166714.js",
+          "size": 10173,
+          "sha256": "e6f3f6ad63bc1d44ab8fd90673fc767051444917f915ac91414d79f07e10e0b6"
+        }
+      ],
+      "size": 10173
+    },
+    {
+      "id": "cn-top10-166710",
+      "title": "【十大案件】评析“餐馆服务系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/6/3/art_2648_166710.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166710.js",
+          "size": 11038,
+          "sha256": "3902f960d9f68851f802133e9d7ccf7d52a8ad97a5726c0fab831ea3ff4da388"
+        }
+      ],
+      "size": 11038
+    },
+    {
+      "id": "cn-top10-166709",
+      "title": "【十大案件】评析“用于治疗糖尿病的二肽基肽酶抑制剂”系列发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/5/28/art_2648_166709.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166709.js",
+          "size": 11683,
+          "sha256": "9795b4fe8427ca4b8a3b485d28899950c70cfcc343edeb98db0810285533b150"
+        }
+      ],
+      "size": 11683
+    },
+    {
+      "id": "cn-top10-166707",
+      "title": "【十大案件】评析“发光装置及显示装置”发明专利无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/5/18/art_2648_166707.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166707.js",
+          "size": 10332,
+          "sha256": "2b4ddaeaa2f1d56a5692cf9d7fae6838874b2c7d2ec857020a3dea1351b48021"
+        }
+      ],
+      "size": 10332
+    },
+    {
+      "id": "cn-top10-166706",
+      "title": "【十大案件】“发光装置及显示装置”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166706.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166706.js",
+          "size": 1850,
+          "sha256": "26e3d41d21924eba93fe5d80107c2365d17ab89a9201e4cc6239a165d3f60249"
+        }
+      ],
+      "size": 1850
+    },
+    {
+      "id": "cn-top10-166705",
+      "title": "【十大案件】“吡咯取代的2-二氢吲哚酮蛋白激酶抑制剂”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166705.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166705.js",
+          "size": 1885,
+          "sha256": "326b4cf2f44297212c3356afc20a8bc3d82c5036f0925d0719d9f93a3940ab8c"
+        }
+      ],
+      "size": 1885
+    },
+    {
+      "id": "cn-top10-166704",
+      "title": "【十大案件】“用于传送上行链路信号的方法”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166704.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166704.js",
+          "size": 1920,
+          "sha256": "8f62f1cd7c9daf5979069164c702a63151e4d4c513fd05dc2e244a127c8de6cd"
+        }
+      ],
+      "size": 1920
+    },
+    {
+      "id": "cn-top10-166703",
+      "title": "【十大案件】“用于治疗糖尿病的二肽基肽酶抑制剂”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166703.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166703.js",
+          "size": 1858,
+          "sha256": "b5b99a60a8ab63678111e7dcfe0e4f629b89ba23b4a62585e7a2a58bff03afb8"
+        }
+      ],
+      "size": 1858
+    },
+    {
+      "id": "cn-top10-166702",
+      "title": "【十大案件】“餐馆服务系统”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166702.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166702.js",
+          "size": 1779,
+          "sha256": "8f447bb1e6ed1e5942d2180770f08ca24d9205b321393832993e02398c313a74"
+        }
+      ],
+      "size": 1779
+    },
+    {
+      "id": "cn-top10-166701",
+      "title": "【十大案件】“用于移动通信设备的图形用户界面（分享）”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166701.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166701.js",
+          "size": 1662,
+          "sha256": "3c6c52da787318dc7846f298e8bb59a078a9e0457f676b4dd90e640cd8dafe09"
+        }
+      ],
+      "size": 1662
+    },
+    {
+      "id": "cn-top10-166700",
+      "title": "【十大案件】“多旋翼无人飞行器”实用新型专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166700.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166700.js",
+          "size": 1902,
+          "sha256": "490f4773c9cb58fe4f68ac5919f13e3251235b7e02cf405b864d7f52bc18249b"
+        }
+      ],
+      "size": 1902
+    },
+    {
+      "id": "cn-top10-166699",
+      "title": "【十大案件】“一种旋流干煤粉气化炉”发明专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166699.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166699.js",
+          "size": 1779,
+          "sha256": "3d7e080f50abc7c3b1296041b7c2e1afa2c10ec9dc954d6f02f07f166548e0ba"
+        }
+      ],
+      "size": 1779
+    },
+    {
+      "id": "cn-top10-166696",
+      "title": "2019年度专利复审无效十大案件发布",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2020/4/26/art_2648_166696.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166696.js",
+          "size": 5345,
+          "sha256": "8595fc5e7c566f749c2214ca6267a09435f5e6aeff9a06d4cdd3e9efda988ad5"
+        }
+      ],
+      "size": 5345
+    },
+    {
+      "id": "cn-top10-166662",
+      "title": "无效程序中域外证据真实性的审查标准",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166662.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166662.js",
+          "size": 1127,
+          "sha256": "f3cd71a18e7b7946cb46b2c282588cb75785464991a99697942fdcf753d0b4ab"
+        }
+      ],
+      "size": 1127
+    },
+    {
+      "id": "cn-top10-166659",
+      "title": "权利要求理解和互联网证据认定",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166659.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-166659.js",
+          "size": 1492,
+          "sha256": "dfed16c1cfcf512deba320c3ba160acad1bbce165dab9a90a8d0862c9f6b5154"
+        }
+      ],
+      "size": 1492
+    },
+    {
+      "id": "cn-top10-186115",
+      "title": "【十大案件】“汽车”外观设计专利权无效宣告请求案",
+      "kind": "cn-top10",
+      "source": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&showname=%E2%80%9C%E6%B1%BD%E8%BD%A6%E2%80%9D%E5%A4%96%E8%A7%82%E8%AE%BE%E8%AE%A1%E4%B8%93%E5%88%A9%E6%9D%83%E6%97%A0%E6%95%88%E5%AE%A3%E5%91%8A%E8%AF%B7%E6%B1%82%E6%A1%88.pdf&filename=f0961c0a0155479da64cb110d34f7609.pdf",
+      "pages": 1,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-top10-186115.js",
+          "size": 13416,
+          "sha256": "220c2eac9a6286ec0bdca7d7d1281e7e59778f1f2d00770608147c63e2cb173c"
+        }
+      ],
+      "size": 13416
     }
   ]
 }

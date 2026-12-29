@@ -278,11 +278,33 @@ def update_manifest(documents):
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def article_body(raw):
+    start = re.search(r'<meta name="ContentStart"/?>', raw)
+    end = re.search(r'<meta name="ContentEnd"/?>', raw)
+    if start and end and end.start() > start.end():
+        chunk = raw[start.end():end.start()]
+    else:
+        match = re.search(r'<div class="page_detail_content"[^>]*>(.*)</div>\s*</div>\s*</div>', raw, re.S)
+        chunk = match.group(1) if match else raw
+    chunk = re.sub(r"<!--.*?-->", "", chunk, flags=re.S)
+    chunk = re.sub(r"<[^>]+>", "\n", chunk)
+    chunk = html.unescape(chunk)
+    lines = [re.sub(r"\s+", " ", line).strip() for line in chunk.splitlines()]
+    return "\n".join(line for line in lines if line)
+
+
+def clean_title(value):
+    value = re.sub(r"<!--.*?-->", "", value or "", flags=re.S)
+    value = value.replace("begin-->", "").replace("end-->", "")
+    value = re.sub(r"<\$\[[^\]]+\]>", "", value)
+    return html.unescape(re.sub(r"\s+", " ", value)).strip()
+
+
 def fetch_case(url):
     raw = curl(url).decode("utf-8", "ignore")
-    text = plain_text(raw)
-    title_match = re.search(r"begin-->(.*?)end-->", raw)
-    title = html.unescape(title_match.group(1)).strip() if title_match else text[:80]
+    text = article_body(raw) or plain_text(raw)
+    title_match = re.search(r'<meta name="ArticleTitle" content="([^"]+)"', raw)
+    title = clean_title(title_match.group(1)) if title_match else clean_title(text[:80])
     links = pdf_links(url, raw)
     pdf_text = ""
     fulltext_doc = None
@@ -296,7 +318,7 @@ def fetch_case(url):
                 fulltext_doc = write_fulltext(doc_id, title, links[0], pdf_text, pages, method)
         except (subprocess.CalledProcessError, OSError):
             pdf_text = ""
-    if fulltext_doc is None and len(text) > 200:
+    if fulltext_doc is None and len(re.sub(r"\s+", "", text)) >= 80 and ("案情" in text or "决定" in text or len(text) > 400):
         doc_id = "cn-top10-" + re.search(r"art_2648_(\d+)", url).group(1)
         fulltext_doc = write_fulltext(doc_id, title, url, text, 1, "html")
     blob = text + "\n" + pdf_text

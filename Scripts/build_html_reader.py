@@ -26,8 +26,7 @@ DOCS_DIR = ROOT / "Web" / "docs"
 CASE_FILES = (DATA / "cases" / "cn.json", DATA / "cases" / "us.json", DATA / "cases" / "eu.json")
 DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
 INDEX_PATH = ROOT / "Content" / "Originals" / "Index.json"
-PTAB_PATH = ROOT / "Content" / "PTAB Links" / "decisions.json"
-PTAB_PAGE = "Content/PTAB Links/index.html"
+PTAB_PATH = DATA / "catalogs" / "us_ptab_catalog.json"
 SIZE_LIMIT = 8 * 1024 * 1024
 JURISDICTION_LABELS = {
     "CN": "中国",
@@ -152,8 +151,8 @@ def load_documents():
         for url in document["officialUrls"]:
             if "github.com" in url and document["githubUrl"] is None:
                 document["githubUrl"] = url
-    if len(documents) != 34:
-        raise ReaderError(f"Documents.txt 应列出 34 份 PDF，实际为 {len(documents)}")
+    if len(documents) < 20:
+        raise ReaderError(f"Documents.txt 列出的 PDF 过少：{len(documents)}")
     guidance_path = DATA / "catalogs" / "official_guidance.json"
     if guidance_path.is_file():
         guidance = load_json(guidance_path)
@@ -196,24 +195,31 @@ def load_documents():
     return documents
 
 
+def ensure_merged_jsonl():
+    import subprocess
+    result = subprocess.run(
+        ["python3", "-B", str(ROOT / "Scripts" / "build_case_dataset.py")],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    if result.returncode != 0:
+        raise ReaderError(result.stderr.strip() or "无法生成合并主库")
+    if not MERGED_JSONL.is_file():
+        raise ReaderError("缺少 Data/exports/all_cases_merged.jsonl")
+
+
 def load_ptab():
     payload = load_json(PTAB_PATH)
-    decisions = payload.get("decisions")
+    decisions = payload.get("records")
     if not isinstance(decisions, list):
-        raise ReaderError("Content/PTAB Links/decisions.json 缺少 decisions 数组")
-    sources = []
-    for item in payload.get("sources") or []:
-        url = item.get("url")
-        label = item.get("label")
-        if isinstance(url, str) and isinstance(label, str):
-            sources.append({"url": url, "label": label})
-    archived = sum(1 for item in decisions if item.get("archived"))
+        raise ReaderError("Data/catalogs/us_ptab_catalog.json 缺少 records 数组")
+    archived = sum(1 for item in decisions if item.get("archived") or "已撤销指定" in (item.get("status") or ""))
     return {
-        "snapshotDate": payload.get("snapshotDate"),
+        "snapshotDate": payload.get("verifiedOn"),
         "recordCount": len(decisions),
         "archivedCount": archived,
-        "localPath": "../" + PTAB_PAGE.replace(" ", "%20"),
-        "sources": sources,
+        "sources": [
+            {"url": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions", "label": "USPTO 官方主题目录及撤销指定档案"},
+        ],
     }
 
 
@@ -233,6 +239,7 @@ def collect_payload():
     topics = topics_file.get("topics")
     if not isinstance(topics, list) or not topics:
         raise ReaderError("Data/schema/topics.json 缺少 topics 数组")
+    ensure_merged_jsonl()
     merged = load_jsonl(MERGED_JSONL)
     records = [compact_record(record, curated_ids) for record in merged]
     ids = [record["id"] for record in records]
@@ -250,8 +257,10 @@ def collect_payload():
         "US": sum(1 for record in records if record["jurisdiction"] == "US"),
         "EU": sum(1 for record in records if record["jurisdiction"] == "EU"),
         "UPC": sum(1 for record in records if record["jurisdiction"] == "UPC"),
-        "documents": 34,
+        "documents": 0,
     }
+    documents = load_documents()
+    counts["documents"] = len(documents)
     verified = sorted({record["verifiedOn"] for record in records})
     return {
         "title": "美欧专利法规与判例库 · 离线阅读",
@@ -267,7 +276,7 @@ def collect_payload():
             for topic in topics
         ],
         "records": records,
-        "documents": load_documents(),
+        "documents": documents,
         "ptab": load_ptab(),
         "jurisdictionLabels": JURISDICTION_LABELS,
         "taxonomy": load_json(TAXONOMY_PATH),
@@ -396,7 +405,7 @@ def render_html(payload):
   <div class="wrap">
     <p class="eyebrow">离线 HTML 阅读 · 数据核对至 {payload["verifiedOn"]}</p>
     <h1>美欧专利法规与判例库</h1>
-    <p class="intro">本页把仓库中的精选无效与复审案件、合并主库、34 份法规与指南 PDF 入口，以及既有 PTAB 目录集中到一个可双击打开的文件。中文摘要只作检索辅助，案件内容以官方原文为准。打开官方链接需要联网。</p>
+    <p class="intro">本页把仓库中的精选无效与复审案件、合并主库、法规与指南 PDF 入口，以及既有 PTAB 目录集中到一个可双击打开的文件。中文摘要只作检索辅助，案件内容以官方原文为准。打开官方链接需要联网。</p>
     <div class="stats">
       <span>合并记录 {counts["records"]} 条</span>
       <span>精选 {counts["curated"]} 条</span>
@@ -464,7 +473,7 @@ def render_html(payload):
   <section class="section" id="documents">
     <h2>法规、指南与判例 PDF</h2>
     <div class="body">
-      <p class="note">下列 34 份文件来自仓库 Content/Documents.txt 与 Content/Originals/Index.json。链接指向发布机构原件；本页不内嵌 PDF。</p>
+      <p class="note">下列文件来自仓库 Content/Documents.txt 与 Content/Originals/Index.json。链接指向发布机构原件；本页不内嵌 PDF。</p>
       <div id="document-list"></div>
     </div>
   </section>
@@ -725,10 +734,6 @@ def render_html(payload):
       text: "仓库既有 PTAB 目录快照日期 " + (ptab.snapshotDate || "未标注") +
         "，共 " + ptab.recordCount + " 条，其中撤销指定 " + ptab.archivedCount + " 条。"
     }}));
-    const local = el("p", {{ class: "block" }});
-    const localLink = el("a", {{ href: ptab.localPath, text: "打开仓库内的 PTAB 独立查询页" }});
-    local.appendChild(localLink);
-    root.appendChild(local);
     (ptab.sources || []).forEach((source) => {{
       const row = el("div", {{ class: "source" }});
       row.appendChild(el("span", {{ text: source.label }}));
@@ -807,7 +812,7 @@ def render_html(payload):
     const issuer = (doc.issuer || "").toUpperCase();
     if (issuer.indexOf("CNIPA") !== -1 || issuer.indexOf("国家知识产权局") !== -1) return "CN";
     if (issuer.indexOf("USPTO") !== -1 || issuer.indexOf("U.S.") !== -1 || issuer.indexOf("UNITED STATES") !== -1 || issuer.indexOf("COURT") !== -1) return "US";
-    if (issuer.indexOf("EPO") !== -1) return doc.id === "unitary" || doc.id === "upr" ? "UPC" : "EU";
+    if (issuer.indexOf("EPO") !== -1) return doc.id === "upr" ? "UPC" : "EU";
     if (issuer.indexOf("WIPO") !== -1) return "INT";
     if (issuer.indexOf("GERMAN") !== -1 || issuer.indexOf("BUNDESPATENT") !== -1) return "DE";
     return "US";
@@ -815,7 +820,7 @@ def render_html(payload):
 
   function regulationKind(doc) {{
     const id = doc.id;
-    if (["usc35", "usc28", "epc", "paris", "pct", "patg", "frcp", "frap"].indexOf(id) !== -1) return "statute";
+    if (["usc35", "epc"].indexOf(id) !== -1) return "statute";
     if (["cfr", "epc-rules", "upr"].indexOf(id) !== -1) return "implementing-rules";
     if (id === "epo-guidelines") return "examination-guidelines";
     if (id.indexOf("mpep") !== -1 || id === "epo-case-law" || id === "wiposcope" || id === "depath") return "manual";

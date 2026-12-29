@@ -107,6 +107,20 @@
                   ]
                 },
                 {
+                  "id": "cbm",
+                  "titleZh": "CBM",
+                  "children": [
+                    {"id": "cbm-final-written-decision", "titleZh": "CBM 终局书面决定"}
+                  ]
+                },
+                {
+                  "id": "interference",
+                  "titleZh": "抵触审查",
+                  "children": [
+                    {"id": "interference-decision", "titleZh": "抵触决定"}
+                  ]
+                },
+                {
                   "id": "director-review",
                   "titleZh": "局长复核",
                   "children": [
@@ -165,7 +179,21 @@
               "children": [
                 {
                   "id": "technical-appeal",
-                  "titleZh": "技术上诉",
+                  "titleZh": "技术上诉（未能区分审查或异议）",
+                  "children": [
+                    {"id": "t-decision", "titleZh": "技术上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "examination-appeal",
+                  "titleZh": "审查上诉",
+                  "children": [
+                    {"id": "t-decision", "titleZh": "技术上诉委员会决定"}
+                  ]
+                },
+                {
+                  "id": "opposition-appeal",
+                  "titleZh": "异议上诉",
                   "children": [
                     {"id": "t-decision", "titleZh": "技术上诉委员会决定"}
                   ]
@@ -182,27 +210,6 @@
                   "titleZh": "复核申请",
                   "children": [
                     {"id": "r-decision", "titleZh": "复核申请决定"}
-                  ]
-                },
-                {
-                  "id": "legal-appeal",
-                  "titleZh": "法律上诉",
-                  "children": [
-                    {"id": "j-decision", "titleZh": "法律上诉委员会决定"}
-                  ]
-                },
-                {
-                  "id": "disciplinary-appeal",
-                  "titleZh": "纪律上诉",
-                  "children": [
-                    {"id": "d-decision", "titleZh": "纪律上诉委员会决定"}
-                  ]
-                },
-                {
-                  "id": "protest",
-                  "titleZh": "异议抗议",
-                  "children": [
-                    {"id": "w-decision", "titleZh": "抗议决定"}
                   ]
                 }
               ]
@@ -358,6 +365,7 @@
     "effectLevel": [
       {"id": "precedential-informative", "titleZh": "先例/指导性"},
       {"id": "typical-top-case", "titleZh": "典型/十大案件"},
+      {"id": "withdrawn-designation", "titleZh": "已撤销指定"},
       {"id": "ordinary", "titleZh": "普通"}
     ],
     "outcome": [

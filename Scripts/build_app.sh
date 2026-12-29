@@ -96,6 +96,12 @@ cp "Data/cases/cn.json" "$resources/InvalidationData/cn.json"
 cp "Data/cases/us.json" "$resources/InvalidationData/us.json"
 cp "Data/cases/eu.json" "$resources/InvalidationData/eu.json"
 cp "Data/exports/all_cases_merged.jsonl" "$resources/InvalidationData/all_cases_merged.jsonl"
+cp "Data/schema/taxonomy.json" "$resources/InvalidationData/taxonomy.json"
+mkdir -p "$resources/Fulltext"
+if [[ -f Data/fulltext/manifest.json ]]; then
+    cp Data/fulltext/manifest.json "$resources/Fulltext/manifest.json"
+    cp Data/fulltext/*.md "$resources/Fulltext/"
+fi
 python3 -B - "$resources" <<'PY'
 import hashlib
 import json

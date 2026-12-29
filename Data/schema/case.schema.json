@@ -21,7 +21,18 @@
     "headnoteOrig",
     "officialUrl",
     "verifiedOn",
-    "relatedIds"
+    "relatedIds",
+    "authorityKind",
+    "authorityId",
+    "procedureId",
+    "documentType",
+    "taxonomyPath",
+    "effectLevel",
+    "outcome",
+    "patentType",
+    "collectionMethod",
+    "year",
+    "ipcField"
   ],
   "properties": {
     "id": {
@@ -117,6 +128,53 @@
         "minLength": 1
       },
       "description": "Same-jurisdiction or cross-jurisdiction related case IDs. Use an empty array when none are recorded."
+    },
+    "authorityKind": {
+      "type": "string",
+      "description": "Primary-tree authority class from Data/schema/taxonomy.json. Empty when it cannot be derived."
+    },
+    "authorityId": {
+      "type": "string",
+      "description": "Primary-tree authority node id. Empty when it cannot be derived."
+    },
+    "procedureId": {
+      "type": "string",
+      "description": "Primary-tree procedure node id. Empty when it cannot be derived."
+    },
+    "documentType": {
+      "type": "string",
+      "description": "Primary-tree document-type node id. Empty when it cannot be derived."
+    },
+    "taxonomyPath": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "One primary-tree path: jurisdiction, authority kind, authority, procedure, document type. Incomplete paths keep only the nodes that can be derived."
+    },
+    "effectLevel": {
+      "type": "string",
+      "description": "Tag: precedential-informative, typical-top-case, ordinary, or empty."
+    },
+    "outcome": {
+      "type": "string",
+      "description": "Tag: all-invalid, partial-invalid, maintained, revoked-remanded, or empty."
+    },
+    "patentType": {
+      "type": "string",
+      "description": "Tag: invention, utility-model, design, or empty."
+    },
+    "collectionMethod": {
+      "type": "string",
+      "enum": ["curated", "catalog"],
+      "description": "Whether the record is a curated case or a catalog import."
+    },
+    "year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Decision year taken from decisionDate."
+    },
+    "ipcField": {
+      "type": "string",
+      "description": "Reserved IPC technical field. Leave empty until a later batch fills it."
     }
   }
 }

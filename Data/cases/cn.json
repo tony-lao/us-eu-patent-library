@@ -30,7 +30,24 @@
       "relatedIds": [
         "us-amgen-v-sanofi",
         "eu-eba-g-2-21"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-reexamination-1927206-wzr-metallography",
@@ -57,7 +74,24 @@
       "relatedIds": [
         "us-ksr-v-teleflex",
         "us-ex-parte-frye"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "reexamination",
+      "documentType": "reexamination-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "reexamination",
+        "reexamination-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2025-zhixingzhong-794-good-faith",
@@ -83,7 +117,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-invalidation-4w120605-good-faith-abuse"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "utility-model",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-reexamination-1942962-scallop",
@@ -109,7 +160,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-reexamination-1927206-wzr-metallography"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "reexamination",
+      "documentType": "reexamination-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "reexamination",
+        "reexamination-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "revoked-remanded",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-588094-edaravone-composition",
@@ -137,7 +205,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-invalidation-581892-cmet-polymorph"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-588818-sofosbuvir",
@@ -163,7 +248,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-phillips-v-awh"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-580897-bottle-design",
@@ -185,7 +287,24 @@
       "headnoteOrig": "将标贴拼合到饮料瓶上属于明显存在组合启示的情形，至于标贴是否能够达到环绕一周的要求，一般消费者既可以以标贴原有长度环绕进行不足圈环绕，也可以根据知识水平和认知能力对尺寸进行适应性调整。因此，可以进行组合对比。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207017.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "design",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-565224-hevc-offset",
@@ -212,7 +331,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "eu-eba-g-1-24"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "partial-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-584244-digital-human",
@@ -236,7 +372,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-reexamination-1927206-wzr-metallography"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-4w120605-good-faith-abuse",
@@ -261,7 +414,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-spc-2025-zhixingzhong-794-good-faith"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-closure-notice",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-closure-notice"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-581571-optical-imaging",
@@ -284,7 +454,24 @@
       "headnoteOrig": "本领域中借由普遍使用的常规光学设计软件来获得一给定光学成像系统的相关参数数值是本领域技术人员通常采用且普遍采信的方式。而利用光学追迹对光学成像系统的透镜侧面的最大有效径、矢高以及像高这些参数计算，是光学设计软件基本的功能，与软件类型、版本关系不大，不同的软件类型、版本的计算结果也不会有实质差别。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207013.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2025-zhixingzhong-177-hindsight",
@@ -308,7 +495,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-ksr-v-teleflex"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "utility-model",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2025-zhixingzhong-959-repeated-invalidation",
@@ -332,7 +536,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-spc-2025-zhixingzhong-177-hindsight"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "revoked-remanded",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2022-zhixingzhong-557-ecommerce-prior-design",
@@ -357,7 +578,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-invalidation-580897-bottle-design"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "design",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-580173-ruxolitinib",
@@ -382,7 +620,24 @@
       "headnoteOrig": "本案综合考量《专利审查指南》的规定及其修改背景与目的、法律适用的基本原则、优先权制度的立法本意以及专利权人和社会公众的利益平衡，认定引证文献的内容是优先权文件的一部分。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200012.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-568709-degarelix",
@@ -405,7 +660,24 @@
       "headnoteOrig": "本案首先考察权利要求限定的生理指标在本领域是否被公认为评判疾病分型分期的依据，以此衡量权利要求保护的制药用途实质上是否限定出新的疾病分型分期。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200011.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-568592-user-interface",
@@ -427,7 +699,24 @@
       "headnoteOrig": "应当站位本领域技术人员，基于权利要求本身的限定，结合说明书中关于技术方案所要解决的技术问题、产生的技术效果的描述，客观理解技术术语的含义，以确定权利要求的保护范围。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200010.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-566944-rear-derailleur",
@@ -449,7 +738,24 @@
       "headnoteOrig": "如果涉案专利还记载了其他技术效果，只要该效果是本领域技术人员在结合现有技术所获得的技术方案中能够显而易见地确定的，就不影响创造性判断的结论。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200009.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-566877-carrier-aggregation",
@@ -471,7 +777,24 @@
       "headnoteOrig": "在判断跨“代际”标准的技术方案的结合是否具有技术启示时，应当基于区别技术特征确定发明实际解决的技术问题，综合考量不同“代际”标准技术方案中的具体应用场景和所面临的技术问题。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200008.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-581990-fruquintinib",
@@ -495,7 +818,24 @@
       "headnoteOrig": "已知化合物的晶型发明一般具有较强技术启示，通常只有产生了预料不到的技术效果，其创造性才可能被认可；获得晶型的技术手段越常规，技术启示越强，对预料不到的技术效果的要求越高。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200007.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-567442-bubble-car",
@@ -517,7 +857,24 @@
       "headnoteOrig": "产品种类相同或相近虽然是组合成立的常见情形但并非必要条件。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200006.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "design",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-reexamination-1694596-image-processing",
@@ -540,7 +897,24 @@
       "headnoteOrig": "在创造性审查“三步法”框架下，充分考虑应用场景特征是否导致算法或模型发生实质性调整或改变。",
       "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200004.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "reexamination",
+      "documentType": "reexamination-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "reexamination",
+        "reexamination-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "revoked-remanded",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2020-zhixingzhong-279-combination",
@@ -562,7 +936,24 @@
       "headnoteOrig": "在判断要求保护的发明相对于最接近的现有技术的区别技术特征时，要从该发明的发明构思出发，确定该发明与最接近的现有技术之间所存在的技术差异。",
       "officialUrl": "https://ipc.court.gov.cn/zh-cn/news/view-1255.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2020",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2023-zhixingzhong-801-adaptation",
@@ -584,7 +975,24 @@
       "headnoteOrig": "创造性评价中，如果本专利相对于最接近现有技术的区别技术特征相互之间存在一定的位置限定和功能适配关系，应当整体考虑上述区别技术特征及相互之间的配合关系以及实际解决的技术问题，而不能简单地将每个技术特征孤立地与现有技术对比。",
       "officialUrl": "https://ipc.court.gov.cn/zh-cn/news/view-5731.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2021-zhixingzhong-1226-motivation",
@@ -606,7 +1014,24 @@
       "headnoteOrig": "如果区别特征与其他技术特征存在协调配合关系，区别特征所产生的技术效果及其解决的技术问题以其他技术特征的技术效果为前提，而最接近的现有技术基于其发明目的和发明构思所对应的技术特征不可能产生相同的技术效果，则本领域技术人员面对现有技术不会产生改进的动机，要求保护的技术方案对本领域技术人员并非显而易见。",
       "officialUrl": "https://ipc.court.gov.cn/zh-cn/news/view-3943.html",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "utility-model",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-563221-lithium-battery",
@@ -631,7 +1056,24 @@
         "eu-eba-g-2-21"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-564483-polishing-pad",
@@ -657,7 +1099,24 @@
         "us-ksr-v-teleflex"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-563732-crispr-priority",
@@ -682,7 +1141,24 @@
         "cn-invalidation-54441-nokia-priority"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "partial-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-560904-polyarylene-ether",
@@ -708,7 +1184,24 @@
         "cn-invalidation-564483-polishing-pad"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-563521-composite-panel",
@@ -731,7 +1224,24 @@
       "officialUrl": "https://www.cnipa.gov.cn/art/2024/7/8/art_2648_193636.html",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "utility-model",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-563861-sports-shoe",
@@ -753,7 +1263,24 @@
       "officialUrl": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194169.html",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "design",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-56283-hsdpa-priority",
@@ -777,7 +1304,24 @@
         "cn-invalidation-54441-nokia-priority"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "all-invalid",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2022",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-54441-nokia-priority",
@@ -803,7 +1347,24 @@
         "cn-invalidation-563732-crispr-priority"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2022",
+      "ipcField": ""
     },
     {
       "id": "cn-invalidation-48183-macitentan",
@@ -832,7 +1393,24 @@
         "us-amgen-v-sanofi"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "administrative",
+      "authorityId": "cnipa-reexam-invalidation",
+      "procedureId": "invalidation",
+      "documentType": "invalidation-decision",
+      "taxonomyPath": [
+        "CN",
+        "administrative",
+        "cnipa-reexam-invalidation",
+        "invalidation",
+        "invalidation-decision"
+      ],
+      "effectLevel": "typical-top-case",
+      "outcome": "maintained",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2021",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2022-zhixingzhong-370-motivation",
@@ -857,7 +1435,24 @@
         "us-ksr-v-teleflex"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2022",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2022-zhixingzhong-367-combination",
@@ -882,7 +1477,24 @@
         "us-ksr-v-teleflex"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2021-zhixingzhong-994-parameter",
@@ -907,7 +1519,24 @@
         "cn-invalidation-560904-polyarylene-ether"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2022",
+      "ipcField": ""
     },
     {
       "id": "cn-spc-2024-zhixingzhong-513-components",
@@ -933,7 +1562,24 @@
         "cn-spc-2023-zhixingzhong-801-adaptation"
       ],
       "verifiedOn": "2026-12-29",
-      "jurisdiction": "CN"
+      "jurisdiction": "CN",
+      "authorityKind": "judicial",
+      "authorityId": "spc-ip-tribunal",
+      "procedureId": "second-instance-administrative",
+      "documentType": "second-instance-judgment",
+      "taxonomyPath": [
+        "CN",
+        "judicial",
+        "spc-ip-tribunal",
+        "second-instance-administrative",
+        "second-instance-judgment"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "invention",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     }
   ]
 }

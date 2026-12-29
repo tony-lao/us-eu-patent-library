@@ -30,7 +30,24 @@
         "us-phillips-v-awh",
         "upc-cfi-201-2024-syngenta",
         "cn-invalidation-565224-hevc-offset"
-      ]
+      ],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "eu-eba-g-3-14",
@@ -57,7 +74,24 @@
       "relatedIds": [
         "eu-eba-g-2-24",
         "upc-cfi-433-2024-microsoft-suinno"
-      ]
+      ],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2015",
+      "ipcField": ""
     },
     {
       "id": "eu-eba-g-1-23",
@@ -81,7 +115,24 @@
       "headnoteOrig": "A product put on the market before the date of filing of a European patent application cannot be excluded from the state of the art within the meaning of Article 54(2) EPC for the sole reason that its composition or internal structure could not be analysed and reproduced by the skilled person before that date.",
       "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "upc-cfi-201-2024-syngenta",
@@ -109,7 +160,24 @@
       "relatedIds": [
         "eu-eba-g-1-24",
         "upc-cfi-433-2024-microsoft-suinno"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "upc-court-of-first-instance",
+      "procedureId": "provisional-measures",
+      "documentType": "provisional-measures-order",
+      "taxonomyPath": [
+        "UPC",
+        "judicial",
+        "upc-court-of-first-instance",
+        "provisional-measures",
+        "provisional-measures-order"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     },
     {
       "id": "eu-eba-g-2-21",
@@ -137,7 +205,24 @@
       "relatedIds": [
         "cn-invalidation-581892-cmet-polymorph",
         "us-amgen-v-sanofi"
-      ]
+      ],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "eu-eba-g-2-24",
@@ -163,7 +248,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "eu-eba-g-3-14"
-      ]
+      ],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "upc-cfi-433-2024-microsoft-suinno",
@@ -191,7 +293,24 @@
       "relatedIds": [
         "eu-eba-g-3-14",
         "upc-cfi-201-2024-syngenta"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "upc-court-of-first-instance",
+      "procedureId": "counterclaim-revocation",
+      "documentType": "counterclaim-decision",
+      "taxonomyPath": [
+        "UPC",
+        "judicial",
+        "upc-court-of-first-instance",
+        "counterclaim-revocation",
+        "counterclaim-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "all-invalid",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "eu-eba-g-1-25",
@@ -219,7 +338,24 @@
       "relatedIds": [
         "eu-eba-g-1-24",
         "eu-eba-g-3-14"
-      ]
+      ],
+      "authorityKind": "appeal-board",
+      "authorityId": "epo-boards-of-appeal",
+      "procedureId": "enlarged-board-referral",
+      "documentType": "g-decision",
+      "taxonomyPath": [
+        "EU",
+        "appeal-board",
+        "epo-boards-of-appeal",
+        "enlarged-board-referral",
+        "g-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "upc-cfi-319-2024-ericsson-asustek",
@@ -248,7 +384,24 @@
       "relatedIds": [
         "eu-eba-g-3-14",
         "upc-cfi-433-2024-microsoft-suinno"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "upc-court-of-first-instance",
+      "procedureId": "counterclaim-revocation",
+      "documentType": "counterclaim-decision",
+      "taxonomyPath": [
+        "UPC",
+        "judicial",
+        "upc-court-of-first-instance",
+        "counterclaim-revocation",
+        "counterclaim-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "all-invalid",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "upc-cfi-1509-2025-gsk-pfizer",
@@ -278,7 +431,24 @@
       "relatedIds": [
         "eu-eba-g-1-24",
         "upc-cfi-201-2024-syngenta"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "upc-court-of-first-instance",
+      "procedureId": "counterclaim-revocation",
+      "documentType": "counterclaim-decision",
+      "taxonomyPath": [
+        "UPC",
+        "judicial",
+        "upc-court-of-first-instance",
+        "counterclaim-revocation",
+        "counterclaim-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "partial-invalid",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "upc-cfi-552-2025-gilead-remdesivir",
@@ -306,7 +476,24 @@
       "relatedIds": [
         "eu-eba-g-2-21",
         "us-ksr-v-teleflex"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "upc-court-of-first-instance",
+      "procedureId": "revocation-action",
+      "documentType": "revocation-decision",
+      "taxonomyPath": [
+        "UPC",
+        "judicial",
+        "upc-court-of-first-instance",
+        "revocation-action",
+        "revocation-decision"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "all-invalid",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     }
   ]
 }

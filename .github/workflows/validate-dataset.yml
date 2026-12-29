@@ -9,6 +9,8 @@ on:
       - "Scripts/import_ptab_catalog.py"
       - "Scripts/import_epo_bdds.py"
       - "Scripts/import_ptab_odp.py"
+      - "Scripts/taxonomy_lib.py"
+      - "Data/schema/taxonomy.json"
   push:
     paths:
       - "Data/**"
@@ -17,6 +19,8 @@ on:
       - "Scripts/import_ptab_catalog.py"
       - "Scripts/import_epo_bdds.py"
       - "Scripts/import_ptab_odp.py"
+      - "Scripts/taxonomy_lib.py"
+      - "Data/schema/taxonomy.json"
 
 jobs:
   validate-dataset:

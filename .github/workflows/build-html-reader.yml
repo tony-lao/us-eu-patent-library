@@ -9,6 +9,9 @@ on:
       - "Content/PTAB Links/decisions.json"
       - "Scripts/build_html_reader.py"
       - "Web/index.html"
+      - "Web/docs/**"
+      - "Data/fulltext/**"
+      - "Data/schema/taxonomy.json"
       - ".github/workflows/build-html-reader.yml"
   push:
     paths:
@@ -18,6 +21,9 @@ on:
       - "Content/PTAB Links/decisions.json"
       - "Scripts/build_html_reader.py"
       - "Web/index.html"
+      - "Web/docs/**"
+      - "Data/fulltext/**"
+      - "Data/schema/taxonomy.json"
       - ".github/workflows/build-html-reader.yml"
 
 jobs:

@@ -9,13 +9,23 @@ struct InvalidationCasesView: View {
     @State private var source: InvalidationSourceKind?
     @State private var topic = ""
     @State private var selectedID: String?
+    @State private var pathPrefix: [String] = []
+    @State private var effectLevel = ""
+    @State private var outcome = ""
+    @State private var patentType = ""
+    @State private var year = ""
 
     private var results: [InvalidationCase] {
         catalog.filtered(
             query: query,
             jurisdiction: jurisdiction,
             source: source,
-            topic: topic.isEmpty ? nil : topic
+            topic: topic.isEmpty ? nil : topic,
+            pathPrefix: pathPrefix,
+            effectLevel: effectLevel.isEmpty ? nil : effectLevel,
+            outcome: outcome.isEmpty ? nil : outcome,
+            patentType: patentType.isEmpty ? nil : patentType,
+            year: year.isEmpty ? nil : year
         )
     }
 
@@ -28,10 +38,12 @@ struct InvalidationCasesView: View {
             controls
             Divider()
             HSplitView {
+                taxonomyPane
+                    .frame(minWidth: 220, idealWidth: 250, maxWidth: 320, maxHeight: .infinity)
                 resultPane
-                    .frame(minWidth: 300, idealWidth: 380, maxWidth: 560, maxHeight: .infinity)
+                    .frame(minWidth: 280, idealWidth: 340, maxWidth: 480, maxHeight: .infinity)
                 detailPane
-                    .frame(minWidth: 420, maxWidth: .infinity, maxHeight: .infinity)
+                    .frame(minWidth: 380, maxWidth: .infinity, maxHeight: .infinity)
             }
         }
         .background(StudyColor.page)
@@ -85,6 +97,9 @@ struct InvalidationCasesView: View {
                     items: catalog.topics.map(\.titleZh),
                     selection: topicTitleBinding
                 )
+                FilterMenu(title: "效力", items: ["先例/指导性", "典型/十大案件", "普通"], selection: effectTitleBinding)
+                FilterMenu(title: "结果", items: ["全部无效", "部分无效", "维持有效", "撤销/发回"], selection: outcomeTitleBinding)
+                FilterMenu(title: "专利类型", items: ["发明", "实用新型", "外观设计"], selection: patentTitleBinding)
 
                 Spacer(minLength: 0)
             }
@@ -97,6 +112,70 @@ struct InvalidationCasesView: View {
         .padding(.horizontal, 21)
         .padding(.vertical, 15)
         .background(StudyColor.page)
+    }
+
+    private var taxonomyPane: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("案件分类")
+                    .font(.system(size: 14, weight: .semibold))
+                Button(pathPrefix.isEmpty ? "全部案件（\(catalog.records.count)）" : "清除分类筛选") {
+                    pathPrefix = []
+                }
+                .buttonStyle(.borderless)
+                ForEach(InvalidationJurisdiction.allCases) { item in
+                    taxonomyNode(title: item.titleZH, path: [item.rawValue])
+                }
+            }
+            .padding(12)
+        }
+        .background(StudyColor.card)
+    }
+
+    private func taxonomyNode(title: String, path: [String]) -> some View {
+        let count = catalog.records.filter { record in
+            let recordPath = record.taxonomyPath ?? [record.jurisdiction]
+            return recordPath.count >= path.count && Array(recordPath.prefix(path.count)) == path
+        }.count
+        return Button("\(title)（\(count)）") {
+            pathPrefix = pathPrefix == path ? [] : path
+        }
+        .buttonStyle(.borderless)
+        .foregroundStyle(pathPrefix == path ? StudyColor.accent : StudyColor.ink)
+        .padding(.leading, CGFloat((path.count - 1) * 10))
+    }
+
+    private var effectTitleBinding: Binding<String> {
+        Binding(
+            get: {
+                ["precedential-informative": "先例/指导性", "typical-top-case": "典型/十大案件", "ordinary": "普通"][effectLevel] ?? ""
+            },
+            set: { title in
+                effectLevel = ["先例/指导性": "precedential-informative", "典型/十大案件": "typical-top-case", "普通": "ordinary"][title] ?? ""
+            }
+        )
+    }
+
+    private var outcomeTitleBinding: Binding<String> {
+        Binding(
+            get: {
+                ["all-invalid": "全部无效", "partial-invalid": "部分无效", "maintained": "维持有效", "revoked-remanded": "撤销/发回"][outcome] ?? ""
+            },
+            set: { title in
+                outcome = ["全部无效": "all-invalid", "部分无效": "partial-invalid", "维持有效": "maintained", "撤销/发回": "revoked-remanded"][title] ?? ""
+            }
+        )
+    }
+
+    private var patentTitleBinding: Binding<String> {
+        Binding(
+            get: {
+                ["invention": "发明", "utility-model": "实用新型", "design": "外观设计"][patentType] ?? ""
+            },
+            set: { title in
+                patentType = ["发明": "invention", "实用新型": "utility-model", "外观设计": "design"][title] ?? ""
+            }
+        )
     }
 
     private var topicTitleBinding: Binding<String> {

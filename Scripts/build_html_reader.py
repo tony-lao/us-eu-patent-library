@@ -20,6 +20,9 @@ DATA = ROOT / "Data"
 OUTPUT = ROOT / "Web" / "index.html"
 MERGED_JSONL = DATA / "exports" / "all_cases_merged.jsonl"
 TOPICS_PATH = DATA / "schema" / "topics.json"
+TAXONOMY_PATH = DATA / "schema" / "taxonomy.json"
+FULLTEXT_MANIFEST = DATA / "fulltext" / "manifest.json"
+DOCS_DIR = ROOT / "Web" / "docs"
 CASE_FILES = (DATA / "cases" / "cn.json", DATA / "cases" / "us.json", DATA / "cases" / "eu.json")
 DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
 INDEX_PATH = ROOT / "Content" / "Originals" / "Index.json"
@@ -49,6 +52,17 @@ RECORD_FIELDS = (
     "officialUrl",
     "verifiedOn",
     "relatedIds",
+    "authorityKind",
+    "authorityId",
+    "procedureId",
+    "documentType",
+    "taxonomyPath",
+    "effectLevel",
+    "outcome",
+    "patentType",
+    "collectionMethod",
+    "year",
+    "ipcField",
 )
 
 
@@ -217,7 +231,28 @@ def collect_payload():
         "documents": load_documents(),
         "ptab": load_ptab(),
         "jurisdictionLabels": JURISDICTION_LABELS,
+        "taxonomy": load_json(TAXONOMY_PATH),
+        "fulltext": load_fulltext_index(),
     }
+
+
+def load_fulltext_index():
+    if not FULLTEXT_MANIFEST.is_file():
+        return {"documents": []}
+    manifest = load_json(FULLTEXT_MANIFEST)
+    documents = []
+    for item in manifest.get("documents") or []:
+        documents.append(
+            {
+                "id": item["id"],
+                "title": item.get("title") or item["id"],
+                "kind": item.get("kind"),
+                "method": item.get("method"),
+                "pages": item.get("pages"),
+                "href": f"docs/{item['id']}.html",
+            }
+        )
+    return {"documents": documents}
 
 
 def embed_json(payload):
@@ -277,7 +312,15 @@ def render_html(payload):
     width: 100%; min-height: 42px; border: 1px solid #b7c0b4; border-radius: 8px;
     padding: 8px 10px; background: #fff; color: var(--ink);
   }}
-  .layout {{ display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 16px; margin: 18px 0 28px; }}
+  .layout {{ display: grid; grid-template-columns: minmax(220px, 280px) minmax(0, 340px) minmax(0, 1fr); gap: 16px; margin: 18px 0 28px; }}
+  .tree {{ background: var(--card); border: 1px solid var(--line); border-radius: 14px; min-width: 0; padding: 12px; max-height: 78vh; overflow: auto; }}
+  .tree h2 {{ font-size: 15px; margin: 0 0 8px; }}
+  .tree details {{ margin: 2px 0 2px 8px; }}
+  .tree button {{ border: 0; background: transparent; color: inherit; cursor: pointer; text-align: left; padding: 2px 0; }}
+  .tree button[aria-current="true"] {{ color: var(--accent); font-weight: 700; }}
+  .chips {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }}
+  .chips button {{ border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 10px; cursor: pointer; }}
+  .chips button[aria-pressed="true"] {{ background: var(--soft); border-color: var(--accent); }}
   .list, .detail, .section {{ background: var(--card); border: 1px solid var(--line); border-radius: 14px; min-width: 0; }}
   .list-head, .section h2 {{ padding: 14px 16px; border-bottom: 1px solid var(--line); font-size: 16px; }}
   .results {{ list-style: none; margin: 0; padding: 8px; max-height: 72vh; overflow: auto; }}
@@ -307,6 +350,7 @@ def render_html(payload):
   footer {{ color: var(--muted); font-size: 12px; padding: 0 0 28px; }}
   @media (max-width: 900px) {{
     .filters, .layout {{ grid-template-columns: minmax(0, 1fr); }}
+    .tree {{ max-height: 36vh; }}
     .results {{ max-height: 46vh; }}
     .doc, .source {{ flex-direction: column; }}
   }}
@@ -364,7 +408,15 @@ def render_html(payload):
     <p class="note" id="count">正在载入内嵌数据…</p>
   </section>
 
+  <div class="chips" id="tag-chips" aria-label="标签筛选"></div>
+
   <div class="layout">
+    <aside class="tree" aria-label="分类树">
+      <h2>案件分类</h2>
+      <div id="case-tree"></div>
+      <h2>法规与指南</h2>
+      <div id="regulation-tree"></div>
+    </aside>
     <section class="list" aria-label="案件列表">
       <h2 class="list-head">检索结果</h2>
       <ul class="results" id="results"></ul>
@@ -406,6 +458,9 @@ def render_html(payload):
   const detailEl = document.getElementById("detail");
   const countEl = document.getElementById("count");
   let selectedId = null;
+  let pathPrefix = [];
+  let tagFilters = {{ effectLevel: "", outcome: "", patentType: "", year: "", collectionMethod: "" }};
+  const fulltextById = Object.fromEntries((data.fulltext.documents || []).map((item) => [item.id, item]));
 
   data.topics.forEach((topic) => {{
     const option = document.createElement("option");
@@ -442,6 +497,18 @@ def render_html(payload):
       if (jurisdiction && record.jurisdiction !== jurisdiction) return false;
       if (sourceType && record.sourceType !== sourceType) return false;
       if (topic && record.topics.indexOf(topic) === -1) return false;
+      if (tagFilters.effectLevel && record.effectLevel !== tagFilters.effectLevel) return false;
+      if (tagFilters.outcome && record.outcome !== tagFilters.outcome) return false;
+      if (tagFilters.patentType && record.patentType !== tagFilters.patentType) return false;
+      if (tagFilters.year && record.year !== tagFilters.year) return false;
+      if (tagFilters.collectionMethod && record.collectionMethod !== tagFilters.collectionMethod) return false;
+      if (pathPrefix.length) {{
+        const path = record.taxonomyPath || [];
+        if (path.length < pathPrefix.length) return false;
+        for (let i = 0; i < pathPrefix.length; i += 1) {{
+          if (path[i] !== pathPrefix[i]) return false;
+        }}
+      }}
       return !needle || item.text.indexOf(needle) !== -1;
     }}).map((item) => item.record);
     rows.sort((left, right) => {{
@@ -515,7 +582,12 @@ def render_html(payload):
       ["决定日", record.decisionDate],
       ["状态", record.status],
       ["议题", record.topics.map(topicTitle).join(" · ")],
-      ["核对日期", record.verifiedOn]
+      ["核对日期", record.verifiedOn],
+      ["分类路径", (record.taxonomyPath || []).join(" / ")],
+      ["效力层级", record.effectLevel || ""],
+      ["结果", record.outcome || ""],
+      ["专利类型", record.patentType || ""],
+      ["年份", record.year || ""]
     ].forEach(([label, value]) => {{
       grid.appendChild(el("dt", {{ text: label }}));
       grid.appendChild(el("dd", {{ text: value }}));
@@ -540,6 +612,11 @@ def render_html(payload):
     const official = el("div", {{ class: "block" }});
     official.appendChild(el("h3", {{ text: "官方来源" }}));
     addLink(official, record.officialUrl, record.officialUrl);
+    const fulltext = fulltextById[record.id];
+    if (fulltext) {{
+      official.appendChild(document.createTextNode(" · "));
+      official.appendChild(el("a", {{ href: fulltext.href, text: "阅读全文" }}));
+    }}
     detailEl.appendChild(official);
 
     if (record.relatedIds.length) {{
@@ -595,6 +672,11 @@ def render_html(payload):
         links.appendChild(document.createTextNode(" · "));
         addLink(links, doc.githubUrl, "GitHub");
       }}
+      const fulltext = fulltextById[doc.id];
+      if (fulltext) {{
+        links.appendChild(document.createTextNode(" · "));
+        links.appendChild(el("a", {{ href: fulltext.href, text: "阅读全文" }}));
+      }}
       row.appendChild(info);
       row.appendChild(links);
       root.appendChild(row);
@@ -628,14 +710,197 @@ def render_html(payload):
     }});
   }});
 
+  function countFor(prefix) {{
+    return data.records.filter((record) => {{
+      const path = record.taxonomyPath || [];
+      if (path.length < prefix.length) return false;
+      return prefix.every((part, index) => path[index] === part);
+    }}).length;
+  }}
+
+  function renderCaseTree(nodes, prefix, root) {{
+    (nodes || []).forEach((node) => {{
+      const next = prefix.concat([node.id]);
+      const count = countFor(next);
+      if (!count) return;
+      const details = el("details");
+      details.open = next.length <= 1;
+      const summary = el("summary");
+      const button = el("button", {{ type: "button", text: node.titleZh + "（" + count + "）" }});
+      if (pathPrefix.join("/") === next.join("/")) button.setAttribute("aria-current", "true");
+      button.addEventListener("click", (event) => {{
+        event.preventDefault();
+        pathPrefix = pathPrefix.join("/") === next.join("/") ? [] : next;
+        render();
+        renderTrees();
+      }});
+      summary.appendChild(button);
+      details.appendChild(summary);
+      if (node.children && node.children.length) renderCaseTree(node.children, next, details);
+      root.appendChild(details);
+    }});
+  }}
+
+  function renderRegulationTree() {{
+    const root = document.getElementById("regulation-tree");
+    root.replaceChildren();
+    const docs = data.documents || [];
+    (data.taxonomy.regulationTree || []).forEach((region) => {{
+      const details = el("details");
+      const summary = el("summary", {{ text: region.titleZh }});
+      details.appendChild(summary);
+      let regionCount = 0;
+      (region.children || []).forEach((kind) => {{
+        const matched = docs.filter((doc) => regulationKind(doc) === kind.id && regulationRegion(doc) === region.id);
+        if (!matched.length) return;
+        regionCount += matched.length;
+        const group = el("details");
+        group.appendChild(el("summary", {{ text: kind.titleZh + "（" + matched.length + "）" }}));
+        matched.forEach((doc) => {{
+          const fulltext = fulltextById[doc.id];
+          const link = el("a", {{ href: fulltext ? fulltext.href : (doc.officialUrls[0] || "#"), text: doc.title }});
+          group.appendChild(link);
+          group.appendChild(document.createElement("br"));
+        }});
+        details.appendChild(group);
+      }});
+      if (regionCount) root.appendChild(details);
+    }});
+  }}
+
+  function regulationRegion(doc) {{
+    const issuer = (doc.issuer || "").toUpperCase();
+    if (issuer.indexOf("USPTO") !== -1 || issuer.indexOf("U.S.") !== -1 || issuer.indexOf("UNITED STATES") !== -1 || issuer.indexOf("COURT") !== -1) return "US";
+    if (issuer.indexOf("EPO") !== -1) return doc.id === "unitary" || doc.id === "upr" ? "UPC" : "EU";
+    if (issuer.indexOf("WIPO") !== -1) return "INT";
+    if (issuer.indexOf("GERMAN") !== -1 || issuer.indexOf("BUNDESPATENT") !== -1) return "DE";
+    return "US";
+  }}
+
+  function regulationKind(doc) {{
+    const id = doc.id;
+    if (["usc35", "usc28", "epc", "paris", "pct", "patg", "frcp", "frap"].indexOf(id) !== -1) return "statute";
+    if (["cfr", "epc-rules", "upr"].indexOf(id) !== -1) return "implementing-rules";
+    if (id === "epo-guidelines") return "examination-guidelines";
+    if (id.indexOf("mpep") === 0 || id === "epo-case-law" || id === "wiposcope" || id === "depath") return "manual";
+    return "guidance";
+  }}
+
+  function renderTagChips() {{
+    const root = document.getElementById("tag-chips");
+    root.replaceChildren();
+    const groups = [
+      ["effectLevel", data.taxonomy.tags.effectLevel],
+      ["outcome", data.taxonomy.tags.outcome],
+      ["patentType", data.taxonomy.tags.patentType],
+      ["collectionMethod", data.taxonomy.tags.collectionMethod]
+    ];
+    groups.forEach(([key, items]) => {{
+      (items || []).forEach((item) => {{
+        const button = el("button", {{ type: "button", text: item.titleZh }});
+        button.setAttribute("aria-pressed", tagFilters[key] === item.id ? "true" : "false");
+        button.addEventListener("click", () => {{
+          tagFilters[key] = tagFilters[key] === item.id ? "" : item.id;
+          render();
+          renderTagChips();
+        }});
+        root.appendChild(button);
+      }});
+    }});
+  }}
+
+  function renderTrees() {{
+    const root = document.getElementById("case-tree");
+    root.replaceChildren();
+    renderCaseTree(data.taxonomy.caseTree, [], root);
+    renderRegulationTree();
+  }}
+
   renderDocuments();
   renderPtab();
+  renderTagChips();
+  renderTrees();
   render();
 }})();
 </script>
 </body>
 </html>
 """
+
+
+def html_escape(value):
+    return (
+        str(value)
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def render_doc_page(document):
+    parts = []
+    for part in document.get("parts") or []:
+        path = DATA / "fulltext" / part["file"]
+        if not path.is_file():
+            raise ReaderError(f"缺少全文文件：{path.relative_to(ROOT)}")
+        parts.append(path.read_text(encoding="utf-8"))
+    body = "\n\n".join(parts)
+    note = ""
+    if document.get("method") in {"ocr", "mixed"}:
+        note = "<p>本文含 OCR 识别文本，OCR识别，以原文为准。</p>"
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>{html_escape(document.get("title") or document["id"])}</title>
+<style>
+  body {{ margin: 0; background: #f3f0e8; color: #202c27; font: 16px/1.6 system-ui, sans-serif; }}
+  main {{ width: min(920px, calc(100% - 32px)); margin: 24px auto 48px; overflow-wrap: anywhere; }}
+  a, p, h1 {{ overflow-wrap: anywhere; }}
+  a {{ color: #285943; }}
+  pre {{ white-space: pre-wrap; overflow-wrap: anywhere; background: #fffef9; border: 1px solid #daddd0; border-radius: 12px; padding: 16px; }}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../index.html">返回目录</a></p>
+<h1>{html_escape(document.get("title") or document["id"])}</h1>
+<p>来源：<a href="{html_escape(document.get("source") or "")}">{html_escape(document.get("source") or "")}</a></p>
+<p>页数：{document.get("pages") or ""} · 提取方式：{html_escape(document.get("method") or "")}</p>
+{note}
+<pre>{html_escape(body)}</pre>
+</main>
+</body>
+</html>
+"""
+
+
+def write_doc_pages():
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    expected = set()
+    if FULLTEXT_MANIFEST.is_file():
+        manifest = load_json(FULLTEXT_MANIFEST)
+        for document in manifest.get("documents") or []:
+            path = DOCS_DIR / f"{document['id']}.html"
+            path.write_text(render_doc_page(document), encoding="utf-8", newline="\n")
+            expected.add(path.name)
+    for path in DOCS_DIR.glob("*.html"):
+        if path.name not in expected:
+            path.unlink()
+    return expected
+
+
+def check_doc_pages():
+    if not FULLTEXT_MANIFEST.is_file():
+        return
+    manifest = load_json(FULLTEXT_MANIFEST)
+    for document in manifest.get("documents") or []:
+        path = DOCS_DIR / f"{document['id']}.html"
+        if not path.is_file() or path.read_text(encoding="utf-8") != render_doc_page(document):
+            raise ReaderError(f"Web/docs/{document['id']}.html 已过期，请重新运行 python3 -B Scripts/build_html_reader.py")
 
 
 def write_output(html):
@@ -668,12 +933,14 @@ def main(argv=None):
             current = OUTPUT.read_text(encoding="utf-8")
             if current != html:
                 raise ReaderError("Web/index.html 已过期，请重新运行 python3 -B Scripts/build_html_reader.py")
+            check_doc_pages()
             print(
                 f"HTML 阅读页已是最新：{OUTPUT.relative_to(ROOT)}，"
                 f"{payload['counts']['records']} 条记录，{len(encoded)} 字节。"
             )
             return 0
         size = write_output(html)
+        write_doc_pages()
         print(
             f"已写入 {OUTPUT.relative_to(ROOT)}："
             f"{payload['counts']['records']} 条记录"

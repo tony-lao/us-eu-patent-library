@@ -4,12 +4,17 @@ import SwiftUI
 struct PatentPracticeApp: App {
     private let launchData = Result { try loadLibrary() }
     private let invalidationCatalog = Result { try InvalidationCaseCatalog.load() }
+    private let fulltextDocuments = FulltextLibrary.load()
 
     var body: some Scene {
         Window("美欧专利法规与判例库", id: "study") {
             switch launchData {
             case .success(let library):
-                LibraryRootView(library: library, invalidationCatalog: invalidationCatalog)
+                LibraryRootView(
+                    library: library,
+                    invalidationCatalog: invalidationCatalog,
+                    fulltextDocuments: fulltextDocuments
+                )
                     .frame(minWidth: 880, minHeight: 600)
             case .failure(let error):
                 ContentUnavailableView(
@@ -44,6 +49,7 @@ private func loadLibrary() throws -> LegalSearchLibrary {
 private enum LibrarySection: String, CaseIterable, Identifiable {
     case regulations = "法规与判例"
     case invalidation = "无效与复审"
+    case fulltext = "全文阅读"
 
     var id: Self { self }
 }
@@ -51,6 +57,7 @@ private enum LibrarySection: String, CaseIterable, Identifiable {
 private struct LibraryRootView: View {
     let library: LegalSearchLibrary
     let invalidationCatalog: Result<InvalidationCaseCatalog, Error>
+    let fulltextDocuments: [FulltextDocument]
     @State private var section: LibrarySection = .regulations
 
     var body: some View {
@@ -66,7 +73,7 @@ private struct LibraryRootView: View {
                 }
                 .pickerStyle(.segmented)
                 .labelsHidden()
-                .frame(width: 240)
+                .frame(width: 360)
                 Spacer()
             }
             .padding(.horizontal, 21)
@@ -85,6 +92,8 @@ private struct LibraryRootView: View {
                 case .failure(let error):
                     InvalidationCatalogUnavailableView(message: error.localizedDescription)
                 }
+            case .fulltext:
+                FulltextReadingView(documents: fulltextDocuments)
             }
         }
         .background(StudyColor.page)

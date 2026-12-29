@@ -19,11 +19,21 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
+from taxonomy_lib import (
+    TAXONOMY_FIELDS,
+    TaxonomyError,
+    classify_catalog,
+    coverage_stats,
+    load_taxonomy,
+    validate_taxonomy_fields,
+)
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "Data"
 SCHEMA_PATH = DATA / "schema" / "case.schema.json"
 TOPICS_PATH = DATA / "schema" / "topics.json"
+TAXONOMY_PATH = DATA / "schema" / "taxonomy.json"
 CASES_DIR = DATA / "cases"
 CATALOGS_DIR = DATA / "catalogs"
 EXPORT_DIR = DATA / "exports"
@@ -70,7 +80,7 @@ REQUIRED_FIELDS = (
     "officialUrl",
     "verifiedOn",
     "relatedIds",
-)
+) + TAXONOMY_FIELDS
 JURISDICTIONS = ("CN", "US", "EU", "UPC")
 JURISDICTION_ORDER = {name: index for index, name in enumerate(JURISDICTIONS)}
 JURISDICTION_LABELS = {
@@ -172,7 +182,7 @@ def iter_case_records(path):
         yield index, record
 
 
-def validate_record(record, location, topic_ids):
+def validate_record(record, location, topic_ids, taxonomy=None, curated=True):
     if not isinstance(record, dict):
         raise DatasetError(f"{location} 必须是对象")
     extra = sorted(set(record) - set(REQUIRED_FIELDS))
@@ -217,6 +227,11 @@ def validate_record(record, location, topic_ids):
         raise DatasetError(f"{location}.topics 含未知议题：{', '.join(unknown_topics)}")
     if case_id in record["relatedIds"]:
         raise DatasetError(f"{location}.relatedIds 不能引用自身")
+    if taxonomy is not None:
+        try:
+            validate_taxonomy_fields(record, location, taxonomy, curated)
+        except TaxonomyError as error:
+            raise DatasetError(str(error)) from error
 
 
 def normalize_url(value):
@@ -400,14 +415,14 @@ def cross_catalog_overlap(cases):
     }
 
 
-def load_cases(topic_ids):
+def load_cases(topic_ids, taxonomy):
     cases = []
     seen_ids = {}
     for filename in CASE_FILES:
         path = CASES_DIR / filename
         for index, record in iter_case_records(path):
             location = f"{path.relative_to(ROOT)}[{index}]"
-            validate_record(record, location, topic_ids)
+            validate_record(record, location, topic_ids, taxonomy, curated=True)
             case_id = record["id"]
             if case_id in seen_ids:
                 raise DatasetError(f"案件 ID 重复：{case_id}（{seen_ids[case_id]} 与 {location}）")
@@ -562,6 +577,7 @@ def index_text(cases, topics, catalogs, overlap, stats):
         "- 机器可读导出：[`exports/cases.csv`](exports/cases.csv)、[`exports/cases.jsonl`](exports/cases.jsonl)",
         "- 字段定义：[`schema/case.schema.json`](schema/case.schema.json)",
         "- 议题表：[`schema/topics.json`](schema/topics.json)",
+        "- 分类树：[`schema/taxonomy.json`](schema/taxonomy.json)",
         "- 来源目录：[`SOURCES.md`](SOURCES.md)",
         "- 去重报告：[`DEDUP_REPORT.md`](DEDUP_REPORT.md)",
         "",
@@ -687,24 +703,27 @@ def write_if_changed(path, text, encoding):
 
 def catalog_case(record, jurisdiction, authority, procedure):
     headnote = record.get("headnote") or record.get("headnoteOrig") or record.get("titleOrig") or record["id"]
-    return {
-        "id": record["id"],
-        "jurisdiction": jurisdiction,
-        "authority": authority,
-        "procedure": procedure,
-        "caseNumber": record.get("caseNumber") or record.get("decisionNumber"),
-        "titleZh": record.get("titleZh") or record.get("decisionNumber") or record["id"],
-        "titleOrig": record.get("titleOrig") or record.get("decisionNumber") or record["id"],
-        "decisionDate": record.get("decisionDate") or record.get("caseYear"),
-        "status": record.get("status") or "Catalog record",
-        "topics": record.get("topics") or ["ex-parte-appeal"],
-        "legalBasis": record.get("legalBasis") or ["See official decision"],
-        "summaryZh": record.get("summaryZh") or "本条由批量目录导入。决定日如仅有年份，表示来源未提供完整决定日。权威文本以官方原文为准。",
-        "headnoteOrig": headnote if str(headnote).strip() else "Headnote not included in the source extract.",
-        "officialUrl": record["officialUrl"],
-        "verifiedOn": record.get("verifiedOn") or "2026-12-29",
-        "relatedIds": [],
-    }
+    classified = classify_catalog(
+        {
+            "id": record["id"],
+            "jurisdiction": jurisdiction,
+            "authority": authority,
+            "procedure": procedure,
+            "caseNumber": record.get("caseNumber") or record.get("decisionNumber"),
+            "titleZh": record.get("titleZh") or record.get("decisionNumber") or record["id"],
+            "titleOrig": record.get("titleOrig") or record.get("decisionNumber") or record["id"],
+            "decisionDate": record.get("decisionDate") or record.get("caseYear"),
+            "status": record.get("status") or "Catalog record",
+            "topics": record.get("topics") or ["ex-parte-appeal"],
+            "legalBasis": record.get("legalBasis") or ["See official decision"],
+            "summaryZh": record.get("summaryZh") or "本条由批量目录导入。决定日如仅有年份，表示来源未提供完整决定日。权威文本以官方原文为准。",
+            "headnoteOrig": headnote if str(headnote).strip() else "Headnote not included in the source extract.",
+            "officialUrl": record["officialUrl"],
+            "verifiedOn": record.get("verifiedOn") or "2026-12-29",
+            "relatedIds": [],
+        }
+    )
+    return classified
 
 
 def load_bulk_catalogs():
@@ -784,7 +803,8 @@ def merge_master(curated, ptab, epo_rows, upc):
             occupied[key] = record["id"]
 
     for record in ptab["records"]:
-        absorb(catalog_case(record, "US", record["authority"], record["procedure"]), "ptabOverlap", "ptabMerged")
+        catalog_record = catalog_case(record, "US", record["authority"], record["procedure"])
+        absorb(catalog_record, "ptabOverlap", "ptabMerged")
     for item in epo_rows:
         record = catalog_case(
             {
@@ -866,6 +886,12 @@ def check_artifacts(artifacts):
     return mismatches
 
 
+def print_coverage(stats, total):
+    print("taxonomy coverage:")
+    for field, counts in stats.items():
+        print(f"  {field}: {counts['filled']}/{total} filled, {counts['empty']} empty")
+
+
 def parse_args(argv):
     parser = argparse.ArgumentParser(description="Validate and export the CN/US/EU case dataset.")
     parser.add_argument(
@@ -882,7 +908,8 @@ def main(argv=None):
         raise DatasetError("缺少 Data/schema/case.schema.json")
     load_json(SCHEMA_PATH)
     topics = load_topics()
-    cases = load_cases(set(topics))
+    taxonomy = load_taxonomy()
+    cases = load_cases(set(topics), taxonomy)
     catalogs = {
         "guidance": load_catalog_items(
             GUIDANCE_PATH,
@@ -905,13 +932,17 @@ def main(argv=None):
                 f"{item['id']} 的 inContentDocuments 与 Content/Documents.txt 不一致"
             )
     overlap = cross_catalog_overlap(cases)
+    for record in merged:
+        validate_record(record, record["id"], set(topics), taxonomy, curated=record.get("collectionMethod") == "curated")
     artifacts = generated_artifacts(cases, topics, catalogs, overlap, merged, stats, pending, decision_points)
+    merged_coverage = coverage_stats(merged)
 
     if args.check:
         mismatches = check_artifacts(artifacts)
         if mismatches:
             raise DatasetError("；".join(mismatches))
         print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases · generated files match sources")
+        print_coverage(merged_coverage, len(merged))
         return 0
 
     changed = []
@@ -919,6 +950,7 @@ def main(argv=None):
         if write_if_changed(path, text, encoding):
             changed.append(str(path.relative_to(ROOT)))
     print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases")
+    print_coverage(merged_coverage, len(merged))
     if changed:
         print("updated: " + ", ".join(changed))
     else:

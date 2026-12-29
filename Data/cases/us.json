@@ -26,7 +26,24 @@
       "relatedIds": [
         "cn-invalidation-581892-cmet-polymorph",
         "eu-eba-g-2-21"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "scotus",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "scotus",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2023",
+      "ipcField": ""
     },
     {
       "id": "us-ksr-v-teleflex",
@@ -51,7 +68,24 @@
       "relatedIds": [
         "cn-reexamination-1927206-wzr-metallography",
         "cn-spc-2025-zhixingzhong-177-hindsight"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "scotus",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "scotus",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2007",
+      "ipcField": ""
     },
     {
       "id": "us-phillips-v-awh",
@@ -76,7 +110,24 @@
       "relatedIds": [
         "eu-eba-g-1-24",
         "cn-invalidation-588818-sofosbuvir"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "cafc",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "cafc",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2005",
+      "ipcField": ""
     },
     {
       "id": "us-ex-parte-frye",
@@ -103,7 +154,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "cn-reexamination-1927206-wzr-metallography"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "ex-parte-appeal",
+      "documentType": "ex-parte-appeal-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "ex-parte-appeal",
+        "ex-parte-appeal-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2010",
+      "ipcField": ""
     },
     {
       "id": "us-alice-v-cls-bank",
@@ -125,7 +193,24 @@
       "headnoteOrig": "Because the claims are drawn to a patent-ineligible abstract idea, they are not patent eligible under §101. The introduction of a computer into the claims does not alter the analysis.",
       "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "judicial",
+      "authorityId": "scotus",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "scotus",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2014",
+      "ipcField": ""
     },
     {
       "id": "us-tianma-v-lg-display",
@@ -152,7 +237,24 @@
       "relatedIds": [
         "us-pacificorp-v-birchtech",
         "us-realtek-v-parkervision"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "director-review",
+      "documentType": "director-review-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "director-review",
+        "director-review-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "us-pacificorp-v-birchtech",
@@ -177,7 +279,24 @@
       "relatedIds": [
         "us-tianma-v-lg-display",
         "us-light-wonder-v-evolution-malta"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "director-review",
+      "documentType": "director-review-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "director-review",
+        "director-review-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "us-light-wonder-v-evolution-malta",
@@ -202,7 +321,24 @@
       "relatedIds": [
         "us-magnolia-v-kurin",
         "us-pacificorp-v-birchtech"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "director-review",
+      "documentType": "director-review-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "director-review",
+        "director-review-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "us-magnolia-v-kurin",
@@ -227,7 +363,24 @@
       "relatedIds": [
         "us-light-wonder-v-evolution-malta",
         "us-realtek-v-parkervision"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "director-review",
+      "documentType": "director-review-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "director-review",
+        "director-review-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2026",
+      "ipcField": ""
     },
     {
       "id": "us-lifevac-v-dcstar",
@@ -252,7 +405,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-multicolor-v-brook-whittle"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "ipr",
+      "documentType": "institution-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "ipr",
+        "institution-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "us-multicolor-v-brook-whittle",
@@ -277,7 +447,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-lifevac-v-dcstar"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "pgr",
+      "documentType": "institution-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "pgr",
+        "institution-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "us-realtek-v-parkervision",
@@ -305,7 +492,24 @@
       "relatedIds": [
         "us-magnolia-v-kurin",
         "us-tianma-v-lg-display"
-      ]
+      ],
+      "authorityKind": "administrative",
+      "authorityId": "uspto-ptab",
+      "procedureId": "ipr",
+      "documentType": "institution-decision",
+      "taxonomyPath": [
+        "US",
+        "administrative",
+        "uspto-ptab",
+        "ipr",
+        "institution-decision"
+      ],
+      "effectLevel": "precedential-informative",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2025",
+      "ipcField": ""
     },
     {
       "id": "us-sas-institute-v-iancu",
@@ -328,7 +532,24 @@
       "headnoteOrig": "When the Patent Office institutes an inter partes review, it must decide the patentability of all of the claims the petitioner has challenged.",
       "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-584/pdf/USREPORTS-584-357.pdf",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [],
+      "authorityKind": "judicial",
+      "authorityId": "scotus",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "scotus",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2018",
+      "ipcField": ""
     },
     {
       "id": "us-united-states-v-arthrex",
@@ -353,7 +574,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-sas-institute-v-iancu"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "scotus",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "scotus",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2021",
+      "ipcField": ""
     },
     {
       "id": "us-lkq-v-gm",
@@ -378,7 +616,24 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-ksr-v-teleflex"
-      ]
+      ],
+      "authorityKind": "judicial",
+      "authorityId": "cafc",
+      "procedureId": "appeal",
+      "documentType": "opinion",
+      "taxonomyPath": [
+        "US",
+        "judicial",
+        "cafc",
+        "appeal",
+        "opinion"
+      ],
+      "effectLevel": "ordinary",
+      "outcome": "revoked-remanded",
+      "patentType": "",
+      "collectionMethod": "curated",
+      "year": "2024",
+      "ipcField": ""
     }
   ]
 }

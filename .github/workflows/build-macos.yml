@@ -9,6 +9,8 @@ on:
       - "Data/schema/topics.json"
       - "Data/cases/**"
       - "Data/exports/all_cases_merged.jsonl"
+      - "Data/schema/taxonomy.json"
+      - "Data/fulltext/**"
       - ".github/workflows/build-macos.yml"
   push:
     paths:
@@ -18,6 +20,8 @@ on:
       - "Data/schema/topics.json"
       - "Data/cases/**"
       - "Data/exports/all_cases_merged.jsonl"
+      - "Data/schema/taxonomy.json"
+      - "Data/fulltext/**"
       - ".github/workflows/build-macos.yml"
 
 jobs:

@@ -8,8 +8,9 @@
 - **离线阅读与页码定位。** 完整资料集含 34 份 PDF、7,531 页，涵盖 35 U.S.C.、37 CFR、MPEP 选编、EPC、EPO 审查指南和判例汇编，并收录部分 UPC 和 PCT 资料。命中后在右侧打开对应页，匹配到文本时高亮。条目提供来源链接，原件标注发布机构与版本。
 - **相关资料。** 部分条文、判例和指南标有「判决引用」或「同主题」链接，可在检索后继续查阅相关材料。例如从 *Phillips v. AWH* 切到 EPO *G 1/24* 或 EPC 第 69 条。
 - **PTAB 裁决目录。** 2026 年 11 月 19 日的项目快照整理了 346 条记录，含 53 条撤销指定记录。支持按案名、案号、议题或 Paper No. 查找，按条目提供 USPTO 文件或官方目录链接。独立网页还支持按指定状态筛选、按裁决日期或案名排序。克隆后可直接在浏览器打开 [`Content/PTAB Links/index.html`](Content/PTAB%20Links/index.html)。访问官网链接时需要联网。
-- **无效与复审案件。** App 顶部可切换到「无效与复审」，浏览 `Data/` 中的精选案件和合并主库。支持按中国、美国、欧洲专利局、统一专利法院筛选，并按关键词、案号或议题检索。详情页显示中文摘要和官方来源链接。
-- **离线 HTML 阅读。** 在 Windows、macOS 或 Linux 上可直接双击打开 [`Web/index.html`](Web/index.html)。页面内嵌全部合并记录，支持法域、来源类型、关键词、案号、议题筛选和按日期排序，并列出 34 份法规与指南 PDF 的官方链接以及既有 PTAB 目录入口。无需服务器，也不依赖外部 CDN。
+- **无效与复审案件。** App 顶部可切换到「无效与复审」，浏览 `Data/` 中的精选案件和合并主库。左侧按法域、机关类别、机关、程序和文书类型展开分类树，并可用效力层级、结果、专利类型等标签筛选。详情页显示中文摘要和官方来源链接。
+- **全文阅读。** 34 份法规与指南 PDF，以及官方链接为 PDF 的精选案件，已提取为 [`Data/fulltext/`](Data/fulltext/) 中的文本。扫描页使用 OCR，并标注「OCR识别，以原文为准」。App 的「全文阅读」分区和 [`Web/docs/`](Web/docs/) 都直接读取这些仓库内文件。
+- **离线 HTML 阅读。** 在 Windows、macOS 或 Linux 上可直接双击打开 [`Web/index.html`](Web/index.html)。页面内嵌全部合并记录，左侧有案件分类树和单独的「法规与指南」树，并支持标签筛选、关键词、案号、议题搜索和按日期排序。全文页通过相对链接打开，下载整个文件夹后仍可离线阅读。无需服务器，也不依赖外部 CDN。
 
 可以先搜「充分公开」。结果包括 35 U.S.C. § 112(a)、*Amgen v. Sanofi* 和 EPC 第 83 条。点开 *Amgen* 阅读判决原文，再通过「相关资料」返回条文。
 
@@ -45,9 +46,13 @@ python3 -B Scripts/build_case_dataset.py --check
 跨平台阅读请打开 [`Web/index.html`](Web/index.html)。更新 `Data/`、文档清单或 PTAB 目录后，在仓库根目录重新生成并校验该页：
 
 ```bash
+python3 -B Scripts/extract_fulltext.py
+python3 -B Scripts/extract_fulltext.py --check
 python3 -B Scripts/build_html_reader.py
 python3 -B Scripts/build_html_reader.py --check
 ```
+
+全文提取需要系统中的 `pdftotext`、`pdftoppm` 和 `tesseract`。生成后的文本全部提交在仓库中，克隆或下载 ZIP 后即可阅读，不依赖 GitHub Release。
 
 该 HTML 可直接作为静态首页，但本仓库未启用 GitHub Pages。macOS App 仍按上文脚本构建；构建时会把 `Data/` 中的议题表、精选案件和合并主库一并打包。
 

@@ -18,3 +18,6 @@ __pycache__/
 
 # Generated at build time
 /Sources/PatentPractice/Resources/References.json
+
+# Downloaded PDF cache for full-text extraction
+/.cache/

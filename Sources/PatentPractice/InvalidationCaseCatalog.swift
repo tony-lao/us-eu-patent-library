@@ -57,6 +57,17 @@ struct InvalidationCase: Decodable, Identifiable, Hashable {
     let officialUrl: URL
     let verifiedOn: String
     let relatedIds: [String]
+    let authorityKind: String?
+    let authorityId: String?
+    let procedureId: String?
+    let documentType: String?
+    let taxonomyPath: [String]?
+    let effectLevel: String?
+    let outcome: String?
+    let patentType: String?
+    let collectionMethod: String?
+    let year: String?
+    let ipcField: String?
 
     var jurisdictionLabel: String {
         InvalidationJurisdiction(rawValue: jurisdiction)?.titleZH ?? jurisdiction
@@ -132,13 +143,28 @@ struct InvalidationCaseCatalog {
         query: String,
         jurisdiction: InvalidationJurisdiction?,
         source: InvalidationSourceKind?,
-        topic: String?
+        topic: String?,
+        pathPrefix: [String] = [],
+        effectLevel: String? = nil,
+        outcome: String? = nil,
+        patentType: String? = nil,
+        year: String? = nil
     ) -> [InvalidationCase] {
         let needle = query.trimmingCharacters(in: .whitespacesAndNewlines).localizedLowercase
         return records.filter { record in
             if let jurisdiction, record.jurisdiction != jurisdiction.rawValue { return false }
             if let source, sourceKind(for: record) != source { return false }
             if let topic, !record.topics.contains(topic) { return false }
+            if let effectLevel, record.effectLevel != effectLevel { return false }
+            if let outcome, record.outcome != outcome { return false }
+            if let patentType, record.patentType != patentType { return false }
+            if let year, record.year != year { return false }
+            if !pathPrefix.isEmpty {
+                let path = record.taxonomyPath ?? [record.jurisdiction]
+                if path.count < pathPrefix.count || Array(path.prefix(pathPrefix.count)) != pathPrefix {
+                    return false
+                }
+            }
             guard !needle.isEmpty else { return true }
             return searchIndex[record.id]?.contains(needle) == true
         }
@@ -189,6 +215,9 @@ struct InvalidationCaseCatalog {
 
     private static func resourceURL(name: String, extension ext: String) throws -> URL {
         if let url = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "InvalidationData") {
+            return url
+        }
+        if let url = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Fulltext") {
             return url
         }
         if let url = Bundle.main.url(forResource: name, withExtension: ext) {

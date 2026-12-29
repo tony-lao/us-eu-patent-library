@@ -27,6 +27,23 @@ open './美欧专利法规与判例库.app'
 
 App 使用 SwiftUI 和 PDFKit。出处、文档版本、原文页码、精选判例和 PTAB 目录分别由纯文本或 JSON 文件维护。添加或更新资料时，请提供发布机构的链接、条文号或案号，以及适用的文件版本。 [法规与判例更新指南](法规与判例更新指南.md)
 
+## 跨平台无效与复审先例数据
+
+仓库另提供一套不依赖 macOS App 的中美欧专利无效与复审先例数据，便于在 Windows、macOS、Linux 和云端协作维护。按法域浏览见 [`Data/INDEX.md`](Data/INDEX.md)。字段定义见 [`Data/schema/case.schema.json`](Data/schema/case.schema.json)，跨法域议题表见 [`Data/schema/topics.json`](Data/schema/topics.json)，官方公开入口见 [`Data/SOURCES.md`](Data/SOURCES.md)。
+
+源记录按法域放在 `Data/cases/cn.json`、`Data/cases/us.json` 和 `Data/cases/eu.json`。官方法规指引、开源数据集和 EPO 扩大委员会要旨目录放在 `Data/catalogs/`。去重结果见 [`Data/DEDUP_REPORT.md`](Data/DEDUP_REPORT.md)。在仓库根目录运行以下命令，可校验记录并生成 CSV 与 JSONL 导出：
+
+```bash
+python3 -B Scripts/build_case_dataset.py
+python3 -B Scripts/build_case_dataset.py --check
+```
+
+`Data/exports/cases.csv` 和 `cases.jsonl` 只导出精选案件。全量去重合并结果在 `Data/exports/all_cases_merged.csv` 与 `all_cases_merged.jsonl`。CSV 使用 UTF-8 BOM，便于 Excel 显示中文。触及 `Data/`、`Scripts/build_case_dataset.py` 或 `Scripts/import_epo_headnotes.py` 的拉取请求和推送会运行云端校验工作流。中文摘要只作检索辅助，案件内容以官方原文为准。
+
+原始批量数据不全部放入仓库。维护者可手动运行 [`.github/workflows/release-raw-data.yml`](.github/workflows/release-raw-data.yml)，按 `data-YYYY-MM` 打包 Zenodo CSV、EPO BDDS 产品元数据、校验和以及合并导出。工作流默认只打包；只有把 `publish` 设为 true 时才创建 GitHub Release。各资产的来源、许可和复现脚本见 [`Data/SOURCES.md`](Data/SOURCES.md)。
+
+USPTO PTAB ODP 全量导入接口已预留，但尚未启用。[`Scripts/import_ptab_odp.py`](Scripts/import_ptab_odp.py) 读取环境变量 `USPTO_ODP_API_KEY`，默认不访问线上 API。[`.github/workflows/import-ptab-odp.yml`](.github/workflows/import-ptab-odp.yml) 只能手动触发，当前会在请求发出前停止。本批没有写入任何 ODP 数据。
+
 ## 许可
 
 本项目原创源码和文档采用 [MIT 许可证](LICENSE)。第三方公文、裁决、引文及其他来源材料适用其原有权利和使用条件。仓库提供官方来源清单，PDF 由用户从对应发布机构获取。

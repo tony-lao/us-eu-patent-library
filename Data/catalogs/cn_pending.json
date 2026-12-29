@@ -1,0 +1,581 @@
+{
+  "verifiedOn": "2026-12-29",
+  "noteZh": "待核验清单。这里的记录尚未同时确认决定号和决定日，不进入 Data/cases，也不进入合并主库。",
+  "itemCount": 72,
+  "items": [
+    {
+      "id": "cn-pending-2024-case-8",
+      "titleZh": "2024年度案例八：涂装后耐蚀性优异的热压成形的高强度部件及其制造方法",
+      "decisionNumbers": [
+        "567474"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200005.html",
+      "decisionPdf": "https://www.cnipa.gov.cn/module/download/downfile.jsp?classid=0&filename=b206da59c6e84a5e929cfefda90d1d3a.pdf",
+      "reasonZh": "决定书为扫描件。文本层为空，光学识别能读出第567474号，但决定日字段无法稳定读出完整日期，故不写入精选库。"
+    },
+    {
+      "id": "cn-pending-spc-1287",
+      "titleZh": "专利无效宣告请求审查程序中行政机关可以依职权审查本国优先权",
+      "decisionNumbers": [
+        "（2024）最高法知行终1287号"
+      ],
+      "officialUrl": "https://ipc.court.gov.cn/zh-cn/news/view-5468.html",
+      "reasonZh": "最高人民法院知识产权法庭裁判要旨页载有案号和裁判要点，但该页未载明判决日期，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-yian-569528",
+      "titleZh": "《以案说法》2026年修订汇总稿所引第569528号决定",
+      "decisionNumbers": [
+        "569528"
+      ],
+      "applicationOrPatent": "202211472899.8",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2026/12/15/art_3759_209729.html",
+      "reasonZh": "修订汇总稿载有决定号和申请号或专利号，但未载决定日，且本次未取得对应决定书文本，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-020",
+      "titleZh": "案例十：“GLF71301”集成电路布图设计专有权撤销请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2025/6/6/art_2648_200002.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-022",
+      "titleZh": "【十大案件】“食物容器和吸引增强注意力的装置和方法”发明专利申请复审请求案",
+      "decisionNumbers": [
+        "1373038"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2024/8/13/art_2648_194170.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-044",
+      "titleZh": "【十大案件】“一种建立废钢等级划分神经网络模型方法”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "55072"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186538.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-045",
+      "titleZh": "【十大案件】“电动平衡车及其支撑盖体、启动方法、转弯方法”发明专利权无效宣告请求系列案",
+      "decisionNumbers": [
+        "57433"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/7/25/art_2648_186537.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-046",
+      "titleZh": "【十大案件】“汽车”外观设计专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/7/5/art_2648_186115.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-048",
+      "titleZh": "【十大案件】“作为血清素再摄取抑制剂的苯基哌嗪衍生物”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "54793"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185803.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-050",
+      "titleZh": "【十大案件】“一种电极片及含有该电极片的锂离子电池”发明专利权无效宣告请求系列案",
+      "decisionNumbers": [
+        "59830"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/6/20/art_2648_185801.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-056",
+      "titleZh": "【十大案件】评析“仪表机壳”外观设计专利权无效案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/7/6/art_2648_176403.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-057",
+      "titleZh": "【十大案件】评析“图像传感器CS3825C”集成电路布图设计专有权撤销程序案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/6/29/art_2648_176266.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-060",
+      "titleZh": "【十大案件】评析“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效案",
+      "decisionNumbers": [
+        "33159"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/6/8/art_2648_175938.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-063",
+      "titleZh": "【十大案件】“活接接头”实用新型专利权无效宣告请求案",
+      "decisionNumbers": [
+        "47498"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175769.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-065",
+      "titleZh": "【十大案件】“防爆装置”实用新型专利权无效宣告请求系列案",
+      "decisionNumbers": [
+        "50838"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175767.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-066",
+      "titleZh": "【十大案件】“仪表机壳”外观设计专利权无效宣告请求案",
+      "decisionNumbers": [
+        "44432"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175766.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-067",
+      "titleZh": "【十大案件】“图像传感器CS3825C”集成电路布图设计专有权撤销程序案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175765.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-068",
+      "titleZh": "【十大案件】“轴流风轮”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "50181"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175764.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-069",
+      "titleZh": "【十大案件】“左心耳封堵器”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "52508"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175763.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-070",
+      "titleZh": "【十大案件】“通过图像采集获取网络连接的数据传输方式及其系统”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "33195"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175762.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-071",
+      "titleZh": "【十大案件】“被取代的多环性氨基甲酰基吡啶酮衍生物的前药”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "47328"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2022/4/27/art_2648_175761.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-074",
+      "titleZh": "【十大案件】评析“平针针织机”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "47197"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/7/14/art_2648_167399.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-077",
+      "titleZh": "【十大案件】评析“丁苯酞环糊精或环糊精衍生物包合物及其制备方法和用途”发明专利权无效宣告请求案技术效果如何影响药品创造性评判？",
+      "decisionNumbers": [
+        "43478"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/6/24/art_2648_167396.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-079",
+      "titleZh": "【十大案件】评析“无线通信系统”发明专利无效案无效程序中与权利要求修改相关的问题",
+      "decisionNumbers": [
+        "46741"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/6/11/art_2648_167394.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-081",
+      "titleZh": "【十大案件】评析“使用直流电源的分布式功率收集系统”发明专利无效宣告请求系列案权利要求的理解和创造性技术启示的判断",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/5/28/art_2648_166728.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-082",
+      "titleZh": "【十大案件】评析“β-阻断剂在制备用于治疗血管瘤药物中的用途”专利权无效宣告请求案对制药用途发明予以合理理解和客观评判",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/5/21/art_2648_166727.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-085",
+      "titleZh": "【十大案件】“一种移动电源的租借方法、系统及租借终端”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "44984"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166724.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-087",
+      "titleZh": "【十大案件】“用于移动通信终端的图形用户界面”外观设计专利权无效宣告请求案",
+      "decisionNumbers": [
+        "44582"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166722.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-090",
+      "titleZh": "【十大案件】“板材上下料装置及手机玻璃加工中心”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "35297"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166719.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-091",
+      "titleZh": "【十大案件】“利用直流/DC电源的分布式功率收集系统”发明专利权无效宣告请求系列案",
+      "decisionNumbers": [
+        "47400"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166718.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-092",
+      "titleZh": "【十大案件】“β-阻断剂在制备用于治疗血管瘤药物中的用途”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "46004"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/30/art_2648_166717.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-093",
+      "titleZh": "2020年度专利复审无效十大案件发布",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2021/4/26/art_2648_166716.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-094",
+      "titleZh": "【十大案件】评析“一种改善接触孔插塞氧化物凹陷的工艺方法”发明专利申请复审请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/7/17/art_2648_166715.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-095",
+      "titleZh": "【十大案件】评析“一种产生按压声音的键盘开关”无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/7/2/art_2648_166714.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-098",
+      "titleZh": "【十大案件】评析“用于移动通信设备的图形用户界面（分享）”的外观设计专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/6/11/art_2648_166711.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-099",
+      "titleZh": "【十大案件】评析“餐馆服务系统”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "41958"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/6/3/art_2648_166710.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-102",
+      "titleZh": "【十大案件】评析“发光装置及显示装置”发明专利无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/5/18/art_2648_166707.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-103",
+      "titleZh": "【十大案件】“发光装置及显示装置”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "33344"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166706.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-105",
+      "titleZh": "【十大案件】“用于传送上行链路信号的方法”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "39900"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166704.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-106",
+      "titleZh": "【十大案件】“用于治疗糖尿病的二肽基肽酶抑制剂”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166703.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-108",
+      "titleZh": "【十大案件】“用于移动通信设备的图形用户界面（分享）”外观设计专利权无效宣告请求案",
+      "decisionNumbers": [
+        "41733"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166701.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-109",
+      "titleZh": "【十大案件】“多旋翼无人飞行器”实用新型专利权无效宣告请求案",
+      "decisionNumbers": [
+        "35449"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166700.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-110",
+      "titleZh": "【十大案件】“一种旋流干煤粉气化炉”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "39289"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166699.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-111",
+      "titleZh": "【十大案件】“一种产生按压声音的键盘开关”实用新型专利权无效宣告请求案",
+      "decisionNumbers": [
+        "40870"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/29/art_2648_166698.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-113",
+      "titleZh": "2019年度专利复审无效十大案件发布",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/4/26/art_2648_166696.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-115",
+      "titleZh": "【十大案件】评析“具有改变性质的葡糖淀粉酶变体”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2019/7/2/art_2648_166694.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-116",
+      "titleZh": "【十大案件】评析“电动独轮自行车”发明专利权无效宣告请求案",
+      "decisionNumbers": [
+        "36591"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2019/6/27/art_2648_166693.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-121",
+      "titleZh": "【十大案件】评析“作为抗病毒化合物的缩合的咪唑基咪唑”发明专利无效宣告请求案",
+      "decisionNumbers": [
+        "38394"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2019/5/22/art_2648_166688.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-124",
+      "titleZh": "【十大案件】评析含中药成分的面膜系列复审请求案 技术效果的确认对创造性评判的影响",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/7/12/art_2648_166674.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-125",
+      "titleZh": "【十大案件】评析“一种背光模组及液晶显示器件”发明专利申请复审请求案 以最接近现有技术为起点 综合判断发明是否显而易见",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/7/4/art_2648_166673.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-127",
+      "titleZh": "【十大案件】评析“一种物理认证方法及一种电子装置”发明专利无效案 权利要求保护范围的理解对创造性判断的影响",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/6/22/art_2648_166671.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-130",
+      "titleZh": "【十大案件】评析“互联网门禁临时用户授权装置和方法”发明专利权无效案 如何审查域外书籍证据的真实性",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/5/25/art_2648_166668.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-131",
+      "titleZh": "【十大案件】评析“含有缬沙坦和NEP抑制剂的药物组合物”发明专利权无效案 申请日后补交实验数据的审查标准",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/5/18/art_2648_166667.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-132",
+      "titleZh": "【十大案件】评析“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利无效案 公证书缘何未予考虑？",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/5/14/art_2648_166666.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-133",
+      "titleZh": "【十大案件】评析“一种可应用于终端组件显示的处理方法和用户设备”发明专利无效案 如何准确理解权利要求？",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/5/10/art_2648_166665.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-134",
+      "titleZh": "创造性判断回归技术本质",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166664.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-135",
+      "titleZh": "无效程序中证据认定的相关问题",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166663.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-137",
+      "titleZh": "“烟酰胺类衍生物的甲磺酸盐A晶型及其制备方法和应用”",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166661.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-139",
+      "titleZh": "权利要求理解和互联网证据认定",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166659.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-143",
+      "titleZh": "一种白芨营养面贴膜用乳液、面贴膜及其制备方法",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/4/26/art_2648_166655.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-145",
+      "titleZh": "评析“新型摄像导轨”实用新型专利权无效宣告请求案——创造性判断中对专业技术术语的考量",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2018/1/8/art_2648_166652.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-147",
+      "titleZh": "发明构思对于界定权利要求保护范围的影响——评析“缝纫机”发明专利无效案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/12/13/art_2648_166650.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-148",
+      "titleZh": "创造性评价中补充实验证据的审查",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/12/7/art_2648_166648.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-151",
+      "titleZh": "如何认定网络证据的真实性和公开日期",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/11/30/art_2648_166645.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-152",
+      "titleZh": "10、“通过在解锁图像上执行姿态来解锁设备”复审请求案",
+      "decisionNumbers": [
+        "109833"
+      ],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166643.html",
+      "reasonZh": "官方个案页或评析页可以检索到，但决定日未能从决定书或官方页面稳定确认，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-153",
+      "titleZh": "9、“越野车（陆风E32车型）”外观设计专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166642.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-155",
+      "titleZh": "7、“载体装置”实用新型专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166640.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-157",
+      "titleZh": "4、“主轴电机”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166638.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-158",
+      "titleZh": "3、“一种向应用程序输入艺术字/图形的方法及系统”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166637.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-159",
+      "titleZh": "2、“缝纫机”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166636.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-160",
+      "titleZh": "1、“一种无线局域网移动设备安全接入及数据保密通信的方法”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166635.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    },
+    {
+      "id": "cn-pending-161",
+      "titleZh": "5、“取代的2-(2,6-二氧哌啶-3-基)-邻苯二甲酰亚胺和-1-氧异二氢吲哚及降低肿瘤坏死因子α的方法”发明专利权无效宣告请求案",
+      "decisionNumbers": [],
+      "officialUrl": "https://www.cnipa.gov.cn/art/2017/9/27/art_2648_166634.html",
+      "reasonZh": "官方页面未稳定读出决定号和决定日，故未写入精选库。"
+    }
+  ]
+}

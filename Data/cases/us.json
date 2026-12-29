@@ -1,0 +1,384 @@
+{
+  "jurisdictionFile": "US",
+  "verifiedOn": "2026-12-29",
+  "noteZh": "美国精选样本包括最高法院、联邦巡回上诉法院和已核验的 PTAB 先例。其余 PTAB 目录记录见 Data/catalogs/us_ptab_catalog.json。",
+  "cases": [
+    {
+      "id": "us-amgen-v-sanofi",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · enablement",
+      "caseNumber": "No. 21-757; 598 U.S. 594 (2023)",
+      "titleZh": "安进公司诉赛诺菲公司案",
+      "titleOrig": "Amgen Inc. v. Sanofi",
+      "decisionDate": "2023-05-18",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 112(a)"
+      ],
+      "summaryZh": "最高法院一致维持联邦巡回上诉法院判决，认定 Amgen 未能使本领域技术人员实施其权利要求所覆盖的全部抗体。权利要求以结合特定 PCSK9 残基并阻断 PCSK9 与 LDL 受体结合的功能界定整个抗体属；说明书虽记载 26 个抗体的氨基酸序列及寻找其他功能抗体的方法，但仍不足以使整个权利要求范围得到实施。判决重申：权利要求主张的范围越广，说明书需要使技术人员能够实施的范围也越广。",
+      "headnoteOrig": "The courts below correctly concluded that Amgen failed “to enable any person skilled in the art . . . to make and use the [invention]” as defined by the relevant claims.",
+      "officialUrl": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-invalidation-581892-cmet-polymorph",
+        "eu-eba-g-2-21"
+      ]
+    },
+    {
+      "id": "us-ksr-v-teleflex",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · obviousness",
+      "caseNumber": "No. 04-1350; 550 U.S. 398 (2007)",
+      "titleZh": "KSR国际公司诉泰利福公司案",
+      "titleOrig": "KSR International Co. v. Teleflex Inc.",
+      "decisionDate": "2007-04-30",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 103"
+      ],
+      "summaryZh": "最高法院认为联邦巡回上诉法院以狭窄、僵硬的方式适用 teaching-suggestion-motivation 测试，不符合 35 U.S.C. § 103 及本院先例。显而易见性判断应回到 Graham 框架，考虑本领域普通技术人员的常识、市场需求和已知要素的可预见组合。将现有可获得的传感器安装到 Asano 踏板的固定枢轴上，属于普通技术人员能够完成且效果可预见的设计步骤，因此 Engelgau 专利权利要求 4 因显而易见而无效。",
+      "headnoteOrig": "The Federal Circuit addressed the obviousness question in a narrow, rigid manner inconsistent with §103 and this Court’s precedents. KSR provided convincing evidence that mounting an available sensor on a fixed pivot point of the Asano pedal was a design step well within the grasp of a person of ordinary skill in the relevant art and that the benefit of doing so would be obvious.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-reexamination-1927206-wzr-metallography",
+        "cn-spc-2025-zhixingzhong-177-hindsight"
+      ]
+    },
+    {
+      "id": "us-phillips-v-awh",
+      "jurisdiction": "US",
+      "authority": "United States Court of Appeals for the Federal Circuit",
+      "procedure": "En banc claim construction appeal",
+      "caseNumber": "Nos. 03-1269, 03-1286; 415 F.3d 1303 (Fed. Cir. 2005) (en banc)",
+      "titleZh": "菲利普斯诉AWH公司案",
+      "titleOrig": "Phillips v. AWH Corp.",
+      "decisionDate": "2005-07-12",
+      "status": "En banc decision · Federal Circuit",
+      "topics": [
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 112"
+      ],
+      "summaryZh": "联邦巡回上诉法院全席判决重申，权利要求术语应赋予其在发明所属领域普通技术人员理解下的通常含义，该含义结合专利说明书、附图和审查档案等内部证据确定。说明书始终是理解争议术语的高度相关证据；法院同时警告，不得把权利要求限制在说明书实施例上，也不得脱离权利要求文本本身。",
+      "headnoteOrig": "The specification is always highly relevant to the claim construction analysis. Usually, it is dispositive; it is the single best guide to the meaning of a disputed term.",
+      "officialUrl": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "cn-invalidation-588818-sofosbuvir"
+      ]
+    },
+    {
+      "id": "us-ex-parte-frye",
+      "jurisdiction": "US",
+      "authority": "USPTO Board of Patent Appeals and Interferences",
+      "procedure": "Ex parte appeal",
+      "caseNumber": "Appeal 2009-006013",
+      "titleZh": "Frye单方上诉案",
+      "titleOrig": "Ex parte Frye",
+      "decisionDate": "2010-02-26",
+      "status": "Precedential · BPAI",
+      "topics": [
+        "ex-parte-appeal",
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 6(b)",
+        "35 U.S.C. § 134",
+        "37 C.F.R. § 41.37"
+      ],
+      "summaryZh": "美国专利商标局上诉委员会先例性决定明确，单方上诉中委员会根据上诉人指出的争点审查审查员驳回是否存在错误。上诉人未提出的论点或未争议的驳回方面，委员会一般不予主动审查。本案中，委员会根据上诉人提出的争点撤销了显而易见性驳回。",
+      "headnoteOrig": "The panel then reviews the obviousness rejection for error based upon the issues identified by appellant, and in light of the arguments and evidence produced thereon.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-reexamination-1927206-wzr-metallography"
+      ]
+    },
+    {
+      "id": "us-alice-v-cls-bank",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Patent infringement appeal · subject-matter eligibility",
+      "caseNumber": "No. 13-298; 573 U.S. 208 (2014)",
+      "titleZh": "爱丽丝公司诉CLS银行国际案",
+      "titleOrig": "Alice Corp. v. CLS Bank International",
+      "decisionDate": "2014-06-19",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "patentable-subject-matter"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 101"
+      ],
+      "summaryZh": "最高法院一致认定涉案权利要求指向以第三方中介降低结算风险的抽象概念，属于 35 U.S.C. § 101 的默示例外。仅以通用计算机实施该抽象概念，无论是方法、系统还是介质权利要求，都不能将其转化为适格的专利客体。仅仅在抽象思想上附加“用计算机实现”，不足以提供可专利的发明构思。",
+      "headnoteOrig": "Because the claims are drawn to a patent-ineligible abstract idea, they are not patent eligible under §101. The introduction of a computer into the claims does not alter the analysis.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "us-tianma-v-lg-display",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-01579, Paper 12",
+      "titleZh": "天马微电子诉乐金显示案",
+      "titleOrig": "Tianma Microelectronics Co., Ltd. v. LG Display Co., Ltd.",
+      "decisionDate": "2026-03-18",
+      "status": "Precedential · Director Review · designated 2026-03-18",
+      "topics": [
+        "petitioner-standing",
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 311(a)",
+        "35 U.S.C. § 312(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定认定，外国政府不得作为 AIA 程序的请求人。请求人若未提供充分的论述和证据，使专利局能够判断请求书是否识别了全部实际利益方，已作出的立案决定可被撤销并拒绝立案。该决定于 2026 年 3 月 18 日作出并同日指定为先例。",
+      "headnoteOrig": "AIA § 312(a) — holding that a foreign government is not permitted to be a petitioner in an AIA proceeding, and vacating and denying institution where Petitioner has not provided sufficient argument and evidence for the Office to determine whether the Petition identifies all RPIs.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-pacificorp-v-birchtech",
+        "us-realtek-v-parkervision"
+      ]
+    },
+    {
+      "id": "us-pacificorp-v-birchtech",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-00687, IPR2025-00688, IPR2025-00717, IPR2025-00718, Paper 40",
+      "titleZh": "PacifiCorp诉Birchtech案",
+      "titleOrig": "PacifiCorp v. Birchtech Corp.",
+      "decisionDate": "2026-01-12",
+      "status": "Precedential · Director Review · designated 2026-01-12",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定撤销了对同一专利两份平行请求的立案。两份请求针对相同权利要求，但分别依据不同的优先权日主张现有技术。决定指出，此种情形下委员会通常最多应对每件专利的一份请求立案，并在必要时裁决优先权争议。该决定于 2026 年 1 月 12 日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — vacating decisions granting institution of two parallel petitions where the petitions each challenge the same claims under different priority dates for the challenged patents, and remanding for the Board to institute at most one petition challenging each patent, and decide the priority issue if necessary.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-tianma-v-lg-display",
+        "us-light-wonder-v-evolution-malta"
+      ]
+    },
+    {
+      "id": "us-light-wonder-v-evolution-malta",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-01072, IPR2025-01073, IPR2025-01078, Paper 30",
+      "titleZh": "Light & Wonder诉Evolution Malta案",
+      "titleOrig": "Light & Wonder, Inc. v. Evolution Malta Ltd.",
+      "decisionDate": "2026-06-22",
+      "status": "Precedential · Director Review · designated 2026-06-22",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定处理对立案决定提出 Director Review 的期限，指出可予延长的例外情形，并在地区法院已认定被挑战权利要求无效后撤销立案。该决定于2026年6月22日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — waiving deadline for filing requests for Director Review of decisions to institute to 30 days, identifying exceptional circumstances for further extending the deadline for Director Review requests of institution decisions, and vacating institution because a district court has already found the challenged claims invalid.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-magnolia-v-kurin",
+        "us-pacificorp-v-birchtech"
+      ]
+    },
+    {
+      "id": "us-magnolia-v-kurin",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2026-00097, Paper 17",
+      "titleZh": "Magnolia Medical诉Kurin案",
+      "titleOrig": "Magnolia Medical Technologies, Inc. v. Kurin, Inc.",
+      "decisionDate": "2026-05-14",
+      "status": "Precedential · Director Review · designated 2026-05-14",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定说明行使立案裁量的标准，包括 AIA 复审的国会意图；当请求人使用 AIA 复审与该意图相悖时，裁量驳回立案。该决定于2026年5月14日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — Explaining the standard for exercising discretion, including Congressional intent behind AIA reviews, and discretionarily denying institution where Petitioner’s use of an AIA review is counter to that intent.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-light-wonder-v-evolution-malta",
+        "us-realtek-v-parkervision"
+      ]
+    },
+    {
+      "id": "us-lifevac-v-dcstar",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Inter partes review · discretionary institution",
+      "caseNumber": "IPR2025-00454, Paper 11",
+      "titleZh": "LifeVac诉DCSTAR案",
+      "titleOrig": "LifeVac LLC v. DCSTAR Inc.",
+      "decisionDate": "2025-07-11",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 325(d)"
+      ],
+      "summaryZh": "局长决定未裁量驳回 IPR 立案。请求人此前提出的 PGR 未被立案，且未产生最终书面决定。决定指出，在先前 PGR 未立案时，通常不会仅因此对后续 IPR 作裁量驳回；本案也不适用第325(d)条裁量驳回。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA - Declining to discretionarily deny institution of an IPR where Petitioner filed an earlier PGR that was denied institution.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-multicolor-v-brook-whittle"
+      ]
+    },
+    {
+      "id": "us-multicolor-v-brook-whittle",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Post-grant review · discretionary institution",
+      "caseNumber": "PGR2025-00025, Paper 10",
+      "titleZh": "Multi-Color诉Brook & Whittle案",
+      "titleOrig": "Multi-Color Corp. v. Brook & Whittle Ltd.",
+      "decisionDate": "2025-07-16",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 324(a)",
+        "35 U.S.C. § 321(c)"
+      ],
+      "summaryZh": "局长决定未裁量驳回 PGR 立案，并说明授权后复审因须在授权后九个月内提出、接近审查且权利预期尚未稳固而受到鼓励。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA – Declining to discretionarily deny institution of a PGR petition, explaining that petitions for post-grant review are favored.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-lifevac-v-dcstar"
+      ]
+    },
+    {
+      "id": "us-realtek-v-parkervision",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Inter partes review · discretionary institution",
+      "caseNumber": "IPR2025-00324, IPR2025-00325, Paper 11",
+      "titleZh": "Realtek诉ParkerVision案",
+      "titleOrig": "Realtek Semiconductor Corp. v. ParkerVision, Inc.",
+      "decisionDate": "2025-06-25",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution",
+        "petitioner-standing"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 315(b)",
+        "35 U.S.C. § 315(c)"
+      ],
+      "summaryZh": "局长决定裁量驳回立案。Realtek 在一年期限届满后提交模仿已立案程序的请求并寻求加入。决定指出，尽管第315(b)条允许被时间禁止的当事人为加入而提出请求，但此类请求仅在例外情形下才应继续；本案不存在例外情形。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA – Discretionarily denying institution, explaining that Petitions filed by time-barred parties should proceed only in exceptional circumstances.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-magnolia-v-kurin",
+        "us-tianma-v-lg-display"
+      ]
+    },
+    {
+      "id": "us-sas-institute-v-iancu",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Inter partes review appeal",
+      "caseNumber": "No. 16-969; 584 U.S. 357 (2018)",
+      "titleZh": "SAS研究所诉Iancu案",
+      "titleOrig": "SAS Institute Inc. v. Iancu",
+      "decisionDate": "2018-04-24",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314",
+        "35 U.S.C. § 318(a)"
+      ],
+      "summaryZh": "最高法院于2018年4月24日判决，专利局一旦对多方复审立案，就必须对请求人挑战的全部权利要求作出可专利性决定，不能只对部分权利要求立案审理。",
+      "headnoteOrig": "When the Patent Office institutes an inter partes review, it must decide the patentability of all of the claims the petitioner has challenged.",
+      "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-584/pdf/USREPORTS-584-357.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "us-united-states-v-arthrex",
+      "jurisdiction": "US",
+      "authority": "Supreme Court of the United States",
+      "procedure": "Inter partes review appeal · Appointments Clause",
+      "caseNumber": "No. 19-1434; 594 U.S. 1 (2021)",
+      "titleZh": "美国诉Arthrex案",
+      "titleOrig": "United States v. Arthrex, Inc.",
+      "decisionDate": "2021-06-21",
+      "status": "Final judgment · Supreme Court",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "U.S. Const. art. II, § 2, cl. 2",
+        "35 U.S.C. § 6"
+      ],
+      "summaryZh": "最高法院于2021年6月21日判决，行政专利法官在多方复审中作出不可复核的终局决定，与其由商务部长任命的下级官员身份不符。法院采取的补救是允许专利商标局局长对专利审判上诉委员会的决定进行审查。",
+      "headnoteOrig": "The unreviewable authority wielded by APJs during inter partes review is incompatible with their appointment by the Secretary of Commerce to an inferior office.",
+      "officialUrl": "https://www.supremecourt.gov/opinions/20pdf/19-1434_new_j4el.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-sas-institute-v-iancu"
+      ]
+    },
+    {
+      "id": "us-lkq-v-gm",
+      "jurisdiction": "US",
+      "authority": "United States Court of Appeals for the Federal Circuit",
+      "procedure": "En banc appeal from PTAB inter partes review",
+      "caseNumber": "No. 21-2348; IPR2020-00534",
+      "titleZh": "LKQ诉通用汽车全球技术运营案",
+      "titleOrig": "LKQ Corp. v. GM Global Technology Operations LLC",
+      "decisionDate": "2024-05-21",
+      "status": "En banc decision · Federal Circuit",
+      "topics": [
+        "inventive-step",
+        "design-distinctiveness"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 103"
+      ],
+      "summaryZh": "联邦巡回上诉法院全席于2024年5月21日判决，推翻外观设计显而易见性判断中 Rosen-Durling 测试的僵硬要求，并撤销专利审判上诉委员会关于非显而易见性的认定，发回重审。",
+      "headnoteOrig": "We overrule the Rosen-Durling test requirements that the primary reference must be “basically the same” as the challenged design claim and that any secondary references must be “so related” to the primary reference that features in one would suggest application of those features to the other.",
+      "officialUrl": "https://www.cafc.uscourts.gov/opinions-orders/21-2348.OPINION.5-21-2024_2321050.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-ksr-v-teleflex"
+      ]
+    }
+  ]
+}

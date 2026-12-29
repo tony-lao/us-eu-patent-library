@@ -1,0 +1,105 @@
+{
+  "verifiedOn": "2026-12-29",
+  "noteZh": "统一专利法院撤销诉讼和撤销反诉目录。每条均核对官方决定页或官方决定 PDF。UPC Litigation Watch 只用作检索线索，不作为权威来源。精选记录优先于本目录。",
+  "indexUrl": "https://www.dhenne-avocats.fr/en/upc-litigation-watch/topic/revocation/",
+  "officialListUrl": "https://www.unifiedpatentcourt.org/en/decisions-and-orders",
+  "records": [
+    {
+      "id": "upc-catalog-cfi-1509-2025",
+      "caseNumber": "UPC_CFI_1509/2025",
+      "aliases": [
+        "UPC-CFI-0001509/2025",
+        "UPC_CFI_1511/2025"
+      ],
+      "decisionDate": "2026-11-10",
+      "court": "The Hague Local Division",
+      "procedure": "Counterclaim for revocation",
+      "parties": "GlaxoSmithKline Biologicals SA v. Pfizer and BioNTech",
+      "patent": "EP 2 590 626",
+      "outcome": "Claim 13 revoked; claims 1-12 maintained as granted",
+      "officialUrl": "https://www.unifiedpatentcourt.org/en/node/184697",
+      "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/d9a2cb7e-ba00-441e-ab2a-d644a000c792.pdf",
+      "curatedCaseId": "upc-cfi-1509-2025-gsk-pfizer",
+      "topics": [
+        "claim-construction",
+        "sufficient-disclosure"
+      ]
+    },
+    {
+      "id": "upc-catalog-cfi-552-2025",
+      "caseNumber": "UPC_CFI_552/2025",
+      "aliases": [
+        "UPC-CFI-0000552/2025"
+      ],
+      "decisionDate": "2026-05-04",
+      "court": "Central Division Milan seat",
+      "procedure": "Revocation action",
+      "parties": "Gilead Sciences, Inc. v. Academy of Military Sciences",
+      "patent": "EP 3 854 403",
+      "outcome": "Patent revoked in its entirety for lack of inventive step",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR_checked_552_2025_final%20decision.pdf",
+      "curatedCaseId": "upc-cfi-552-2025-gilead-remdesivir",
+      "topics": [
+        "inventive-step",
+        "sufficient-disclosure"
+      ]
+    },
+    {
+      "id": "upc-catalog-cfi-1898-2025",
+      "caseNumber": "UPC_CFI_1898/2025",
+      "aliases": [
+        "UPC-CFI-0001898/2025"
+      ],
+      "decisionDate": "2026-11-17",
+      "court": "Central Division Paris seat",
+      "procedure": "Revocation action",
+      "parties": "WEPA Nederland B.V. v. Essity Hygiene and Health Aktiebolag",
+      "patent": "EP 3 289 139",
+      "outcome": "Revocation action dismissed",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/b487d59a-76cd-4c59-9d92-7e0ec66f7322.pdf",
+      "topics": [
+        "claim-construction",
+        "inventive-step",
+        "sufficient-disclosure"
+      ]
+    },
+    {
+      "id": "upc-catalog-cfi-258-2025",
+      "caseNumber": "UPC_CFI_258/2025",
+      "aliases": [
+        "UPC-CFI-0000258/2025"
+      ],
+      "decisionDate": "2026-03-30",
+      "court": "Central Division Paris seat",
+      "procedure": "Revocation action",
+      "parties": "Emporia UK and Ireland Ltd. v. Seoul Viosys",
+      "patent": "EP 3 926 698",
+      "outcome": "Patent revoked in part as to claims 2, 3, 7, 8, 10 and 11",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20-%20258-2025%20-%2030.03.2026.pdf",
+      "topics": [
+        "amendment-limits",
+        "claim-construction"
+      ]
+    },
+    {
+      "id": "upc-catalog-cfi-319-2024",
+      "caseNumber": "UPC_CFI_319/2024",
+      "aliases": [
+        "UPC_CFI_728/2024"
+      ],
+      "decisionDate": "2026-11-06",
+      "court": "Milan Local Division",
+      "procedure": "Infringement action and counterclaim for revocation",
+      "parties": "Telefonaktiebolaget LM Ericsson v. ASUSTeK",
+      "patent": "EP 3 076 673",
+      "outcome": "Patent revoked in its entirety",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/32d531a9-a503-4e18-b439-6927b421041a.pdf",
+      "curatedCaseId": "upc-cfi-319-2024-ericsson-asustek",
+      "topics": [
+        "amendment-limits",
+        "claim-construction"
+      ]
+    }
+  ],
+  "recordCount": 5
+}

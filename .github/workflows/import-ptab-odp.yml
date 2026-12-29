@@ -1,0 +1,22 @@
+name: Import PTAB ODP catalog (reserved)
+
+# Reserved and not enabled. This workflow does not call the USPTO API.
+# A later change must remove the reserved guard before any live import.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  reserved:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Refuse live import while reserved
+        env:
+          USPTO_ODP_API_KEY: ${{ secrets.USPTO_ODP_API_KEY }}
+        run: |
+          echo "PTAB ODP import is reserved and not enabled."
+          echo "The workflow does not call api.uspto.gov and does not write ODP records."
+          echo "Secret present: $( [ -n \"$USPTO_ODP_API_KEY\" ] && echo yes || echo no )"
+          python3 -B Scripts/import_ptab_odp.py

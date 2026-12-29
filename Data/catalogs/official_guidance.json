@@ -1,0 +1,266 @@
+{
+  "verifiedOn": "2026-12-29",
+  "noteZh": "中美欧官方法规、审查指南、SOP 与局长备忘录目录。inContentDocuments 表示该文件是否已列入 Content/Documents.txt。本目录只登记入口，不复制全文。",
+  "items": [
+    {
+      "id": "cn-patent-law-2020",
+      "jurisdiction": "CN",
+      "kind": "statute",
+      "titleZh": "中华人民共和国专利法（2020年修正）",
+      "titleOrig": "Patent Law of the People's Republic of China (2020 amendment)",
+      "version": "2020年修正，2021年6月1日起施行",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "cn-patent-rules-2023",
+      "jurisdiction": "CN",
+      "kind": "regulation",
+      "titleZh": "中华人民共和国专利法实施细则（2023年修订）",
+      "titleOrig": "Implementing Regulations of the Patent Law (2023 revision)",
+      "version": "2023年修订",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "cn-examination-guidelines-2023",
+      "jurisdiction": "CN",
+      "kind": "guidelines",
+      "titleZh": "专利审查指南（2023），含第四部分复审与无效",
+      "titleOrig": "Guidelines for Patent Examination (2023), Part IV",
+      "version": "局令第78号，2024年1月20日起施行；2025年修订文本见局令第84号",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2023/12/21/art_99_189202.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "cn-examination-guidelines-order-84",
+      "jurisdiction": "CN",
+      "kind": "guidelines",
+      "titleZh": "国家知识产权局关于修改《专利审查指南》的决定（局令第84号）",
+      "titleOrig": "CNIPA Order No. 84 amending the Guidelines for Patent Examination",
+      "version": "2026年1月1日起施行",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "cn-case-guidance-2026",
+      "jurisdiction": "CN",
+      "kind": "guidance",
+      "titleZh": "《以案说法——专利复审、无效典型案例指引》2026年修订汇总稿",
+      "titleOrig": "CNIPA reexamination and invalidation case guidance, 2026 revision",
+      "version": "2026年修订汇总稿",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2026/12/15/art_3759_209729.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "cn-five-office-user-manual",
+      "jurisdiction": "CN",
+      "kind": "guidance",
+      "titleZh": "《中美欧日韩五局复审无效程序用户手册》发布通报",
+      "titleOrig": "IP5 user handbook on appeal and post-grant procedures",
+      "version": "2025年9月30日通报",
+      "officialUrl": "https://www.cnipa.gov.cn/art/2025/9/30/art_2633_201885.html",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-mpep-1200",
+      "jurisdiction": "US",
+      "kind": "manual",
+      "titleZh": "MPEP 第1200章：上诉",
+      "titleOrig": "MPEP Chapter 1200 · Appeal",
+      "version": "USPTO MPEP chapter PDF",
+      "officialUrl": "https://www.uspto.gov/web/offices/pac/mpep/mpep-1200.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-mpep-2200",
+      "jurisdiction": "US",
+      "kind": "manual",
+      "titleZh": "MPEP 第2200章：单方再审",
+      "titleOrig": "MPEP Chapter 2200 · Citation of Prior Art and Ex Parte Reexamination",
+      "version": "USPTO MPEP chapter PDF",
+      "officialUrl": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2200.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-mpep-2600",
+      "jurisdiction": "US",
+      "kind": "manual",
+      "titleZh": "MPEP 第2600章：双方再审",
+      "titleOrig": "MPEP Chapter 2600 · Optional Inter Partes Reexamination",
+      "version": "USPTO MPEP chapter PDF",
+      "officialUrl": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2600.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-mpep-2800",
+      "jurisdiction": "US",
+      "kind": "manual",
+      "titleZh": "MPEP 第2800章：补充审查",
+      "titleOrig": "MPEP Chapter 2800 · Supplemental Examination",
+      "version": "USPTO MPEP chapter PDF",
+      "officialUrl": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2800.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-ptab-sop-1",
+      "jurisdiction": "US",
+      "kind": "sop",
+      "titleZh": "PTAB SOP 1：合议组指派",
+      "titleOrig": "SOP 1 (rev. 17): Assignment of judges to panels",
+      "version": "rev. 17, July 20, 2026",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/SOP_1_R17.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-ptab-sop-2",
+      "jurisdiction": "US",
+      "kind": "sop",
+      "titleZh": "PTAB SOP 2：先例与指导性决定指定",
+      "titleOrig": "SOP 2 (rev. 11): Designation or de-designation of decisions as precedential or informative",
+      "version": "rev. 11, July 24, 2023",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/20230724_ptab_sop2_rev11_.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-ptab-sop-2-addendum",
+      "jurisdiction": "US",
+      "kind": "sop",
+      "titleZh": "PTAB SOP 2 附录",
+      "titleOrig": "SOP 2 (rev. 11) Addendum",
+      "version": "August 12, 2025",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/SOP2_Rev_11_Addendum_August_2025.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-ptab-sop-3",
+      "jurisdiction": "US",
+      "kind": "sop",
+      "titleZh": "PTAB SOP 3：联邦巡回上诉法院发回程序",
+      "titleOrig": "SOP 3 (rev. 2): Procedure for Decisions Remanded from the Federal Circuit",
+      "version": "rev. 2, October 5, 2023",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ptab_sop_3-2023-oct.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-ptab-sop-4",
+      "jurisdiction": "US",
+      "kind": "sop",
+      "titleZh": "PTAB SOP 4：决定复核",
+      "titleOrig": "SOP 4 (rev. 1): Pre-Issuance Optional Decision Review and Post-Issuance Decision Review",
+      "version": "rev. 1, October 5, 2023",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ptab_sop_4-2023-oct.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-trial-practice-guide",
+      "jurisdiction": "US",
+      "kind": "guidance",
+      "titleZh": "PTAB 合并审理实务指南",
+      "titleOrig": "Consolidated Trial Practice Guide",
+      "version": "December 2025 web edition",
+      "officialUrl": "https://www.uspto.gov/patents/ptab/trial-practice-guide",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-director-institution-2025",
+      "jurisdiction": "US",
+      "kind": "memorandum",
+      "titleZh": "局长关于 AIA 审理程序立案的备忘录",
+      "titleOrig": "Director Institution of AIA Trial Proceedings",
+      "version": "October 17, 2025",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/Director_Institution_of_AIA_Trial_Proceedings.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-manufacturing-institution-2026",
+      "jurisdiction": "US",
+      "kind": "memorandum",
+      "titleZh": "美国制造与小企业使用 AIA 程序的补充裁量因素",
+      "titleOrig": "Additional Discretionary Institution Considerations – U.S. Manufacturing and Small Business Use of AIA Proceedings",
+      "version": "March 11, 2026",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/Additional_Discretionary_Institution_Considerations_US_Manufacturing_and_Small_Business_Use_of_AIA_Proceedings.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-vsdd-institution-2025",
+      "jurisdiction": "US",
+      "kind": "memorandum",
+      "titleZh": "自愿检索披露声明作为立案有利因素",
+      "titleOrig": "Voluntary Search Disclosure Declarations as a Favorable Factor in Institution Decisions",
+      "version": "November 17, 2025",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/vsdd_as_a_favorable_factor_in_institution_decisions.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-prior-findings-2025",
+      "jurisdiction": "US",
+      "kind": "memorandum",
+      "titleZh": "PTAB 对在先事实认定和法律结论的考虑",
+      "titleOrig": "PTAB consideration of prior findings of fact and conclusions of law",
+      "version": "September 16, 2025",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/Memo_re_prior_findings_of_fact_and_conclusions_of_law_9_16_25.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "us-workload-interim-2025",
+      "jurisdiction": "US",
+      "kind": "memorandum",
+      "titleZh": "PTAB 工作量管理临时程序",
+      "titleOrig": "Interim Processes for PTAB Workload Management",
+      "version": "March 26, 2025",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/InterimProcesses-PTABWorkloadMgmt-20250326.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "eu-epc",
+      "jurisdiction": "EU",
+      "kind": "statute",
+      "titleZh": "欧洲专利公约条文",
+      "titleOrig": "European Patent Convention · Articles",
+      "version": "June 2026",
+      "officialUrl": "https://www.epo.org/en/legal/epc/2020/EPC_conv_20260401_en_20260326.pdf",
+      "inContentDocuments": true
+    },
+    {
+      "id": "eu-rpba",
+      "jurisdiction": "EU",
+      "kind": "rules",
+      "titleZh": "上诉委员会程序规则",
+      "titleOrig": "Rules of Procedure of the Boards of Appeal",
+      "version": "OJ EPO 2024, A15",
+      "officialUrl": "https://www.epo.org/en/legal/attachments/official-journal/2024/01/a15/2024-a15.pdf",
+      "inContentDocuments": true
+    },
+    {
+      "id": "eu-bdds-14-6",
+      "jurisdiction": "EU",
+      "kind": "dataset",
+      "titleZh": "EPO BDDS Product 14.6 上诉委员会决定",
+      "titleOrig": "EPO BDDS Product 14.6 · Boards of Appeal decisions",
+      "version": "Official bulk XML",
+      "officialUrl": "https://www.epo.org/en/searching-for-patents/data/bulk-data-sets/boards-of-appeal-decisions",
+      "inContentDocuments": false
+    },
+    {
+      "id": "eu-boa-annual-report-2025",
+      "jurisdiction": "EU",
+      "kind": "report",
+      "titleZh": "EPO 上诉委员会 2025 年年度报告",
+      "titleOrig": "Annual report of the Boards of Appeal 2025",
+      "version": "2025",
+      "officialUrl": "https://link.epo.org/web/case-law-appeals/annual-reports/en-Annual-report-of-the-BoA-2025.pdf",
+      "inContentDocuments": false
+    },
+    {
+      "id": "upc-rules-of-procedure",
+      "jurisdiction": "UPC",
+      "kind": "rules",
+      "titleZh": "统一专利法院程序规则",
+      "titleOrig": "Rules of Procedure of the Unified Patent Court",
+      "version": "Amended Rules entered into force 2026-01-01; legal documents page",
+      "officialUrl": "https://www.unifiedpatentcourt.org/en/court/legal-documents",
+      "inContentDocuments": false
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "jurisdictionFile": "EU",
+  "verifiedOn": "2026-12-29",
+  "noteZh": "欧洲精选样本包括 EPO 扩大上诉委员会决定和统一专利法院决定。全量上诉委员会要旨目录见 Data/catalogs/epo_boa_catalog.jsonl。",
+  "cases": [
+    {
+      "id": "eu-eba-g-1-24",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/24",
+      "titleZh": "“加热气溶胶”权利要求解释案",
+      "titleOrig": "G 1/24 (Heated aerosol)",
+      "decisionDate": "2025-06-18",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "EPC Articles 52 to 57",
+        "EPC Article 69",
+        "EPC Article 84",
+        "Protocol on the Interpretation of Article 69 EPC"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年6月18日作出 G 1/24 决定。判断 EPC 第52至57条可专利性时，权利要求是起点和基础；解释权利要求时始终应当查阅说明书和附图，而不限于权利要求单独阅读时含糊不清的情形。委员会同时指出，其结论与统一专利法院上诉法院当时的权利要求解释实践相一致。",
+      "headnoteOrig": "The claims are the starting point and the basis for assessing the patentability of an invention under Articles 52 to 57 EPC. The description and drawings shall always be consulted to interpret the claims when assessing the patentability of an invention under Articles 52 to 57 EPC, and not only if the person skilled in the art finds a claim to be unclear or ambiguous when read in isolation.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-phillips-v-awh",
+        "upc-cfi-201-2024-syngenta",
+        "cn-invalidation-565224-hevc-offset"
+      ]
+    },
+    {
+      "id": "eu-eba-g-3-14",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 3/14",
+      "titleZh": "异议程序中修改后权利要求的清楚性审查案",
+      "titleOrig": "G 3/14 (Clarity of amended claims in opposition)",
+      "decisionDate": "2015-03-24",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 101(3)",
+        "EPC Article 100"
+      ],
+      "summaryZh": "扩大上诉委员会于2015年3月24日作出 G 3/14 决定。为适用 EPC 第101条第3款判断修改后的专利是否符合公约要求，只有在修改引入了对第84条的不符合，并且仅在该修改所引入的范围内，才可以审查权利要求是否符合第84条。不清楚本身不是第100条规定的异议理由。",
+      "headnoteOrig": "In considering whether, for the purposes of Article 101(3) EPC, a patent as amended meets the requirements of the EPC, the claims of the patent may be examined for compliance with the requirements of Article 84 EPC only when, and then only to the extent that the amendment introduces non-compliance with Article 84 EPC.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-2-24",
+        "upc-cfi-433-2024-microsoft-suinno"
+      ]
+    },
+    {
+      "id": "eu-eba-g-1-23",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/23",
+      "titleZh": "“太阳能电池”现有技术公开性案",
+      "titleOrig": "G 1/23 (Solar cell)",
+      "decisionDate": "2025-07-02",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 54(2)",
+        "EPC Article 56",
+        "EPC Article 83"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年7月2日作出 G 1/23 决定。申请日前已投放市场的产品，不能仅因本领域技术人员当时无法分析或重现其组成或内部结构，就被排除在 EPC 第54条第2款的现有技术之外。关于该产品在申请日前已向公众提供的技术信息，同样构成现有技术。EPO 上诉委员会 2025 年年度报告亦记载了这一结论。",
+      "headnoteOrig": "A product put on the market before the date of filing of a European patent application cannot be excluded from the state of the art within the meaning of Article 54(2) EPC for the sole reason that its composition or internal structure could not be analysed and reproduced by the skilled person before that date.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": []
+    },
+    {
+      "id": "upc-cfi-201-2024-syngenta",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Munich Local Division",
+      "procedure": "Application for provisional measures",
+      "caseNumber": "UPC_CFI_201/2024; ORD_47657/2024",
+      "titleZh": "先正达诉Sumi Agro临时措施案",
+      "titleOrig": "Syngenta Limited v. Sumi Agro Limited and Sumi Agro Europe Limited",
+      "decisionDate": "2024-08-27",
+      "status": "Order granting provisional measures",
+      "topics": [
+        "provisional-measures-validity",
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "UPCA Article 62(1) and 62(4)",
+        "UPC Rules of Procedure Rule 211.2",
+        "UPCA Article 25"
+      ],
+      "summaryZh": "统一专利法院慕尼黑地方分庭于2024年8月27日就 EP 2 152 073 作出临时措施命令。分庭认为，在临时措施程序中无法对专利有效性的全部抗辩作无效程序式的全面审查，通常应将详细审查的无效论点限制在被申请人认为最有力的三项。若法院认为涉案专利更有可能无效，则不具备授予临时措施所需的足够确定性。本案中，分庭认定专利有效性已达到授予临时措施所需的程度，并发布禁令。",
+      "headnoteOrig": "Such \"sufficient certainty\" is lacking if the court considers it more likely than not that the patent in suit is invalid.",
+      "officialUrl": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "upc-cfi-433-2024-microsoft-suinno"
+      ]
+    },
+    {
+      "id": "eu-eba-g-2-21",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 2/21",
+      "titleZh": "创造性判断中技术效果与后补证据案",
+      "titleOrig": "G 2/21 (Reliance on a purported technical effect for inventive step)",
+      "decisionDate": "2023-03-23",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "post-filing-data",
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "EPC Article 56",
+        "EPC Article 83",
+        "EPC Article 117"
+      ],
+      "summaryZh": "扩大上诉委员会于2023年3月23日作出 G 2/21 决定。为证明创造性所依赖的技术效果而提交的证据，不得仅因该证据在申请日前未公开且在申请日后提交而被排除。专利权人可以依赖某一技术效果，条件是本领域技术人员基于原始申请和公知常识会认为该效果已被原始公开的技术教导所涵盖。",
+      "headnoteOrig": "Evidence submitted by a patent applicant or proprietor to prove a technical effect relied upon for acknowledgement of inventive step of the claimed subject-matter may not be disregarded solely on the ground that such evidence, on which the effect rests, had not been public before the filing date of the patent in suit and was filed after that date.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-invalidation-581892-cmet-polymorph",
+        "us-amgen-v-sanofi"
+      ]
+    },
+    {
+      "id": "eu-eba-g-2-24",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 2/24",
+      "titleZh": "“皮肤清洁剂”异议上诉介入案",
+      "titleOrig": "G 2/24 (Skin cleanser)",
+      "decisionDate": "2025-09-25",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "EPC Article 105",
+        "EPC Article 107",
+        "EPC Article 99"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年9月25日作出 G 2/24 决定，确认 G 3/04。全部上诉撤回后，不得仅因第三方在上诉阶段介入而继续实体上诉程序；该介入方也不因此取得第107条意义上的上诉人资格。",
+      "headnoteOrig": "After withdrawal of all appeals, appeal proceedings may not be continued with a third party who intervened during the appeal proceedings in accordance with Article 105 EPC. The intervening third party does not acquire an appellant status corresponding to the status of a person entitled to appeal within the meaning of Article 107, first sentence, EPC.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14"
+      ]
+    },
+    {
+      "id": "upc-cfi-433-2024-microsoft-suinno",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Central Division Paris seat",
+      "procedure": "Counterclaim for revocation",
+      "caseNumber": "UPC_CFI_433/2024",
+      "titleZh": "微软诉Suinno撤销反诉案",
+      "titleOrig": "Microsoft Corporation v. Suinno Mobile & AI Technologies Licensing Oy",
+      "decisionDate": "2026-01-07",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "amendment-limits",
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "UPCA Article 65",
+        "EPC Article 123(2)",
+        "UPC Rules of Procedure Rule 30"
+      ],
+      "summaryZh": "统一专利法院巴黎中央分庭于2026年1月7日就 EP 2 671 173 的撤销反诉作出决定，认定权利要求包含超出原申请内容的新增事项，并宣告该专利全部撤销。决定同时说明，修改专利的申请须符合期限、至少一项修改和使用专利官方语言等客观要求；修改文本应使法院和对方无需主观重构即可理解。",
+      "headnoteOrig": "The defendant in a counterclaim for revocation action is entitled to amend the patent, provided that the relevant application is included in the statement of defence (or, in any event, meets the filing deadline for this application) and contains the information referred to in Rule 30 RoP.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14",
+        "upc-cfi-201-2024-syngenta"
+      ]
+    },
+    {
+      "id": "eu-eba-g-1-25",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 1/25",
+      "titleZh": "“水培”权利要求修改后说明书适应性案",
+      "titleOrig": "G 1/25 (Hydroponics)",
+      "decisionDate": "2026-09-03",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits",
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 123(2)",
+        "EPC Article 123(3)"
+      ],
+      "summaryZh": "扩大上诉委员会于2026年9月3日作出 G 1/25 决定。权利要求在欧洲专利局部门程序或上诉程序中被修改后，如果修改导致权利要求与说明书及附图不一致，并因此不符合公约相关条款，则必须修改说明书及附图以消除该不一致。",
+      "headnoteOrig": "If the claims of a European patent, or patent application, are amended during proceedings before the departments of the EPO, or in appeal proceedings, and the amendment introduces an inconsistency between the amended claims and the description, including any drawings, of the patent, or application, and because of that inconsistency Articles 52 to 57, 76(1), 83, 84, 123(2) or 123(3) EPC are not complied with, it is necessary to adapt the description, including any drawings, to the amended claims so as to remove that inconsistency.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g250001ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "eu-eba-g-3-14"
+      ]
+    },
+    {
+      "id": "upc-cfi-319-2024-ericsson-asustek",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Milan Local Division",
+      "procedure": "Infringement action and counterclaim for revocation",
+      "caseNumber": "UPC_CFI_319/2024; UPC_CFI_728/2024",
+      "titleZh": "爱立信诉华硕撤销反诉案",
+      "titleOrig": "Telefonaktiebolaget LM Ericsson v. ASUSTeK",
+      "decisionDate": "2026-11-06",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "amendment-limits",
+        "claim-construction",
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 84",
+        "EPC Article 123(3)",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院米兰地方分庭于2026年11月6日就 EP 3 076 673 作出决定，以修改超范围和缺乏新颖性为由宣告该专利全部撤销，并驳回修改申请和侵权诉讼。决定还讨论了标准组织文件服务器上的文件何时构成向公众公开。",
+      "headnoteOrig": "Having regard to Art. 84 EPC and Art. 123(3) EPC, the requirement of legal certainty disallows the introduction of an evident lack of clarity into the patent claims if this lack is suitable to create variable scopes of protection depending on selective limiting effects that could be derived from the description without excluding a violation of Art. 123(3) EPC.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/32d531a9-a503-4e18-b439-6927b421041a.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14",
+        "upc-cfi-433-2024-microsoft-suinno"
+      ]
+    },
+    {
+      "id": "upc-cfi-1509-2025-gsk-pfizer",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, The Hague Local Division",
+      "procedure": "Counterclaim for revocation",
+      "caseNumber": "UPC_CFI_1509/2025; UPC_CFI_1511/2025",
+      "titleZh": "葛兰素史克诉辉瑞、BioNTech撤销反诉案",
+      "titleOrig": "GlaxoSmithKline Biologicals SA v. Pfizer and BioNTech",
+      "decisionDate": "2026-11-10",
+      "status": "Claim 13 revoked; claims 1-12 maintained as granted",
+      "topics": [
+        "claim-construction",
+        "sufficient-disclosure",
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 54",
+        "EPC Article 83",
+        "EPC Article 87",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院海牙地方分庭于2026年11月10日就 EP 2 590 626 的撤销反诉作出决定。法院认定权利要求1至12有效，权利要求13因在权利要求全部范围内公开不充分而无效，并在《统一专利法院协定》适用地域内撤销权利要求13。决定还讨论了权利要求中 pKa 范围应结合说明书所载测量误差理解，以及部分优先权的认定。2026年12月16日的更正命令将主文中的专利号由 EP 2 590 526 更正为 EP 2 590 626。",
+      "headnoteOrig": "The claimed range of pKa 5.0-6.8 is not to be interpreted as containing rigid cut-off limits in the present case. The claim, which includes a specific measurement method, should be read together with the description which contains a reference to a measurement imprecision for this method of +-0.2 pKa units.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/en/node/184697",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "upc-cfi-201-2024-syngenta"
+      ]
+    },
+    {
+      "id": "upc-cfi-552-2025-gilead-remdesivir",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Central Division Milan seat",
+      "procedure": "Revocation action",
+      "caseNumber": "UPC_CFI_552/2025",
+      "titleZh": "吉利德诉中国人民解放军军事科学院撤销案",
+      "titleOrig": "Gilead Sciences, Inc. v. Academy of Military Sciences",
+      "decisionDate": "2026-05-04",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "inventive-step",
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "EPC Article 56",
+        "EPC Article 83",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院米兰中央分庭于2026年5月4日就 EP 3 854 403 作出撤销决定。法院认定撤销请求成立，专利不具备创造性；公开不充分的攻击被驳回，并因创造性结论而不再影响结果。专利在《统一专利法院协定》全体缔约成员国地域内被全部撤销，修改申请被驳回。",
+      "headnoteOrig": "The Central Division concludes that the action for revocation is well-founded. The patent lacks inventive step. The attack based on insufficient disclosure is dismissed and, moreover, irrelevant following the outcome of the inventive step attack.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR_checked_552_2025_final%20decision.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-2-21",
+        "us-ksr-v-teleflex"
+      ]
+    }
+  ]
+}

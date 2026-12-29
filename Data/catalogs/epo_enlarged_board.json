@@ -1,0 +1,3047 @@
+{
+  "verifiedOn": "2026-12-29",
+  "source": {
+    "title": "Headnotes and Catchwords of EPO Board of Appeal Decisions",
+    "zenodo": "https://zenodo.org/records/19129523",
+    "doi": "10.5281/zenodo.19129523",
+    "license": "CC BY 4.0",
+    "file": "ep_appeal_decisions.csv",
+    "note": "March 2026 release derived from EPO BDDS Product 14.6. This file keeps the G/R subset. The full board catalog is Data/catalogs/epo_boa_catalog.jsonl. Decision dates are not present in the CSV and are not inferred."
+  },
+  "sourceRowCount": 5773,
+  "enlargedBoardRowCount": 462,
+  "decisionCount": 145,
+  "decisions": [
+    {
+      "id": "epo-g-1-1983",
+      "decisionNumber": "G 1/83",
+      "caseCode": "G",
+      "caseYear": "1983",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. A European Patent with claims directed to the use may not be granted for the use of a substance or composition for the treatment of the human or animal body by therapy. II. A European patent may be granted with claims directed to the use of a substance or composition for the manufacture of a medicament for a specified new and inventive therapeutic application. For corresponding English text see decision G_0005/83",
+      "catchword": "",
+      "zenodoReference": "G830001EP1",
+      "languageVersions": [
+        "G830001DP1",
+        "G830001DX1",
+        "G830001EP1",
+        "G830001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-5-1983",
+      "decisionNumber": "G 5/83",
+      "caseCode": "G",
+      "caseYear": "1983",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. A European Patent with claims directed to the use may not be granted for the use of a substance or composition for the treatment of the human or animal body by therapy. II. A European patent may be granted with claims directed to the use of a substance or composition for the manufacture of a medicament for a specified new and inventive therapeutic application.",
+      "catchword": "",
+      "zenodoReference": "G830005EX1",
+      "languageVersions": [
+        "G830005DP1",
+        "G830005EP1",
+        "G830005EX1",
+        "G830005FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-6-1983",
+      "decisionNumber": "G 6/83",
+      "caseCode": "G",
+      "caseYear": "1983",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. A European Patent with claims directed to the use may not be granted for the use of a substance or composition for the treatment of the human or animal body by therapy. II. A European patent may be granted with claims directed to the use of a substance or composition for the manufacture of a medicament for a specified new and inventive therapeutic application. For corresponding English text see decision G_0005/83",
+      "catchword": "",
+      "zenodoReference": "G830006EP1",
+      "languageVersions": [
+        "G830006DP1",
+        "G830006EP1",
+        "G830006FP1",
+        "G830006FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1984",
+      "decisionNumber": "G 1/84",
+      "caseCode": "G",
+      "caseYear": "1984",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] A notice of opposition against a European patent is not inadmissible merely because it has been filed by the proprietor of that patent.",
+      "catchword": "",
+      "zenodoReference": "G840001EX1",
+      "languageVersions": [
+        "G840001DP1",
+        "G840001EP1",
+        "G840001EX1",
+        "G840001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1986",
+      "decisionNumber": "G 1/86",
+      "caseCode": "G",
+      "caseYear": "1986",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Article 122 EPC is not to be interpreted as being applicable only to the applicant and patent proprietor. An appellant as opponent may have his rights re-established under Article 122 EPC if he has failed to observe the time limit for filing the statement of grounds of appeal.",
+      "catchword": "",
+      "zenodoReference": "G860001EP1",
+      "languageVersions": [
+        "G860001DP1",
+        "G860001DX1",
+        "G860001EP1",
+        "G860001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1988",
+      "decisionNumber": "G 1/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The fact that an opponent has failed, within the time allowed, to make any observations on the text in which it is intended to maintain the European patent after being invited to do so under Rule 58(4) EPC does not render his appeal inadmissible.",
+      "catchword": "",
+      "zenodoReference": "G880001EP1",
+      "languageVersions": [
+        "G880001DP1",
+        "G880001DX1",
+        "G880001EP1",
+        "G880001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1988",
+      "decisionNumber": "G 2/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. A change of category of granted claims in opposition proceedings is not open to objection under Article 123(3) EPC, if it does not result in extension of the protection conferred by the claims as a whole, when they are interpreted in accordance with Article 69 EPC and its Protocol. In this context, the national laws of the Contracting States relating to infringement should not be considered. 2. An amendment of granted claims directed to \"a compound\" and to \"a composition including such compound\", so that the amended claims are directed to \"the use of that compound in a composition\" for a particular purpose, is not open to objection under Article 123(3) EPC. 3. A claim to the use of a known compound for a particular purpose, which is based on a technical effect which is described in the patent, should be interpreted as including that technical effect as a functional technical feature, and is accordingly not open to objection under Article 54(1) EPC provided that such technical feature has not previously been made available to the public.",
+      "catchword": "",
+      "zenodoReference": "G880002EX1",
+      "languageVersions": [
+        "G880002DP1",
+        "G880002EP1",
+        "G880002EX1",
+        "G880002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1988",
+      "decisionNumber": "G 4/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] An opposition pending before the European Patent Office may be transferred or assigned to a third party as part of the opponent's business assets together with the assets in the interests of which the opposition was filed.",
+      "catchword": "",
+      "zenodoReference": "G880004EP1",
+      "languageVersions": [
+        "G880004DP1",
+        "G880004EP1",
+        "G880004FP1",
+        "G880004FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-5-1988",
+      "decisionNumber": "G 5/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The capacity of the President of the European Patent Office to represent the European Patent Organisation by virtue of Article 5(3) EPC is one of his functions but is not one of his powers. The extent of the President's power is governed by the EPC, but not by Article 5(3) EPC. 2. To the extent that the Administrative Agreement dated 29 June 1981 between the President of the EPO and the President of the German Patent Office contains terms regulating the treatment of documents intended for the EPO and received by the German Patent Office in Berlin, the President of the EPO did not himself have the power to enter into such an agreement on behalf of the EPO, at any time before the opening of the Filing Office for the EPO in Berlin on 1 July 1989. 3. In application of the principle of good faith and the protection of the legitimate expectations of users of the EPO, if a person has at any time, since publication of the Agreement in the Official Journal and before 1 July 1989, filed documents intended for the EPO at the German Patent Office in Berlin (otherwise than by hand), the EPO was then bound to treat such documents as if it had received them on the date of receipt at the German Patent Office in Berlin.",
+      "catchword": "",
+      "zenodoReference": "G880005EX1",
+      "languageVersions": [
+        "G880005DP1",
+        "G880005EP1",
+        "G880005EX1",
+        "G880005FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-6-1988",
+      "decisionNumber": "G 6/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] A claim to the use of a known compound for a particular purpose, which is based on a technical effect which is described in the patent, should be interpreted as including that technical effect as a functional technical feature, and is accordingly not open to objection under Article 54(1) EPC provided that such technical feature has not previously been made available to the public.",
+      "catchword": "",
+      "zenodoReference": "G880006EP1",
+      "languageVersions": [
+        "G880006DP1",
+        "G880006DX1",
+        "G880006EP1",
+        "G880006FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-7-1988",
+      "decisionNumber": "G 7/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The capacity of the President of the European Patent Office to represent the European Patent Organisation by virtue of Article 5(3) EPC is one of his functions but is not one of his powers. The extent of the President's power is governed by the EPC, but not by Article 5(3) EPC. 2. To the extent that the Administrative Agreement dated 29 June 1981 between the President of the EPO and the President of the German Patent Office contains terms regulating the treatment of documents intended for the EPO and received by the German Patent Office in Berlin, the President of the EPO did not himself have the power to enter into such an agreement on behalf of the EPO, at any time before the opening of the Filing Office for the EPO in Berlin on 1 July 1989. 3. In application of the principle of good faith and the protection of the legitimate expectations of users of the EPO, if a person has at any time, since publication of the Agreement in the Official Journal and before 1 July 1989, filed documents intended for the EPO at the German Patent Office in Berlin (otherwise than by hand), the EPO was then bound to treat such documents as if it had received them on the date of receipt at the German Patent Office in Berlin.",
+      "catchword": "",
+      "zenodoReference": "G880007EP1",
+      "languageVersions": [
+        "G880007DP1",
+        "G880007EP1",
+        "G880007FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-8-1988",
+      "decisionNumber": "G 8/88",
+      "caseCode": "G",
+      "caseYear": "1988",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The capacity of the President of the European Patent Office to represent the European Patent Organisation by virtue of Article 5(3) EPC is one of his functions but is not one of his powers. The extent of the President's power is governed by the EPC, but not by Article 5(3) EPC. 2. To the extent that the Administrative Agreement dated 29 June 1981 between the President of the EPO and the President of the German Patent Office contains terms regulating the treatment of documents intended for the EPO and received by the German Patent Office in Berlin, the President of the EPO did not himself have the power to enter into such an agreement on behalf of the EPO, at any time before the opening of the Filing Office for the EPO in Berlin on 1 July 1989. 3. In application of the principle of good faith and the protection of the legitimate expectations of users of the EPO, if a person has at any time, since publication of the Agreement in the Official Journal and before 1 July 1989, filed documents intended for the EPO at the German Patent Office in Berlin (otherwise than by hand), the EPO was then bound to treat such documents as if it had received them on the date of receipt at the German Patent Office in Berlin.",
+      "catchword": "",
+      "zenodoReference": "G880008EP1",
+      "languageVersions": [
+        "G880008DP1",
+        "G880008EP1",
+        "G880008FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1989",
+      "decisionNumber": "G 1/89",
+      "caseCode": "G",
+      "caseYear": "1989",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The agreement between the European Patent Organisation and WIPO dated 7 October 1987, including the obligation under its Article 2 for the EPO to be guided by the PCT guidelines for international search, is binding upon the EPO when acting as an ISA and upon the Boards of Appeal of the EPO when deciding on protests against the charging of additional search fees under the provisions of Article 17(3)(a) PCT. Consequently, as foreseen in these guidelines, an international application may, under Article 17(3)(a) PCT, be considered not to comply with the requirement of unity of invention, not only \"a priori\" but also \"a posteriori\", i.e. after taking prior art into consideration. However, such consideration has only the procedural effect of initiating the special procedure laid down in Article 17 and Rule 40 PCT and is, therefore, not a \"substantive examination\" in the normal sense of that term.",
+      "catchword": "",
+      "zenodoReference": "G890001EX1",
+      "languageVersions": [
+        "G890001DP1",
+        "G890001EP1",
+        "G890001EX1",
+        "G890001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1989",
+      "decisionNumber": "G 2/89",
+      "caseCode": "G",
+      "caseYear": "1989",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The EPO in its function as an ISA may, pursuant to Article 17(3)(a) PCT, request a further search fee where the international application is considered to lack unity of invention \"a posteriori\".",
+      "catchword": "",
+      "zenodoReference": "G890002EX1",
+      "languageVersions": [
+        "G890002DP1",
+        "G890002EP1",
+        "G890002EX1",
+        "G890002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1989",
+      "decisionNumber": "G 3/89",
+      "caseCode": "G",
+      "caseYear": "1989",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The parts of a European patent application or of a European patent relating to the disclosure (the description, claims and drawings) may be corrected under Rule 88, second sentence, EPC only within the limits of what a skilled person would derive directly and unambiguously, using common general knowledge, and seen objectively and relative to the date of filing, from the whole of these documents as filed. Such a correction is of a strictly declaratory nature and thus does not infringe the prohibition of extension under Article 123(2) EPC. 2. Evidence of what was common general knowledge on the date of filing may be furnished in connection with an admissible request for correction in any suitable form.",
+      "catchword": "",
+      "zenodoReference": "G890003EP1",
+      "languageVersions": [
+        "G890003DP1",
+        "G890003DX1",
+        "G890003EP1",
+        "G890003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1990",
+      "decisionNumber": "G 1/90",
+      "caseCode": "G",
+      "caseYear": "1990",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The revocation of a patent under Article 102(4) and (5) EPC requires a decision.",
+      "catchword": "",
+      "zenodoReference": "G900001EP1",
+      "languageVersions": [
+        "G900001DP1",
+        "G900001DX1",
+        "G900001EP1",
+        "G900001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1990",
+      "decisionNumber": "G 2/90",
+      "caseCode": "G",
+      "caseYear": "1990",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. Under Article 21(3)(c) EPC, the Legal Board of Appeal is competent only to hear appeals against decisions taken by an Examining Division consisting of fewer than four members when the decision does not concern the refusal of a European patent application or the grant of a European patent. In all other cases, i.e. those covered by Article 21(3)(a), (3)(b) and (4) EPC, the Technical Board of Appeal is competent. 2. The provisions relating to competence in Article 21(3) and (4) EPC are not affected by Rule 9(3) EPC.",
+      "catchword": "",
+      "zenodoReference": "G900002EP1",
+      "languageVersions": [
+        "G900002DP1",
+        "G900002DX1",
+        "G900002EP1",
+        "G900002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1991",
+      "decisionNumber": "G 1/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Unity of invention (Article 82 EPC) does not come under the requirements that a European patent and the invention to which it relates must meet under Article 102(3) EPC when the patent is maintained in amended form. It is consequently irrelevant in opposition proceedings that the European patent as granted or amended does not meet the requirement of unity.",
+      "catchword": "",
+      "zenodoReference": "G910001EP1",
+      "languageVersions": [
+        "G910001DP1",
+        "G910001DX1",
+        "G910001EP1",
+        "G910001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1991",
+      "decisionNumber": "G 2/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. A person who is entitled to appeal but does not do so and instead confines himself to being a party to the appeal proceedings under Article 107, second sentence, EPC, has no independent right to continue the proceedings if the appellant withdraws the appeal. 2. Appeal fees cannot be reimbursed simply because several parties to proceedings before the EPO have validly filed an appeal against the same decision.",
+      "catchword": "",
+      "zenodoReference": "G910002EP1",
+      "languageVersions": [
+        "G910002DP1",
+        "G910002DX1",
+        "G910002EP1",
+        "G910002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1991",
+      "decisionNumber": "G 3/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Article 122(5) EPC is applicable both to the time limits provided for in Articles 78(2) and 79(2) EPC and to those provided for in Rule 104b(1)(b) and (c) EPC in conjunction with Articles 157(2)(b) and 158(2) EPC.",
+      "catchword": "",
+      "zenodoReference": "G910003EP1",
+      "languageVersions": [
+        "G910003DP1",
+        "G910003DX1",
+        "G910003EP1",
+        "G910003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1991",
+      "decisionNumber": "G 4/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. It is a prerequisite for intervention in opposition proceedings by an assumed infringer pursuant to Article 105 EPC that there are opposition proceedings in existence at the point in time when a notice of intervention is filed. II. A decision by an Opposition Division which decides upon the issues raised by the opposition is a final decision in the sense that thereafter the Opposition Division has no power to change its decision. III. Proceedings before an Opposition Division are terminated upon issue of such a final decision, regardless of when such decision takes legal effect. IV. In a case where, after issue of a final decision by an Opposition Division, no appeal is filed by a party to the proceedings before the Opposition Division, a notice of intervention which is filed during the two-month period for appeal provided by Article 108 EPC has no legal effect.",
+      "catchword": "",
+      "zenodoReference": "G910004EP1",
+      "languageVersions": [
+        "G910004DP1",
+        "G910004DX1",
+        "G910004EP1",
+        "G910004FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-5-1991",
+      "decisionNumber": "G 5/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. Although Article 24 EPC applies only to members of the Boards of Appeal and of the Enlarged Board of Appeal, the requirement of impartiality applies in principle also to employees of the departments of the first instance of the EPO taking part in decision-making activities affecting the rights of any party. 2. There is no legal basis under the EPC for any separate appeal against an order of a director of a department of the first instance such as an Opposition Division rejecting an objection to a member of the division on the ground of suspected partiality. However, the composition of the Opposition Division may be challenged on such a ground of appeal against the final decision of the division or against an interlocutory decision under Article 106(3) EPC allowing separate appeal.",
+      "catchword": "",
+      "zenodoReference": "G910005EX1",
+      "languageVersions": [
+        "G910005DP1",
+        "G910005EP1",
+        "G910005EX1",
+        "G910005FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-6-1991",
+      "decisionNumber": "G 6/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The persons referred to in Article 14(2) EPC are entitled to the fee reduction under Rule 6(3) EPC if they file the essential item of the first act in filing, examination or appeal proceedings in an official language of the State concerned other than English, French or German, and supply the necessary translation no earlier than simultaneously. 2. The essential item of the first act in appeal proceedings is the notice of appeal, so to secure entitlement to the reduction in the appeal fee it suffices that said document be filed in a Contracting State official language which is not an official language of the European Patent Office and translated into one of the latter languages, even if subsequent items such as the statement of grounds of appeal are filed only in an EPO official language.",
+      "catchword": "",
+      "zenodoReference": "G910006EP1",
+      "languageVersions": [
+        "G910006DP1",
+        "G910006EP1",
+        "G910006FP1",
+        "G910006FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-7-1991",
+      "decisionNumber": "G 7/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In so far as the substantive issues settled by the contested decision at first instance are concerned, a Board of Appeal may not continue opposition appeal proceedings after the sole appellant, who was the opponent in the first instance, has withdrawn his appeal.",
+      "catchword": "",
+      "zenodoReference": "G910007EP1",
+      "languageVersions": [
+        "G910007DP1",
+        "G910007DX1",
+        "G910007EP1",
+        "G910007FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-8-1991",
+      "decisionNumber": "G 8/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In so far as the substantive issues settled by the contested decision at first instance are concerned, appeal proceedings are terminated, in ex parte and inter partes proceedings alike, when the sole appellant withdraws the appeal.",
+      "catchword": "",
+      "zenodoReference": "G910008EP1",
+      "languageVersions": [
+        "G910008DP1",
+        "G910008DX1",
+        "G910008EP1",
+        "G910008FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-9-1991",
+      "decisionNumber": "G 9/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The power of an Opposition Division or a Board of Appeal to examine and decide on the maintenance of a European patent under Articles 101 and 102 EPC depends upon the extent to which the patent is opposed in the notice of opposition pursuant to Rule 55(c) EPC. However, subject-matters of claims depending on an independent claim, which falls in opposition or appeal proceedings, may be examined as to their patentability even if they have not been explicitly opposed, provided their validity is prima facie in doubt on the basis of already available information.",
+      "catchword": "",
+      "zenodoReference": "G910009EX1",
+      "languageVersions": [
+        "G910009DP1",
+        "G910009EP1",
+        "G910009EX1",
+        "G910009FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-10-1991",
+      "decisionNumber": "G 10/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. An Opposition Division or a Board of Appeal is not obliged to consider all the grounds for opposition referred to in Article 100 EPC, going beyond the grounds covered by the statement under Rule 55(c) EPC. 2. In principle, the Opposition Division shall examine only such grounds for opposition, which have been properly submitted and substantiated in accordance with Article 99(1) in conjunction with Rule 55(c) EPC. Exceptionally, the Opposition Division may in application of Article 114(1) EPC consider other grounds for opposition, which, prima facie, in whole or in part would seem to prejudice the maintenance of the European patent. 3. Fresh grounds for opposition may be considered in appeal proceedings only with the approval of the patentee.",
+      "catchword": "",
+      "zenodoReference": "G910010EX1",
+      "languageVersions": [
+        "G910010DP1",
+        "G910010EP1",
+        "G910010EX1",
+        "G910010FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-11-1991",
+      "decisionNumber": "G 11/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The parts of a European patent application or of a European patent relating to the disclosure (the description, claims and drawings) may be corrected under Rule 88, second sentence, EPC only within the limits of what a skilled person would derive directly and unambiguously, using common general knowledge, and seen objectively and relative to the date of filing, from the whole of these documents as filed. Such a correction is of a strictly declaratory nature and thus does not infringe the prohibition of extension under Article 123(2) EPC. 2. Evidence of what was common general knowledge on the date of filing may be furnished in connection with an admissible request for correction in any suitable form.",
+      "catchword": "",
+      "zenodoReference": "G910011EX1",
+      "languageVersions": [
+        "G910011DP1",
+        "G910011EP1",
+        "G910011EX1",
+        "G910011FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-12-1991",
+      "decisionNumber": "G 12/91",
+      "caseCode": "G",
+      "caseYear": "1991",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The decision-making process following written proceedings is completed on the date the decision to be notified is handed over to the EPO postal service by the decision-taking department's formalities section.",
+      "catchword": "",
+      "zenodoReference": "G910012EP1",
+      "languageVersions": [
+        "G910012DP1",
+        "G910012EP1",
+        "G910012FP1",
+        "G910012FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1992",
+      "decisionNumber": "G 1/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The chemical composition of a product is state of the art when the product as such is available to the public and can be analysed and reproduced by the skilled person, irrespective of whether or not particular reasons can be identified for analysing the composition. 2. The same principle applies mutatis mutandis to any other product.",
+      "catchword": "",
+      "zenodoReference": "G920001EX1",
+      "languageVersions": [
+        "G920001DP1",
+        "G920001EP1",
+        "G920001EX1",
+        "G920001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1992",
+      "decisionNumber": "G 2/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] An applicant who fails to pay the further search fees for a non-unitary application when requested to do so by the Search Division under Rule 46(1) EPC cannot pursue that application for the subject-matter in respect of which no search fees have been paid. Such an applicant must file a divisional application in respect of such subject-matter if he wishes to seek protection for it.",
+      "catchword": "",
+      "zenodoReference": "G920002EP1",
+      "languageVersions": [
+        "G920002DP1",
+        "G920002DX1",
+        "G920002EP1",
+        "G920002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1992",
+      "decisionNumber": "G 3/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] When it has been adjudged by a final decision of a national court that a person other than the applicant is entitled to the grant of a European patent, and that person, in compliance with the specific requirements of Article 61(1) EPC, files a new European patent application in respect of the same invention under Article 61(1)(b) EPC, it is not a pre-condition for the application to be accepted that the earlier original usurping application is still pending before the EPO at the time the new application is filed.",
+      "catchword": "",
+      "zenodoReference": "G920003EX1",
+      "languageVersions": [
+        "G920003DP1",
+        "G920003EP1",
+        "G920003EX1",
+        "G920003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1992",
+      "decisionNumber": "G 4/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. A decision against a party who has been duly summoned but who fails to appear at oral proceedings may not be based on facts put forward for the first time during those oral proceedings. 2. Similarly, new evidence may not be considered unless it has been previously notified and it merely supports the assertions of the party who submits it, whereas new arguments may in principle be used to support the reasons for the decision.",
+      "catchword": "",
+      "zenodoReference": "G920004EP1",
+      "languageVersions": [
+        "G920004DP1",
+        "G920004EP1",
+        "G920004FP1",
+        "G920004FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-5-1992",
+      "decisionNumber": "G 5/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The time limit under Article 94, paragraph 2, EPC is excluded from the restitutio in integrum by the provisions of paragraph 5 of Article 122 EPC.",
+      "catchword": "",
+      "zenodoReference": "G920005EP1",
+      "languageVersions": [
+        "G920005DP1",
+        "G920005DX1",
+        "G920005EP1",
+        "G920005FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-6-1992",
+      "decisionNumber": "G 6/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The time limit under Article 94, paragraph 2, EPC is excluded from the restitutio in integrum by the provisions of paragraph 5 of Article 122 EPC.",
+      "catchword": "",
+      "zenodoReference": "G920006EX1",
+      "languageVersions": [
+        "G920006DP1",
+        "G920006EP1",
+        "G920006EX1",
+        "G920006FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-8-1992",
+      "decisionNumber": "G 8/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Eine Beschwerdekammer ist nur dann berechtigt, eine Rechtsfrage der Großen Beschwerdekammer vorzulegen, wenn die Beschwerde zulässig ist, es sei denn, daß die Vorlage gerade eine Rechtsfrage der Zulässigkeit der Beschwerde betrifft.",
+      "zenodoReference": "G920008DU1",
+      "languageVersions": [
+        "G920008DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-9-1992",
+      "decisionNumber": "G 9/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. If the patent proprietor is the sole appellant against an interlocutory decision maintaining a patent in amended form, neither the Board of Appeal nor the non-appealing opponent as a party to the proceedings as of right under Article 107, second sentence, EPC, may challenge the maintenance of the patent as amended in accordance with the interlocutory decision. 2.If the opponent is the sole appellant against an interlocutory decision maintaining a patent in amended form, the patent proprietor is primarily restricted during the appeal proceedings to defending the patent in the form in which it was maintained by the Opposition Division in its interlocutory decision. Amendments proposed by the patent proprietor as a party to the proceedings as of right under Article 107, second sentence, EPC, may be rejected as inadmissible by the Board of Appeal if they are neither appropriate nor necessary.",
+      "catchword": "",
+      "zenodoReference": "G920009EP1",
+      "languageVersions": [
+        "G920009DP1",
+        "G920009DX1",
+        "G920009EP1",
+        "G920009FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-10-1992",
+      "decisionNumber": "G 10/92",
+      "caseCode": "G",
+      "caseYear": "1992",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Under the amended version of Rule 25 EPC in force since 1 October 1988 an applicant may only file a divisional application on the pending earlier European patent application up to the approval in accordance with Rule 51(4) EPC.",
+      "catchword": "",
+      "zenodoReference": "G920010EP1",
+      "languageVersions": [
+        "G920010DP1",
+        "G920010DX1",
+        "G920010EP1",
+        "G920010FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1993",
+      "decisionNumber": "G 1/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. If a European patent as granted contains subject-matter which extends beyond the content of the application as filed in the sense of Article 123(2) EPC and which also limits the scope of protection conferred by the patent, such patent cannot be maintained in opposition proceedings unamended, because the ground for opposition under Article 100(c) EPC prejudices the maintenance of the patent. Nor can it be amended by deleting such limiting subject-matter from the claims, because such amendment would extend the protection conferred, which is prohibited by Article 123(3) EPC. Such a patent can, therefore, only be maintained if there is a basis in the application as filed for replacing such subject-matter without violating Article 123(3) EPC. 2. A feature which has not been disclosed in the application as filed but which has been added to the application during examination and which, without providing a technical contribution to the subject-matter of the claimed invention, merely limits the protection conferred by the patent as granted by excluding protection for part of the subject-matter of the claimed invention as covered by the application as filed, is not to be considered as subject-matter which extends beyond the content of the application as filed in the sense of Article 123(2) EPC. The ground for opposition under Article 100(c) EPC therefore does not prejudice the maintenance of a European patent which includes such a feature.",
+      "catchword": "",
+      "zenodoReference": "G930001EX1",
+      "languageVersions": [
+        "G930001DP1",
+        "G930001EP1",
+        "G930001EX1",
+        "G930001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1993",
+      "decisionNumber": "G 2/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The information concerning the file number of a culture deposit according to Rule 28(1)(c) EPC may not be submitted after expiry of the time limit set out in Rule 28(2)(a) EPC.",
+      "catchword": "",
+      "zenodoReference": "G930002EX1",
+      "languageVersions": [
+        "G930002DP1",
+        "G930002EP1",
+        "G930002EX1",
+        "G930002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1993",
+      "decisionNumber": "G 3/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. A document published during the priority interval, the technical contents of which correspond to that of the priority document, constitutes prior art citable under Article 54(2) EPC against a European patent application claiming that priority, to the extent such priority is not validly claimed. 2. This also applies if a claim to priority is invalid due to the fact that the priority document and the subsequent European application do not concern the same invention because the European application claims subject-matter not disclosed in the priority document.",
+      "catchword": "",
+      "zenodoReference": "G930003EX1",
+      "languageVersions": [
+        "G930003DP1",
+        "G930003EP1",
+        "G930003EX1",
+        "G930003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1993",
+      "decisionNumber": "G 4/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] I. If the patent proprietor is the sole appellant against an interlocutory decision maintaining a patent in amended form, neither the Board of Appeal nor the non-appealing opponent as a party to the proceedings as of right under Article 107, second sentence, EPC, may challenge the maintenance of the patent as amended in accordance with the interlocutory decision. II. If the opponent is the sole appellant against an interlocutory decision maintaining a patent in amended form, the patent proprietor is primarily restricted during the appeal proceedings to defending the patent in the form in which it was maintained by the Opposition Division in its interlocutory decision. Amendments proposed by the patent proprietor as a party to the proceedings as of right under Article 107, second sentence, EPC, may be rejected as inadmissible by the Board of Appeal if they are neither appropriate nor necessary.",
+      "catchword": "",
+      "zenodoReference": "G930004EX1",
+      "languageVersions": [
+        "G930004EX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-5-1993",
+      "decisionNumber": "G 5/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The provisions of Article 122(5) EPC apply to the time limits provided for in Rule 104b(1)(b) (i) and (ii) EPC in conjunction with Articles 157(2)(b) and 158(2) EPC. This nothwithstanding, Euro-PCT applicants may be re-established in the time limit for paying the national fee provided for in Rule 104b EPC in all cases where re-establishment of rights was applied for before Decision G 3/91 was made available to the public.",
+      "catchword": "",
+      "zenodoReference": "G930005EX1",
+      "languageVersions": [
+        "G930005DP1",
+        "G930005EP1",
+        "G930005EX1",
+        "G930005FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-7-1993",
+      "decisionNumber": "G 7/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. An approval of a notified text submitted by an applicant pursuant to Rule 51(4) EPC does not become binding once a communication in accordance with Rule 51(6) EPC has been issued. Following issue of such a communication under Rule 51(6) EPC and until issue of a decision to grant the patent, the Examining Division has a discretion under Rule 86(3) EPC, second sentence, whether or not to allow amendment of the application. II. When exercising such discretion following issue of a communication under Rule 51(6) EPC, an Examining Division must consider all relevant factors. In particular it must consider and balance the applicant's interest in obtaining a patent which is legally valid in all of the designated States, and the EPO's interest in bringing the examination procedure to a close by the issue of a decision to grant the patent. Having regard to the object underlying the issue of a communication under Rule 51(6) EPC, which is to conclude the granting procedure on the basis of the previously approved text, the allowance of a request for amendment at that late stage in the granting procedure will be an exception rather than the rule. III. Reservations under Article 167(2) EPC do not constitute requirements of the EPC which have to be met according to Article 96(2) EPC.",
+      "catchword": "",
+      "zenodoReference": "G930007EX1",
+      "languageVersions": [
+        "G930007DP1",
+        "G930007EP1",
+        "G930007EX1",
+        "G930007FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-8-1993",
+      "decisionNumber": "G 8/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The filing by an opponent, who is sole appellant, of a statement withdrawing his opposition immediately and automatically terminates the appeal proceedings, irrespective of whether the patent proprietor agrees to termination of those proceedings and even if in the Board of Appeal's view the requirements under the EPC for maintaining the patent are not satisfied.",
+      "catchword": "",
+      "zenodoReference": "G930008EP1",
+      "languageVersions": [
+        "G930008DP1",
+        "G930008DX1",
+        "G930008EP1",
+        "G930008FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-9-1993",
+      "decisionNumber": "G 9/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] A European patent cannot be opposed by its own proprietor (overturns ruling in G 1/84).",
+      "catchword": "",
+      "zenodoReference": "G930009EP1",
+      "languageVersions": [
+        "G930009DP1",
+        "G930009EP1",
+        "G930009FP1",
+        "G930009FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-10-1993",
+      "decisionNumber": "G 10/93",
+      "caseCode": "G",
+      "caseYear": "1993",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In an appeal from a decision of an examining division in which a European patent application was refused the board of appeal has the power to examine whether the application or the invention to which it relates meets the requirements of the EPC. The same is true for requirements which the examining division did not take into consideration in the examination proceedings or which it regarded as having been met. If there is reason to believe that such a requirement has not been met, the board shall include this ground in the proceedings.",
+      "catchword": "",
+      "zenodoReference": "G930010EP1",
+      "languageVersions": [
+        "G930010DP1",
+        "G930010DX1",
+        "G930010EP1",
+        "G930010FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1994",
+      "decisionNumber": "G 1/94",
+      "caseCode": "G",
+      "caseYear": "1994",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Intervention of the assumed infringer under Article 105 EPC is admissible during pending appeal proceedings and may be based on any ground for opposition under Article 100 EPC.",
+      "catchword": "",
+      "zenodoReference": "G940001EX1",
+      "languageVersions": [
+        "G940001DP1",
+        "G940001EP1",
+        "G940001EX1",
+        "G940001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1994",
+      "decisionNumber": "G 2/94",
+      "caseCode": "G",
+      "caseYear": "1994",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. A board of appeal has a discretion to allow an accompanying person (who is not entitled under Article 134(1) or (7) EPC to represent parties to proceedings before the EPO) to make submissions during oral proceedings in ex parte proceedings, in addition to the complete presentation of a party's case by the professional representative. 2. (a) In ex parte proceedings a professional representative should request permission for the making of such oral submissions in advance of the day appointed for oral proceedings. The request should state the name and qualifications of the person for whom permission is requested, and should specify the subject-matter of the proposed oral submissions. The board of appeal should exercise its discretion in accordance with the circumstances of each individual case. The main criterion to be considered is that the board should be fully informed of all relevant matters before deciding the case. The board should be satisfied that the oral submissions are made by the accompanying person under the continuing responsibility and control of the professional representative. (b) During either ex parte or inter partes proceedings, a board of appeal should refuse permission for a former member of the boards of appeal to make oral submissions during oral proceedings before it, unless it is completely satisfied that a sufficient period of time has elapsed following termination of such former member's appointment to the boards of appeal, so that the board of appeal could not reasonably be suspected of partiality in deciding the case if it allowed such oral submissions to be made. A board of appeal should normally refuse permission for a former member of the boards of appeal to make oral submissions during oral proceedings before it, until at least three years have elapsed following termination of the former member's appointment to the boards of appeal. After three years have elapsed, permission should be granted except in very special circumstances.",
+      "catchword": "",
+      "zenodoReference": "G940002EP1",
+      "languageVersions": [
+        "G940002DP1",
+        "G940002DX1",
+        "G940002EP1",
+        "G940002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1995",
+      "decisionNumber": "G 1/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In a case where a patent has been opposed on the grounds set out in Article 100(a) EPC, but the opposition has only been substantiated on the grounds of lack of novelty and lack of inventive step, the ground of unpatentable subject-matter based upon Articles 52(1), (2) EPC is a fresh ground for opposition and accordingly may not be introduced into the appeal proceedings without the agreement of the patentee.",
+      "catchword": "",
+      "zenodoReference": "G950001EX1",
+      "languageVersions": [
+        "G950001DP1",
+        "G950001EP1",
+        "G950001EX1",
+        "G950001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1995",
+      "decisionNumber": "G 2/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The point of law referred to the Enlarged Board of Appeal is to be answered as follows: The complete documents forming a European patent application, that is the description, claims and drawings, cannot be replaced by way of a correction under Rule 88 EPC by other documents which the applicants had intended to file with their request for grant.",
+      "catchword": "",
+      "zenodoReference": "G950002EP1",
+      "languageVersions": [
+        "G950002DP1",
+        "G950002DX1",
+        "G950002EP1",
+        "G950002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1995",
+      "decisionNumber": "G 3/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. In Decision T 356/93 (OJ EPO 1995, 545) it was held that a claim defining genetically modified plants having a distinct, stable, herbicide-resistance genetic characteristic was not allowable under Article 53(b) EPC because the claimed genetic modification itself made the modified or transformed plant a \"plant variety\" within the meaning of Article 53(b) EPC. 2. This finding is not in conflict with the findings in either of Decisions T 49/83 (OJ EPO 1984, 112) or T 19/90 (OJ EPO 1990, 476). 3. Consequently, the referral of the question: Does a claim which relates to plants or animals but wherein specific plant or animal varieties are not individually claimed contravene the prohibition on patenting in Article 53(b) EPC if it embraces plant or animal varieties?\" to the Enlarged Board of Appeal by the President of the EPO is inadmissible under Article 112(1)(b) EPC.",
+      "catchword": "",
+      "zenodoReference": "G950003EX1",
+      "languageVersions": [
+        "G950003DP1",
+        "G950003EP1",
+        "G950003EX1",
+        "G950003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1995",
+      "decisionNumber": "G 4/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. During oral proceedings under Article 116 EPC in the context of opposition or opposition appeal proceedings, a person accompanying the professional representative of a party may be allowed to make oral submissions on specific legal or technical issues on behalf of that party, otherwise than under Article 117 EPC, in addition to the complete presentation of the party's case by the professional representative. II. (a) Such oral submissions cannot be made as a matter of right, but only with the permission of and under the discretion of the EPO. (b) The following main criteria should be considered by the EPO when exercising its discretion to allow the making of oral submissions by an accompanying person in opposition or opposition appeal proceedings: (i) The professional representative should request permission for such oral submissions to be made. The request should state the name and qualifications of the accompanying person, and should specify the subject- matter of the proposed oral submissions. (ii) The request should be made sufficiently in advance of the oral proceedings so that all opposing parties are able properly to prepare themselves in relation to the proposed oral submissions. (iii) A request which is made shortly before or at the oral proceedings should in the absence of exceptional circumstances be refused, unless each opposing party agrees to the making of the oral submissions requested. (iv) The EPO should be satisfied that oral submissions by an accompanying person are made under the continuing responsibility and control of the professional representative. (c) No special criteria apply to the making of oral submissions by qualified patent lawyers of countries which are not Contracting States to the EPC.",
+      "catchword": "",
+      "zenodoReference": "G950004EX1",
+      "languageVersions": [
+        "G950004DP1",
+        "G950004EP1",
+        "G950004EX1",
+        "G950004FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-6-1995",
+      "decisionNumber": "G 6/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Rule 71a(1) EPC does not apply to the Boards of Appeal.",
+      "catchword": "",
+      "zenodoReference": "G950006EX1",
+      "languageVersions": [
+        "G950006DP1",
+        "G950006EP1",
+        "G950006EX1",
+        "G950006FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-7-1995",
+      "decisionNumber": "G 7/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In a case where a patent has been opposed under Article 100(a) EPC on the ground that the claims lack an inventive step in view of documents cited in the notice of opposition, the ground of lack of novelty based upon Articles 52(1), 54 EPC is a fresh ground for opposition and accordingly may not be introduced into the appeal proceedings without the agreement of the patentee. However, the allegation that the claims lack novelty in view of the closest prior art document may be considered in the context of deciding upon the ground of lack of inventive step.",
+      "catchword": "",
+      "zenodoReference": "G950007EX1",
+      "languageVersions": [
+        "G950007DP1",
+        "G950007EP1",
+        "G950007EX1",
+        "G950007FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-8-1995",
+      "decisionNumber": "G 8/95",
+      "caseCode": "G",
+      "caseYear": "1995",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] An appeal from a decision of an Examining Division refusing a request under Rule 89 EPC for correction of the decision to grant is to be decided by a Technical Board of Appeal.",
+      "catchword": "",
+      "zenodoReference": "G950008EX1",
+      "languageVersions": [
+        "G950008DP1",
+        "G950008EP1",
+        "G950008EX1",
+        "G950008FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1997",
+      "decisionNumber": "G 1/97",
+      "caseCode": "G",
+      "caseYear": "1997",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. In the context of the European Patent Convention, the jurisdictional measure to be taken in response to requests based on the alleged violation of a fundamental procedural principle and aimed at the revision of a final decision of a board of appeal having the force of res judicata should be the refusal of the requests as inadmissible. II. The decision on inadmissibility is to be issued by the board of appeal which took the decision forming the subject of the request for revision. The decision may be issued immediately and without further procedural formalities. III. This jurisdictional measure applies only to requests directed against a decision of a board of appeal bearing a date after that of the present decision. IV. If the Legal Division of the EPO is asked to decide on the entry in the Register of European Patents of a request directed against a decision of a board of appeal, it must refrain from ordering that the entry be made if the request, in whatever form, is based on the alleged violation of a fundamental procedural principle and aimed at the revision of a final decision of a board of appeal.",
+      "catchword": "",
+      "zenodoReference": "G970001EP1",
+      "languageVersions": [
+        "G970001DP1",
+        "G970001EP1",
+        "G970001FP1",
+        "G970001FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1997",
+      "decisionNumber": "G 2/97",
+      "caseCode": "G",
+      "caseYear": "1997",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The principle of good faith does not impose any obligation on the boards of appeal to notify an appellant that an appeal fee is missing when the notice of appeal is filed so early that the appellant could react and pay the fee in time, if there is no indication--either in the notice of appeal or in any other document filed in relation to the appeal--from which it could be inferred that the appellant would, without such notification, inadvertently miss the time-limit for payment of the appeal fee.",
+      "catchword": "",
+      "zenodoReference": "G970002EX1",
+      "languageVersions": [
+        "G970002DP1",
+        "G970002EP1",
+        "G970002EX1",
+        "G970002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1997",
+      "decisionNumber": "G 3/97",
+      "caseCode": "G",
+      "caseYear": "1997",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1(a): An opposition is not inadmissible purely because the person named as opponent according to Rule 55(a) EPC is acting on behalf of a third party. 1(b): Such an opposition is, however, inadmissible if the involvement of the opponent is to be regarded as circumventing the law by abuse of process. 1(c): Such a circumvention of the law arises, in particular, if: - the opponent is acting on behalf of the patent proprietor; - the opponent is acting on behalf of a client in the context of activities which, taken as a whole, are typically associated with professional representatives, without possessing the relevant qualifications required by Article 134 EPC. 1(d): However, a circumvention of the law by abuse of process does not arise purely because: - a professional representative is acting in his own name on behalf of a client; - an opponent with either a residence or principal place of business in one of the EPC contracting states is acting on behalf of a third party who does not meet this requirement. 2: In determining whether the law has been circumvented by abuse of process, the principle of the free evaluation of evidence is to be applied. The burden of proof is to be borne by the person alleging that the opposition is inadmissible. The deciding body has to be satisfied on the basis of clear and convincing evidence that the law has been circumvented by abuse of process.",
+      "catchword": "",
+      "zenodoReference": "G970003EP1",
+      "languageVersions": [
+        "G970003DP1",
+        "G970003DX1",
+        "G970003EP1",
+        "G970003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1997",
+      "decisionNumber": "G 4/97",
+      "caseCode": "G",
+      "caseYear": "1997",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1(a): An opposition is not inadmissible purely because the person named as opponent according to Rule 55(a) EPC is acting on behalf of a third party. 1(b): Such an opposition is, however, inadmissible if the involvement of the opponent is to be regarded as circumventing the law by abuse of process. 1(c): Such a circumvention of the law arises, in particular, if: - the opponent is acting on behalf of the patent proprietor; - the opponent is acting on behalf of a client in the context of activities which, taken as a whole, are typically associated with professional representatives, without possessing the relevant qualifications required by Article 134 EPC. 1(d): However, a circumvention of the law by abuse of process does not arise purely because: - a professional representative is acting in his own name on behalf of a client; - an opponent with either a residence or principal place of business in one of the EPC contracting states is acting on behalf of a third party who does not meet this requirement. 2: In determining whether the law has been circumvented by abuse of process, the principle of the free evaluation of evidence is to be applied. The burden of proof is to be borne by the person alleging that the opposition is inadmissible. The deciding body has to be satisfied on the basis of clear and convincing evidence that the law has been circumvented by abuse of process. 3: The admissibility of an opposition on grounds relating to the identity of an opponent may be challenged during the course of the appeal, even if no such challenge had been raised before the opposition division.",
+      "catchword": "",
+      "zenodoReference": "G970004EX1",
+      "languageVersions": [
+        "G970004DP1",
+        "G970004EP1",
+        "G970004EX1",
+        "G970004FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1998",
+      "decisionNumber": "G 1/98",
+      "caseCode": "G",
+      "caseYear": "1998",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. A claim wherein specific plant varieties are not individually claimed is not excluded from patentability under Article 53(b), EPC even though it may embrace plant varieties. II. When a claim to a process for the production of a plant variety is examined, Article 64(2) EPC is not to be taken into consideration. III. The exception to patentability in Article 53(b), 1st half-sentence, EPC applies to plant varieties irrespective of the way in which they were produced. Therefore, plant varieties containing genes introduced into an ancestral plant by recombinant gene technology are excluded from patentability.",
+      "catchword": "",
+      "zenodoReference": "G980001EX1",
+      "languageVersions": [
+        "G980001DP1",
+        "G980001EP1",
+        "G980001EX1",
+        "G980001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1998",
+      "decisionNumber": "G 2/98",
+      "caseCode": "G",
+      "caseYear": "1998",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The requirement for claiming priority of \"the same invention\", referred to in Article 87(1) EPC, means that priority of a previous application in respect of a claim in a European patent application in accordance with Article 88 EPC is to be acknowledged only if the skilled person can derive the subject-matter of the claim directly and unambiguously, using common general knowledge, from the previous application as a whole.",
+      "catchword": "",
+      "zenodoReference": "G980002EX1",
+      "languageVersions": [
+        "G980002DP1",
+        "G980002EP1",
+        "G980002EX1",
+        "G980002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1998",
+      "decisionNumber": "G 3/98",
+      "caseCode": "G",
+      "caseYear": "1998",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] For the calculation of the six-month period referred to in Article 55(1) EPC, the relevant date is the date of the actual filing of the European patent application; the date of priority is not to be taken account of in calculating this period.",
+      "catchword": "",
+      "zenodoReference": "G980003EX1",
+      "languageVersions": [
+        "G980003DP1",
+        "G980003EP1",
+        "G980003EX1",
+        "G980003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-1998",
+      "decisionNumber": "G 4/98",
+      "caseCode": "G",
+      "caseYear": "1998",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. Without prejudice to Article 67(4) EPC, the designation of a Contracting State party to the EPC in a European patent application does not retroactively lose its legal effect and is not deemed never to have taken place if the relevant designation fee has not been paid within the applicable time limit. II. The deemed withdrawal of the designation of a Contracting State provided for in Article 91(4) EPC takes effect upon expiry of the time limits mentioned in Article 79(2), Rules 15(2), 25(2) and 107(1) EPC, as applicable, and not upon expiry of the period of grace provided by Rule 85a EPC.",
+      "catchword": "",
+      "zenodoReference": "G980004EX1",
+      "languageVersions": [
+        "G980004DP1",
+        "G980004EP1",
+        "G980004EX1",
+        "G980004FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-1999",
+      "decisionNumber": "G 1/99",
+      "caseCode": "G",
+      "caseYear": "1999",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In principle, an amended claim, which would put the opponent and sole appellant in a worse situation than if it had not appealed, must be rejected. However, an exception to this principle may be made in order to meet an objection put forward by the opponent/appellant or the Board during the appeal proceedings, in circumstances where the patent as maintained in amended form would otherwise have to be revoked as a direct consequence of an inadmissible amendment held allowable by the Opposition Division in its interlocutory decision. In such circumstances, in order to overcome the deficiency, the patent proprietor/respondent may be allowed to file requests, as follows: - in the first place, for an amendment introducing one or more originally disclosed features which limit the scope of the patent as maintained; - if such a limitation is not possible, for an amendment introducing one or more originally disclosed features which extend the scope of the patent as maintained, but within the limits of Article 123(3) EPC; - finally, if such amendments are not possible, for deletion of the inadmissible amendment, but within the limits of Article 123(3) EPC.",
+      "catchword": "",
+      "zenodoReference": "G990001EX1",
+      "languageVersions": [
+        "G990001DP1",
+        "G990001EP1",
+        "G990001EX1",
+        "G990001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-1999",
+      "decisionNumber": "G 2/99",
+      "caseCode": "G",
+      "caseYear": "1999",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] For the calculation of the six-month period referred to in Article 55(1) EPC, the relevant date is the date of the actual filing of the European patent application; the date of priority is not to be taken account of in calculating this period.",
+      "catchword": "",
+      "zenodoReference": "G990002EP1",
+      "languageVersions": [
+        "G990002DP1",
+        "G990002DX1",
+        "G990002EP1",
+        "G990002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-1999",
+      "decisionNumber": "G 3/99",
+      "caseCode": "G",
+      "caseYear": "1999",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. An opposition filed in common by two or more persons, which otherwise meets the requirements of Article 99 EPC and Rules 1 and 55 EPC, is admissible on payment of only one opposition fee. 2. If the opposing party consists of a plurality of persons, an appeal must be filed by the common representative under Rule 100 EPC. Where the appeal is filed by a non-entitled person, the Board of Appeal shall consider it not to be duly signed and consequently invite the common representative to sign it within a given time limit. The non-entitled person who filed the appeal shall be informed of this invitation. If the previous common representative is no longer participating in the proceedings, a new common representative shall be determined pursuant to Rule 100 EPC. 3. In order to safeguard the rights of the patent proprietor and in the interests of procedural efficiency, it has to be clear throughout the procedure who belongs to the group of common opponents or common appellants. If either a common opponent or appellant (including the common representative) intends to withdraw from the proceedings, the EPO shall be notified accordingly by the common representative or by a new common representative determined under Rule 100(1) EPC in order for the withdrawal to take effect.",
+      "catchword": "",
+      "zenodoReference": "G990003EX1",
+      "languageVersions": [
+        "G990003DP1",
+        "G990003EP1",
+        "G990003EX1",
+        "G990003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2002",
+      "decisionNumber": "G 1/02",
+      "caseCode": "G",
+      "caseYear": "2002",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Points 4 and 6 of the Notice from the Vice-President Directorate-General 2 dated 28 April 1999 (OJ EPO 1999, 506) do not conflict with provisions of a higher level.",
+      "catchword": "",
+      "zenodoReference": "G020001EP1",
+      "languageVersions": [
+        "G020001DP1",
+        "G020001EP1",
+        "G020001FP1",
+        "G020001FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2002",
+      "decisionNumber": "G 2/02",
+      "caseCode": "G",
+      "caseYear": "2002",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The TRIPs Agreement does not entitle the applicant for a European patent application to claim priority from a first filing in a State which was not at the relevant dates a member of the Paris Convention but was a member of the WTO/TRIPs Agreement.",
+      "catchword": "",
+      "zenodoReference": "G020002EX1",
+      "languageVersions": [
+        "G020002DP1",
+        "G020002EP1",
+        "G020002EX1",
+        "G020002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2002",
+      "decisionNumber": "G 3/02",
+      "caseCode": "G",
+      "caseYear": "2002",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The TRIPs Agreement does not entitle the applicant for a European patent application to claim priority from a first filing in a State which was not at the relevant dates a member of the Paris Convention but was a member of the WTO/TRIPs Agreement.",
+      "catchword": "",
+      "zenodoReference": "G020003EX1",
+      "languageVersions": [
+        "G020003DP1",
+        "G020003EP1",
+        "G020003EX1",
+        "G020003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2003",
+      "decisionNumber": "G 1/03",
+      "caseCode": "G",
+      "caseYear": "2003",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. An amendment to a claim by the introduction of a disclaimer may not be refused under Article 123(2) EPC for the sole reason that neither the disclaimer nor the subject-matter excluded by it from the scope of the claim have a basis in the application as filed. 2. The following criteria are to be applied for assessing the allowability of a disclaimer which is not disclosed in the application as filed: 2.1 A disclaimer may be allowable in order to: - restore novelty by delimiting a claim against state of the art under Article 54(3) and (4) EPC; - restore novelty by delimiting a claim against an accidental anticipation under Article 54(2) EPC; an anticipation is accidental if it is so unrelated to and remote from the claimed invention that the person skilled in the art would never have taken it into consideration when making the invention; and - disclaim subject-matter which, under Articles 52 to 57 EPC, is excluded from patentability for non-technical reasons. 2.2 A disclaimer should not remove more than is necessary either to restore novelty or to disclaim subject-matter excluded from patentability for non-technical reasons. 2.3 A disclaimer which is or becomes relevant for the assessment of inventive step or sufficiency of disclosure adds subject-matter contrary to Article 123(2) EPC. 2.4 A claim containing a disclaimer must meet the requirements of clarity and conciseness of Article 84 EPC.",
+      "catchword": "",
+      "zenodoReference": "G030001EX1",
+      "languageVersions": [
+        "G030001DP1",
+        "G030001EP1",
+        "G030001EX1",
+        "G030001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2003",
+      "decisionNumber": "G 2/03",
+      "caseCode": "G",
+      "caseYear": "2003",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] 1. An amendment to a claim by the introduction of a disclaimer may not be refused under Article 123(2) EPC for the sole reason that neither the disclaimer nor the subject-matter excluded by it from the scope of the claim have a basis in the application as filed. 2. The following criteria are to be applied for assessing the allowability of a disclaimer which is not disclosed in the application as filed: 2.1 A disclaimer may be allowable in order to: - restore novelty by delimiting a claim against state of the art under Article 54(3) and (4) EPC; - restore novelty by delimiting a claim against an accidental anticipation under Article 54(2) EPC; an anticipation is accidental if it is so unrelated to and remote from the claimed invention that the person skilled in the art would never have taken it into consideration when making the invention; and - disclaim subject-matter which, under Articles 52 to 57 EPC, is excluded from patentability for non-technical reasons. 2.2 A disclaimer should not remove more than is necessary either to restore novelty or to disclaim subject-matter excluded from patentability for non-technical reasons. 2.3 A disclaimer which is or becomes relevant for the assessment of inventive step or sufficiency of disclosure adds subject-matter contrary to Article 123(2) EPC. 2.4 A claim containing a disclaimer must meet the requirements of clarity and conciseness of Article 84 EPC.",
+      "catchword": "",
+      "zenodoReference": "G030002EX1",
+      "languageVersions": [
+        "G030002EX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2003",
+      "decisionNumber": "G 3/03",
+      "caseCode": "G",
+      "caseYear": "2003",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1.In the event of interlocutory revision under Article 109(1) EPC, the department of the first instance whose decision has been appealed is not competent to refuse a request of the appellant for reimbursement of the appeal fee. 2.The board of appeal which would have been competent under Article 21 EPC to deal with the substantive issues of the appeal if no interlocutory revision had been granted is competent to decide on the request.",
+      "catchword": "",
+      "zenodoReference": "G030003EX1",
+      "languageVersions": [
+        "G030003DP1",
+        "G030003EP1",
+        "G030003EX1",
+        "G030003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2004",
+      "decisionNumber": "G 1/04",
+      "caseCode": "G",
+      "caseYear": "2004",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. In order that the subject-matter of a claim relating to a diagnostic method practised on the human or animal body falls under the prohibition of Article 52(4) EPC, the claim is to include the features relating to: (i) the diagnosis for curative purposes stricto sensu representing the deductive medical or veterinary decision phase as a purely intellectual exercise, (ii) the preceding steps which are constitutive for making that diagnosis, and (iii) the specific interactions with the human or animal body which occur when carrying those out among these preceding steps which are of a technical nature. 2. Whether or not a method is a diagnostic method within the meaning of Article 52(4) EPC may neither depend on the participation of a medical or veterinary practitioner, by being present or by bearing the responsibility, nor on the fact that all method steps can also, or only, be practised by medical or technical support staff, the patient himself or herself or an automated system. Moreover, no distinction is to be made in this context between essential method steps having diagnostic character and non-essential method steps lacking it. 3. In a diagnostic method under Article 52(4) EPC, the method steps of a technical nature belonging to the preceding steps which are constitutive for making the diagnosis for curative purposes stricto sensu must satisfy the criterion \"practised on the human or animal body\". 4. Article 52(4) EPC does not require a specific type and intensity of interaction with the human or animal body; a preceding step of a technical nature thus satisfies the criterion \"practised on the human or animal body\" if its performance implies any interaction with the human or animal body, necessitating the presence of the latter.",
+      "catchword": "",
+      "zenodoReference": "G040001EX1",
+      "languageVersions": [
+        "G040001DP1",
+        "G040001EP1",
+        "G040001EX1",
+        "G040001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2004",
+      "decisionNumber": "G 2/04",
+      "caseCode": "G",
+      "caseYear": "2004",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] (see Order)",
+      "catchword": "",
+      "zenodoReference": "G040002EX1",
+      "languageVersions": [
+        "G040002DP1",
+        "G040002EP1",
+        "G040002EX1",
+        "G040002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2004",
+      "decisionNumber": "G 3/04",
+      "caseCode": "G",
+      "caseYear": "2004",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] After withdrawal of the sole appeal, the proceedings may not be continued with a third party who intervened during the appeal proceedings.",
+      "catchword": "",
+      "zenodoReference": "G040003EP1",
+      "languageVersions": [
+        "G040003DP1",
+        "G040003DX1",
+        "G040003EP1",
+        "G040003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2005",
+      "decisionNumber": "G 1/05",
+      "caseCode": "G",
+      "caseYear": "2005",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. If a member of a Board of Appeal in a notice of withdrawal gives a ground which may by its nature constitute a possible ground for an objection of partiality that ground should normally be respected by the decision on replacement of the Board member concerned (Reasons, point 7). II. As regards proceedings before the Enlarged Board of Appeal and unless there are specific circumstances throwing doubt on the Board member's ability to approach the parties' submissions with an open mind on a later occasion there cannot be any objectively justified, i.e. reasonable suspicion of partiality against a member of the Enlarged Board of Appeal within the meaning of Article 24(3), first sentence, EPC for the reason that a position on the matter was adopted in a prior decision of a Board of Appeal in which the Board member concerned had participated (Reasons, point 27).",
+      "catchword": "",
+      "zenodoReference": "G050001EX1",
+      "languageVersions": [
+        "G050001DP1",
+        "G050001DP2",
+        "G050001EP1",
+        "G050001EP2",
+        "G050001EX1",
+        "G050001EX2",
+        "G050001FP1",
+        "G050001FP2"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2006",
+      "decisionNumber": "G 1/06",
+      "caseCode": "G",
+      "caseYear": "2006",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In the case of a sequence of applications consisting of a root (originating) application followed by divisional applications, each divided from its predecessor, it is a necessary and sufficient condition for a divisional application of that sequence to comply with Article 76(1), second sentence, EPC that anything disclosed in that divisional application be directly and unambiguously derivable from what is disclosed in each of the preceding applications as filed.",
+      "catchword": "",
+      "zenodoReference": "G060001EX1",
+      "languageVersions": [
+        "G060001DP1",
+        "G060001EP1",
+        "G060001EX1",
+        "G060001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2006",
+      "decisionNumber": "G 2/06",
+      "caseCode": "G",
+      "caseYear": "2006",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. The request for a preliminary ruling by the European Court of Justice on the questions suggested is rejected as inadmissible. 2. The questions referred to the Enlarged Board of Appeal are answered as follows: Question 1: Rule 28(c) EPC (formerly Rule 23d(c) EPC) applies to all pending applications, including those filed before the entry into force of the rule. Question 2: Rule 28(c) EPC (formerly Rule 23d(c) EPC) forbids the patenting of claims directed to products which - as described in the application  at the filing date could be prepared exclusively by a method which necessarily involved the destruction of the human embryos from which the said products are derived, even if the said method is not part of the claims. Question 3: No answer is required since Questions 1 and 2 have been answered with yes. Question 4: In the context of the answer to question 2 it is not of relevance that after the filing date the same products could be obtained without having to recur to a method necessarily involving the destruction of human embryos.",
+      "catchword": "",
+      "zenodoReference": "G060002EX1",
+      "languageVersions": [
+        "G060002DP1",
+        "G060002EP1",
+        "G060002EX1",
+        "G060002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2007",
+      "decisionNumber": "G 1/07",
+      "caseCode": "G",
+      "caseYear": "2007",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The questions referred to the Enlarged Board of Appeal are answered as follows: 1. A claimed imaging method, in which, when carried out, maintaining the life and health of the subject is important and which comprises or encompasses an invasive step representing a substantial physical intervention on the body which requires professional medical expertise to be carried out and which entails a substantial health risk even when carried out with the required professional care and expertise, is excluded from patentability as a method for treatment of the human or animal body by surgery pursuant to Article 53(c) EPC. 2a. A claim which comprises a step encompassing an embodiment which is a \"method for treatment of the human or animal body by surgery\" within the meaning of Article 53(c) EPC cannot be left to encompass that embodiment. 2b. The exclusion from patentability under Article 53(c) EPC can be avoided by disclaiming the embodiment, it being understood that in order to be patentable the claim including the disclaimer must fulfil all the requirements of the EPC and, where applicable, the requirements for a disclaimer to be allowable as defined in decisions G 1/03 and G 2/03 of the Enlarged Board of Appeal. 2c. Whether or not the wording of the claim can be amended so as to omit the surgical step without offending against the EPC must be assessed on the basis of the overall circumstances of the individual case under consideration. 3. A claimed imaging method is not to be considered as being a \"treatment of the human or animal body by surgery\" within the meaning of Article 53(c) EPC merely because during a surgical intervention the data obtained by the use of the method immediately allow a surgeon to decide on the course of action to be taken during a surgical intervention.",
+      "catchword": "",
+      "zenodoReference": "G070001EX1",
+      "languageVersions": [
+        "G070001DP1",
+        "G070001EP1",
+        "G070001EX1",
+        "G070001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2007",
+      "decisionNumber": "G 2/07",
+      "caseCode": "G",
+      "caseYear": "2007",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The questions of law referred to the Enlarged Board of Appeal are answered as follows: 1. A non-microbiological process for the production of plants which contains or consists of the steps of sexually crossing the whole genomes of plants and of subsequently selecting plants is in principle excluded from patentability as being \"essentially biological\" within the meaning of Article 53(b) EPC. 2. Such a process does not escape the exclusion of Article 53(b) EPC merely because it contains, as a further step or as part of any of the steps of crossing and selection, a step of a technical nature which serves to enable or assist the performance of the steps of sexually crossing the whole genomes of plants or of subsequently selecting plants. 3. If, however, such a process contains within the steps of sexually crossing and selecting an additional step of a technical nature, which step by itself introduces a trait into the genome or modifies a trait in the genome of the plant produced, so that the introduction or modification of that trait is not the result of the mixing of the genes of the plants chosen for sexual crossing, then the process is not excluded from patentability under Article 53(b) EPC. 4. In the context of examining whether such a process is excluded from patentability as being \"essentially biological\" within the meaning of Article 53(b) EPC, it is not relevant whether a step of a technical nature is a new or known measure, whether it is trivial or a fundamental alteration of a known process, whether it does or could occur in nature or whether the essence of the invention lies in it.",
+      "catchword": "",
+      "zenodoReference": "G070002EX1",
+      "languageVersions": [
+        "G070002DP1",
+        "G070002EP1",
+        "G070002EX1",
+        "G070002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2008",
+      "decisionNumber": "G 1/08",
+      "caseCode": "G",
+      "caseYear": "2008",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The questions of law referred to the Enlarged Board of Appeal are answered as follows: 1. A non-microbiological process for the production of plants which contains or consists of the steps of sexually crossing the whole genomes of plants and of subsequently selecting plants is in principle excluded from patentability as being \"essentially biological\" within the meaning of Article 53(b) EPC. 2. Such a process does not escape the exclusion of Article 53(b) EPC merely because it contains, as a further step or as part of any of the steps of crossing and selection, a step of a technical nature which serves to enable or assist the performance of the steps of sexually crossing the whole genomes of plants or of subsequently selecting plants. 3. If, however, such a process contains within the steps of sexually crossing and selecting an additional step of a technical nature, which step by itself introduces a trait into the genome or modifies a trait in the genome of the plant produced, so that the introduction or modification of that trait is not the result of the mixing of the genes of the plants chosen for sexual crossing, then the process is not excluded from patentability under Article 53(b) EPC. 4. In the context of examining whether such a process is excluded from patentability as being \"essentially biological\" within the meaning of Article 53(b) EPC, it is not relevant whether a step of a technical nature is a new or known measure, whether it is trivial or a fundamental alteration of a known process, whether it does or could occur in nature or whether the essence of the invention lies in it.",
+      "catchword": "",
+      "zenodoReference": "G080001EX1",
+      "languageVersions": [
+        "G080001DP1",
+        "G080001EP1",
+        "G080001EX1",
+        "G080001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2008",
+      "decisionNumber": "G 2/08",
+      "caseCode": "G",
+      "caseYear": "2008",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The questions referred to the Enlarged Board of Appeal are answered as follows: Question 1: Where it is already known to use a medicament to treat an illness, Article 54(5) EPC does not exclude that this medicament be patented for use in a different treatment by therapy of the same illness. Question 2: Such patenting is also not excluded where a dosage regime is the only feature claimed which is not comprised in the state of the art. Question 3: Where the subject matter of a claim is rendered novel only by a new therapeutic use of a medicament, such claim may no longer have the format of a so called Swiss-type claim as instituted by decision G 5/83. A time-limit of three months after publication of the present decision in the Official Journal of the European Patent Office is set in order that future applicants comply with this new situation.",
+      "catchword": "",
+      "zenodoReference": "G080002EX1",
+      "languageVersions": [
+        "G080002DP1",
+        "G080002EP1",
+        "G080002EX1",
+        "G080002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2008",
+      "decisionNumber": "G 3/08",
+      "caseCode": "G",
+      "caseYear": "2008",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. In exercising his or her right of referral a President of the EPO is entitled to make full use of the discretion granted by Article 112 (1) (b) EPC, even if his or her appreciation of the need for a referral has changed after a relatively short time. 2. Different decisions by a single Technical Board of Appeal in differing compositions may be the basis of an admissible referral by the President of the EPO of a point of law to the Enlarged Board of Appeal pursuant to Article 112 (1) (b) EPC. 3. As the wording of Article 112 (1) (b) EPC is not clear with respect to the meaning of different/abweichende/ divergent decisions the provision has to be interpreted in the light of its object and purpose according to Article 31 of the Vienna Convention on the Law of Treaties (VCLT). The purpose of the referral right under 112 (1) (b) EPC is to establish uniformity of law within the European patent system. Having regard to this purpose of the presidential right to refer legal questions to the Enlarged Board of Appeal the notion different decisions has to be understood restrictively in the sense of conflicting decisions. 4. The notion of legal development is an additional factor which must be carefully considered when interpreting the notion of different decision in Article 112 (1) (b) EPC. Development of the law is an essential aspect of its application, whatever method of interpretation is applied, and is therefore inherent in all judicial activity. Consequently, legal development as such cannot on its own form the basis for a referral, only because case law in new legal and/or technical fields does not always develop in linear fashion, and earlier approaches may be abandoned or modified. 5. Legal rulings are characterised not by their verdicts, but by their grounds. The Enlarged Board of Appeal may thus take obiter dicta into account in examining whether two decisions satisfy the requirements of Article 112 (1) (b) EPC. 6. T 424/03, Microsoft does deviate from a view expressed in T 1173/97, IBM, concerning whether a claim to a program on a computer-readable medium necessarily avoids exclusion from patentability under Article 52(2) EPC. However this is a legitimate development of the case law and there is no divergence which would make the referral of this point to the Enlarged Board of Appeal by the President admissible. 7. The Enlarged Board of Appeal cannot identify any other inconsistencies between the grounds of the decisions which the referral by the President alleges are divergent. The referral is therefore inadmissible under Article 112(1)(b) EPC.",
+      "catchword": "",
+      "zenodoReference": "G080003EX1",
+      "languageVersions": [
+        "G080003DP1",
+        "G080003EX1",
+        "G080003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-2008",
+      "decisionNumber": "G 4/08",
+      "caseCode": "G",
+      "caseYear": "2008",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Die Große Beschwerdekammer beantwortet die drei ihr vorgelegten Rechtsfragen wie folgt: Frage 1: Wenn eine internationale Patentanmeldung nach dem PCT in einer Amtssprache des EPA eingereicht und veröffentlicht wurde, ist es nicht möglich, beim Eintritt in die europäische Phase eine Übersetzung der Anmeldung in eine der beiden anderen Amtssprachen einzureichen. Frage 2: Die Organe des EPA können im schriftlichen Verfahren zu einer europäischen Patentanmeldung oder zu einer internationalen Anmeldung in der regionalen Phase keine andere Amtssprache des EPA verwenden als die Verfahrenssprache der Anmeldung gemäß Artikel 14 (3) EPÜ. Frage 3: Diese Frage ist gegenstandslos.",
+      "zenodoReference": "G080004DP1",
+      "languageVersions": [
+        "G080004DP1",
+        "G080004EP1",
+        "G080004FP1",
+        "G080004FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2009",
+      "decisionNumber": "G 1/09",
+      "caseCode": "G",
+      "caseYear": "2009",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] In the case where no appeal is filed, a European Patent application which has been refused by a decision of the Examining Division is thereafter still pending within the meaning of Rule 25 EPC 1973 (Rule 36(1) EPC) until the expiry of the time limit for filing a notice of appeal.",
+      "catchword": "",
+      "zenodoReference": "G090001EX1",
+      "languageVersions": [
+        "G090001DP1",
+        "G090001EP1",
+        "G090001EX1",
+        "G090001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2010",
+      "decisionNumber": "G 1/10",
+      "caseCode": "G",
+      "caseYear": "2010",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The questions referred to the Enlarged Board of Appeal are answered as follows: 1. Since Rule 140 EPC is not available to correct the text of a patent, a patent proprietor's request for such a correction is inadmissible whenever made, including after the initiation of opposition proceedings. 2. In view of the answer to the first referred question, the second referred question requires no answer.",
+      "catchword": "",
+      "zenodoReference": "G100001EX1",
+      "languageVersions": [
+        "G100001DP1",
+        "G100001EP1",
+        "G100001EX1",
+        "G100001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2010",
+      "decisionNumber": "G 2/10",
+      "caseCode": "G",
+      "caseYear": "2010",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The question referred to the Enlarged Board of Appeal is answered as follows: 1a. An amendment to a claim by the introduction of a disclaimer disclaiming from it subject-matter disclosed in the application as filed infringes Article 123(2) EPC if the subject-matter remaining in the claim after the introduction of the disclaimer is not, be it explicitly or implicitly, directly and unambiguously disclosed to the skilled person using common general knowledge, in the application as filed. 1b. Determining whether or not that is the case requires a technical assessment of the overall technical circumstances of the individual case under consideration, taking into account the nature and extent of the disclosure in the application as filed, the nature and extent of the disclaimed subject-matter and its relationship with the subject-matter remaining in the claim after the amendment.",
+      "catchword": "",
+      "zenodoReference": "G100002EX1",
+      "languageVersions": [
+        "G100002DP1",
+        "G100002EP1",
+        "G100002EX1",
+        "G100002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2011",
+      "decisionNumber": "G 1/11",
+      "caseCode": "G",
+      "caseYear": "2011",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] A technical board of appeal is competent to hear an appeal against an EPO examining division's decision  taken separately from its decision granting a patent or refusing the application  not to refund search fees under Rule 64(2) EPC.",
+      "catchword": "",
+      "zenodoReference": "G110001EP1",
+      "languageVersions": [
+        "G110001DP1",
+        "G110001DX1",
+        "G110001EP1",
+        "G110001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2012",
+      "decisionNumber": "G 1/12",
+      "caseCode": "G",
+      "caseYear": "2012",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Die der Großen Beschwerdekammer vorgelegten Fragen werden wie folgt beantwortet: Frage 1 Die umformulierte Frage 1 - nämlich ob es in dem Fall, dass eine Beschwerdeschrift entsprechend der Regel 99 (1) a) EPÜ den Namen und die Anschrift des Beschwerdeführers nach Maßgabe der Regel 41 (2) c) EPÜ enthält und behauptet wird, es sei aus Versehen die falsche Identität angegeben worden und die wirkliche Absicht sei es gewesen, die Beschwerde im Namen der juristischen Person einzulegen, die sie hätte einlegen sollen, möglich ist, diesen Fehler nach Regel 101 (2) EPÜ auf einen Antrag hin zu korrigieren, den Namen durch den des wahren Beschwerdeführers zu ersetzen - wird bejaht, sofern die Erfordernisse der Regel 101 (1) EPÜ erfüllt sind. Frage 2 Im Verfahren vor dem EPA findet der Grundsatz der freien Beweiswürdigung Anwendung. Dies gilt auch für den Problemkreis in dieser Vorlagesache. Frage 3 Im Falle einer fehlerhaften Angabe des Namens des Beschwerdeführers greift nach den in der Rechtsprechung der Beschwerdekammern aufgestellten Bedingungen das allgemeine Verfahren für die Berichtigung von Mängeln nach Regel 139 Satz 1 EPÜ. Frage 4 In Anbetracht der Antworten auf die Fragen 1 und 3 muss die Frage 4 nicht beantwortet werden.",
+      "zenodoReference": "G120001DP1",
+      "languageVersions": [
+        "G120001DP1",
+        "G120001EP1",
+        "G120001EX1",
+        "G120001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2012",
+      "decisionNumber": "G 2/12",
+      "caseCode": "G",
+      "caseYear": "2012",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] 1. Der Ausschluss von im Wesentlichen biologischen Verfahren zur Züchtung von Pflanzen in Artikel 53 b) EPÜ wirkt sich nicht negativ auf die Gewährbarkeit eines Erzeugnisanspruchs aus, der auf Pflanzen oder Pflanzenmaterial wie eine Frucht gerichtet ist. 2. Insbesondere steht die Tatsache, dass das einzige am Anmeldetag verfügbare Verfahren zur Erzeugung des beanspruchten Gegenstands ein in der Patentanmeldung offenbartes im Wesentlichen biologisches Verfahren zur Züchtung von Pflanzen ist, der Gewährbarkeit eines Anspruchs nicht entgegen, der auf Pflanzen oder Pflanzenmaterial gerichtet ist, bei denen es sich nicht um eine Pflanzensorte handelt. 3. Unter diesen Umständen ist es nicht relevant, dass sich der durch den Erzeugnisanspruch verliehene Schutz auf die Erzeugung des beanspruchten Erzeugnisses durch ein im Wesentlichen biologisches Verfahren für die Züchtung von Pflanzen erstreckt, das nach Artikel 53 b) EPÜ als solches nicht patentierbar ist.",
+      "zenodoReference": "G120002DP1",
+      "languageVersions": [
+        "G120002DP1",
+        "G120002EP1",
+        "G120002EX1",
+        "G120002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2013",
+      "decisionNumber": "G 1/13",
+      "caseCode": "G",
+      "caseYear": "2013",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Die der Großen Beschwerdekammer vorgelegten Fragen werden wie folgt beantwortet: 1. Wird ein Einspruch von einem Unternehmen eingelegt, das später gemäß dem maßgeblichen nationalen Recht in jeder Hinsicht aufhört zu existieren, anschließend aber nach einer Vorschrift dieses Rechts wiederauflebt und als fortgeführt gilt, als hätte es nie aufgehört zu existieren, und treten all diese Ereignisse ein, bevor die Entscheidung der Einspruchsabteilung über die Aufrechterhaltung des angefochtenen Patents in geänderter Fassung rechtskräftig wird, so muss das Europäische Patentamt die Rückwirkung dieser Vorschrift des nationalen Rechts anerkennen und die Fortsetzung des Einspruchsverfahrens durch das wiederaufgelebte Unternehmen zulassen. 2. Wird bei einer Sachlage gemäß Frage 1 im Namen des nicht mehr existierenden einsprechenden Unternehmens fristgerecht eine wirksame Beschwerde gegen die Entscheidung über die Aufrechterhaltung des europäischen Patents in geänderter Fassung eingelegt und erfolgt das  in Frage 1 beschriebene  rückwirkende Wiederaufleben dieses Unternehmens nach Einlegung der Beschwerde und nach Ablauf der Beschwerdefrist gemäß Artikel 108 EPÜ, so muss die Beschwerdekammer die Beschwerde als zulässig behandeln. 3. Nicht zutreffend.",
+      "zenodoReference": "G130001DP1",
+      "languageVersions": [
+        "G130001DP1",
+        "G130001EP1",
+        "G130001EX1",
+        "G130001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2013",
+      "decisionNumber": "G 2/13",
+      "caseCode": "G",
+      "caseYear": "2013",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] 1. Der Ausschluss von im Wesentlichen biologischen Verfahren zur Züchtung von Pflanzen in Artikel 53 b) EPÜ wirkt sich nicht negativ auf die Gewährbarkeit eines Erzeugnisanspruchs aus, der auf Pflanzen oder Pflanzenmaterial wie Pflanzenteile gerichtet ist. 2. a) Die Tatsache, dass die Verfahrensmerkmale eines Product-by-process-Anspruchs, der auf Pflanzen oder Pflanzenmaterial gerichtet ist, bei denen es sich nicht um eine Pflanzensorte handelt, ein im Wesentlichen biologisches Verfahren zur Züchtung von Pflanzen definieren, steht der Gewährbarkeit des Anspruchs nicht entgegen. 2. b) Die Tatsache, dass das einzige am Anmeldetag verfügbare Verfahren zur Erzeugung des beanspruchten Gegenstands ein in der Patentanmeldung offenbartes im Wesentlichen biologisches Verfahren zur Züchtung von Pflanzen ist, steht der Gewährbarkeit eines Anspruchs nicht entgegen, der auf Pflanzen oder Pflanzenmaterial gerichtet ist, bei denen es sich nicht um eine Pflanzensorte handelt. 3. Unter diesen Umständen ist es nicht relevant, dass sich der durch den Erzeugnisanspruch verliehene Schutz auf die Erzeugung des beanspruchten Erzeugnisses durch ein im Wesentlichen biologisches Verfahren für die Züchtung von Pflanzen erstreckt, das nach Artikel 53 b) EPÜ als solches nicht patentierbar ist.",
+      "zenodoReference": "G130002DP1",
+      "languageVersions": [
+        "G130002DP1",
+        "G130002EP1",
+        "G130002EX1",
+        "G130002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2014",
+      "decisionNumber": "G 1/14",
+      "caseCode": "G",
+      "caseYear": "2014",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] 1. Befasst eine Beschwerdekammer die Große Beschwerdekammer mit einer Vorlagefrage nach Artikel 112 (1) a) EPU, so obliegt es vorrangig der vorlegenden Beschwerdekammer, in der Vorlageentscheidung darzulegen, dass und warum sie eine Entscheidung der Großen Beschwerdekammer über die Vorlagefrage für erforderlich zur Entscheidung in dem vor ihr anhängigen Beschwerdeverfahren erachtet. Dies ergibt sich auch aus Artikel 22 (2) Satz 2 VOBK, wonach die vorlegende Beschwerdekammer in der Vorlageentscheidung den Zusammenhang der vorgelegten Fragen darzulegen hat. 2. In jedem Fall hat die Große Beschwerdekammer zu prüfen, ob eine Vorlage die Voraussetzungen von Artikel 112 (1) a) EPÜ (einschließlich des Erforderlichkeitskriteriums) erfüllt und damit zulässig ist. 3. Beruht die Vorlage auf einer offensichtlich falschen Anwendung einer Rechtsvorschrift, mit der Folge, dass bei richtiger Rechtsanwendung dieser Vorschrift eine Beantwortung der Vorlagefrage durch die Große Beschwerdekammer nicht mehr als erforderlich für die Entscheidung im Beschwerdeverfahren erscheint, ist sie allerdings als unzulässig zu werten.",
+      "zenodoReference": "G140001DP1",
+      "languageVersions": [
+        "G140001DP1",
+        "G140001DX1",
+        "G140001EP1",
+        "G140001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2014",
+      "decisionNumber": "G 3/14",
+      "caseCode": "G",
+      "caseYear": "2014",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Bei der Prüfung nach Artikel 101 (3) EPÜ, ob das Patent in der geänderten Fassung den Erfordernissen des EPÜ genügt, können die Ansprüche des Patents nur auf die Erfordernisse des Artikels 84 EPÜ geprüft werden, sofern und dann auch nur soweit  diese Änderung einen Verstoß gegen Artikel 84 EPÜ herbeiführt.",
+      "zenodoReference": "G140003DP1",
+      "languageVersions": [
+        "G140003DP1",
+        "G140003EP1",
+        "G140003EX1",
+        "G140003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2015",
+      "decisionNumber": "G 1/15",
+      "caseCode": "G",
+      "caseYear": "2015",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Das Recht auf Teilpriorität für einen Anspruch, der aufgrund eines oder mehrerer generischer Ausdrücke oder anderweitig alternative Gegenstände umfasst (generischer \"ODER\"-Anspruch), kann nach dem EPÜ nicht verweigert werden, sofern diese alternativen Gegenstände im Prioritätsdokument erstmals, direkt  oder zumindest implizit , eindeutig und ausführbar offenbart sind. Andere materiellrechtliche Bedingungen oder Einschränkungen finden in diesem Zusammenhang keine Anwendung.",
+      "zenodoReference": "G150001DP1",
+      "languageVersions": [
+        "G150001DP1",
+        "G150001EP1",
+        "G150001EX1",
+        "G150001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2301-2015",
+      "decisionNumber": "G 2301/15",
+      "caseCode": "G",
+      "caseYear": "2015",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] 1. The law-making bodies have so shaped the proceedings for a decision for a proposal under Article 23(1) EPC that they take proper judicial form. The arrangements laid down in Articles 2(5) RPEBA and Article 10 BDS/EBA for the composition of the Enlarged Board of Appeal in proceedings under Article 23(1) EPC are compatible with the European Patent Convention and general principles of law. 2. Article 12a(5) RPEBA requires that the request under Article 12a(1) RPEBA specify individual incidents and the evidence for them, and give reasons why they constitute a serious ground within the meaning of Article 23(1) EPC.",
+      "catchword": "",
+      "zenodoReference": "G152301EU1",
+      "languageVersions": [
+        "G152301EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2016",
+      "decisionNumber": "G 1/16",
+      "caseCode": "G",
+      "caseYear": "2016",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] For the purpose of considering whether a claim amended by the introduction of an undisclosed disclaimer is allowable under Article 123(2) EPC, the disclaimer must fulfil one of the criteria set out in point 2.1 of the order of decision G 1/03. The introduction of such a disclaimer may not provide a technical contribution to the subject-matter disclosed in the application as filed. In particular, it may not be or become relevant for the assessment of inventive step or for the question of sufficiency of disclosure. The disclaimer may not remove more than necessary either to restore novelty or to disclaim subject-matter excluded from patentability for non-technical reasons.",
+      "catchword": "",
+      "zenodoReference": "G160001EX1",
+      "languageVersions": [
+        "G160001DP1",
+        "G160001EP1",
+        "G160001EX1",
+        "G160001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2301-2016",
+      "decisionNumber": "G 2301/16",
+      "caseCode": "G",
+      "caseYear": "2016",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] For the Enlarged Board to be able to continue with these proceedings the position of the Petitioner would have to be that it did not agree with the Office President and acknowledged that, from an institutional point of view, the pressure exercised by the Office President in the present case was incompatible with the judicial independence of the Enlarged Board guaranteed by the EPC. As the Petitioner did not clearly distance itself from the Office Presidents position, there is the threat of disciplinary measures against the members of the Enlarged Board. It is then the Enlarged Boards judicial independence in deciding on this case which is fundamentally denied.",
+      "zenodoReference": "G162301EU1",
+      "languageVersions": [
+        "G162301EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2018",
+      "decisionNumber": "G 1/18",
+      "caseCode": "G",
+      "caseYear": "2018",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. An appeal is deemed not to have been filed in the following cases: (a) where notice of appeal was filed within the two-month time limit prescribed in Article 108, first sentence, EPC AND the appeal fee was paid after expiry of that two month time limit; (b) where notice of appeal was filed after expiry of the two month time limit prescribed in Article 108, first sentence, EPC AND the appeal fee was paid after expiry of that two month time limit; (c) where the appeal fee was paid within the two month time limit prescribed in Article 108, first sentence, EPC for filing notice of appeal AND notice of appeal was filed after expiry of that two month time limit. 2. In the cases referred to in answers 1(a) to (c), reimbursement of the appeal fee is to be ordered ex officio. 3. Where the appeal fee was paid within or after the two month time limit prescribed in Article 108, first sentence, EPC for filing notice of appeal AND no notice of appeal was filed at all, the appeal fee is to be reimbursed.",
+      "catchword": "",
+      "zenodoReference": "G180001EP1",
+      "languageVersions": [
+        "G180001DP1",
+        "G180001EP1",
+        "G180001FP1",
+        "G180001FX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2019",
+      "decisionNumber": "G 1/19",
+      "caseCode": "G",
+      "caseYear": "2019",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] A computer-implemented simulation of a technical system or process that is claimed as such can, for the purpose of assessing inventive step, solve a technical problem by producing a technical effect going beyond the simulation's implementation on a computer. For that assessment it is not a sufficient condition that the simulation is based, in whole or in part, on technical principles underlying the simulated system or process. The answers to the first and second questions are no different if the computer-implemented simulation is claimed as part of a design process, in particular for verifying a design.",
+      "catchword": "",
+      "zenodoReference": "G190001EX1",
+      "languageVersions": [
+        "G190001DP1",
+        "G190001EP1",
+        "G190001EX1",
+        "G190001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2019",
+      "decisionNumber": "G 2/19",
+      "caseCode": "G",
+      "caseYear": "2019",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] 1. Ein Dritter im Sinne von Artikel 115 EPÜ, der gegen die Entscheidung über die Erteilung eines europäischen Patents Beschwerde eingelegt hat, hat keinen Anspruch darauf, dass vor einer Beschwerdekammer des Europäischen Patentamtes mündlich über sein Begehren verhandelt wird, zur Beseitigung vermeintlich undeutlicher Patentansprüche (Artikel 84 EPÜ) des europäischen Patents den erneuten Eintritt in das Prüfungsverfahren anzuordnen. Eine solchermaßen eingelegte Beschwerde entfaltet keine aufschiebende Wirkung. 2. Mündliche Verhandlungen der Beschwerdekammern an deren Standort in Haar verstoßen nicht gegen die Artikel 113 (1) und 116 (1) EPÜ.",
+      "zenodoReference": "G190002DP1",
+      "languageVersions": [
+        "G190002DP1",
+        "G190002DX1",
+        "G190002EP1",
+        "G190002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-3-2019",
+      "decisionNumber": "G 3/19",
+      "caseCode": "G",
+      "caseYear": "2019",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] Taking into account developments after decisions G 2/12 and G 2/13 of the Enlarged Board of Appeal, the exception to patentability of essentially biological processes for the production of plants or animals in Article 53(b) EPC has a negative effect on the allowability of product claims and product-by-process claims directed to plants, plant material or animals, if the claimed product is exclusively obtained by means of an essentially biological process or if the claimed process features define an essentially biological process. This negative effect does not apply to European patents granted before 1 July 2017 and European patent applications which were filed before that date and are still pending.",
+      "catchword": "",
+      "zenodoReference": "G190003EX1",
+      "languageVersions": [
+        "G190003DP1",
+        "G190003EP1",
+        "G190003EX1",
+        "G190003FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-4-2019",
+      "decisionNumber": "G 4/19",
+      "caseCode": "G",
+      "caseYear": "2019",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] 1. A European patent application can be refused under Articles 97(2) and 125 EPC if it claims the same subject-matter as a European patent which has been granted to the same applicant and does not form part of the state of the art pursuant to Article 54(2) and (3) EPC. 2. The application can be refused on that legal basis, irrespective of whether it a) was filed on the same date as, or b) is an earlier application or a divisional application (Article 76(1) EPC) in respect of, or c) claims the same priority (Article 88 EPC) as the European patent application leading to the European patent already granted.",
+      "catchword": "",
+      "zenodoReference": "G190004EX1",
+      "languageVersions": [
+        "G190004DP1",
+        "G190004EP1",
+        "G190004EX1",
+        "G190004FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2021",
+      "decisionNumber": "G 1/21",
+      "caseCode": "G",
+      "caseYear": "2021",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] During a general emergency impairing the parties' possibilities to attend in-person oral proceedings at the EPO premises, the conduct of oral proceedings before the boards of appeal in the form of a videoconference is compatible with the EPC even if not all of the parties to the proceedings have given their consent to the conduct of oral proceedings in the form of a videoconference.",
+      "catchword": "",
+      "zenodoReference": "G210001EP3",
+      "languageVersions": [
+        "G210001DP3",
+        "G210001EP3",
+        "G210001EX3",
+        "G210001FP3"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2021",
+      "decisionNumber": "G 2/21",
+      "caseCode": "G",
+      "caseYear": "2021",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. Evidence submitted by a patent applicant or proprietor to prove a technical effect relied upon for acknowledgement of inventive step of the claimed subject-matter may not be disregarded solely on the ground that such evidence, on which the effect rests, had not been public before the filing date of the patent in suit and was filed after that date. II. A patent applicant or proprietor may rely upon a technical effect for inventive step if the skilled person, having the common general knowledge in mind, and based on the application as originally filed, would derive said effect as being encompassed by the technical teaching and embodied by the same originally disclosed invention.",
+      "catchword": "",
+      "zenodoReference": "G210002EX1",
+      "languageVersions": [
+        "G210002DP1",
+        "G210002EP1",
+        "G210002EU1",
+        "G210002EX1",
+        "G210002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2022",
+      "decisionNumber": "G 1/22",
+      "caseCode": "G",
+      "caseYear": "2022",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. The European Patent Office is competent to assess whether a party is entitled to claim priority under Article 87(1) EPC. There is a rebuttable presumption under the autonomous law of the EPC that the applicant claiming priority in accordance with Article 88(1) EPC and the corresponding Implementing Regulations is entitled to claim priority. II. The rebuttable presumption also applies in situations where the European patent application derives from a PCT application and/or where the priority applicant(s) are not identical with the subsequent applicant(s). In a situation where a PCT application is jointly filed by parties A and B, (i) designating party A for one or more designated States and party B for one or more other designated States, and (ii) claiming priority from an earlier patent application designating party A as the applicant, the joint filing implies an agreement between parties A and B allowing party B to rely on the priority, unless there are substantial factual indications to the contrary.",
+      "catchword": "",
+      "zenodoReference": "G220001EX1",
+      "languageVersions": [
+        "G220001DP1",
+        "G220001EP1",
+        "G220001EU1",
+        "G220001EX1",
+        "G220001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2022",
+      "decisionNumber": "G 2/22",
+      "caseCode": "G",
+      "caseYear": "2022",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] I. The European Patent Office is competent to assess whether a party is entitled to claim priority under Article 87(1) EPC. There is a rebuttable presumption under the autonomous law of the EPC that the applicant claiming priority in accordance with Article 88(1) EPC and the corresponding Implementing Regulations is entitled to claim priority. II. The rebuttable presumption also applies in situations where the European patent application derives from a PCT application and/or where the priority applicant(s) are not identical with the subsequent applicant(s). In a situation where a PCT application is jointly filed by parties A and B, (i) designating party A for one or more designated States and party B for one or more other designated States, and (ii) claiming priority from an earlier patent application designating party A as the applicant, the joint filing implies an agreement between parties A and B allowing party B to rely on the priority, unless there are substantial factual indications to the contrary.",
+      "catchword": "",
+      "zenodoReference": "G220002EX1",
+      "languageVersions": [
+        "G220002DP1",
+        "G220002EP1",
+        "G220002EU1",
+        "G220002EX1",
+        "G220002FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2023",
+      "decisionNumber": "G 1/23",
+      "caseCode": "G",
+      "caseYear": "2023",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] I. A product put on the market before the date of filing of a European patent application cannot be excluded from the state of the art within the meaning of Article 54(2) EPC for the sole reason that its composition or internal structure could not be analysed and reproduced by the skilled person before that date. II. Technical information about such a product which was made available to the public before the filing date forms part of the state of the art within the meaning of Article 54(2) EPC, irrespective of whether the skilled person could analyse and reproduce the product and its composition or internal structure before that date.",
+      "catchword": "",
+      "zenodoReference": "G230001EX1",
+      "languageVersions": [
+        "G230001EX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-1-2024",
+      "decisionNumber": "G 1/24",
+      "caseCode": "G",
+      "caseYear": "2024",
+      "language": "EN",
+      "languages": [
+        "DE",
+        "EN",
+        "FR"
+      ],
+      "headnote": "[EN] The claims are the starting point and the basis for assessing the patentability of an invention under Articles 52 to 57 EPC. The description and drawings shall always be consulted to interpret the claims when assessing the patentability of an invention under Articles 52 to 57 EPC, and not only if the person skilled in the art finds a claim to be unclear or ambiguous when read in isolation.",
+      "catchword": "",
+      "zenodoReference": "G240001EX1",
+      "languageVersions": [
+        "G240001DP1",
+        "G240001EP1",
+        "G240001EX1",
+        "G240001FP1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-g-2-2024",
+      "decisionNumber": "G 2/24",
+      "caseCode": "G",
+      "caseYear": "2024",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] After withdrawal of all appeals, appeal proceedings may not be continued with a third party who intervened during the appeal proceedings in accordance with Article 105 EPC. The intervening third party does not acquire an appellant status corresponding to the status of a person entitled to appeal within the meaning of Article 107, first sentence, EPC.",
+      "catchword": "",
+      "zenodoReference": "G240002EX1",
+      "languageVersions": [
+        "G240002EX1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-2-2008",
+      "decisionNumber": "R 2/08",
+      "caseCode": "R",
+      "caseYear": "2008",
+      "language": "FR",
+      "languages": [
+        "FR"
+      ],
+      "headnote": "[FR] 1. Dans la cadre de l'examen d'une requête en révision, il va de soi que la Grande Chambre de recours peut examiner la prétendue violation d'une règle de procédure sous l'angle de savoir si celle-ci a entraîné une violation fondamentale de l'article 113 CBE dans le sens de l'article 112bis, paragraphe 2, lettre c) CBE (point 8.3 et 8.4 des motifs). 2. En l'absence de toute motivation dans le mémoire d'opposition, un motif d'opposition ne saurait être considéré comme ayant été valablement introduit dans la procédure par le simple fait d'avoir coché la case correspondante dans le formulaire d'opposition. Ceci s'applique indépendamment du motif d'opposition concerné (point 8.8 des motifs). 3. La production d'un nouveau document pour motiver une prétendue absence de nouveauté pour la première fois dans le cadre de la procédure de recours constitue un nouveau motif d'opposition au sens de l'avis G 10/91 et de la décision G 7/95 (continuation de G 7/95, points 8.9 et 8.10 de la présente décision). 4. La partie qui réclame d'une chambre de recours une décision en sa faveur se doit de participer activement à la procédure (points 8.5 et 8.10 des motifs).",
+      "catchword": "",
+      "zenodoReference": "R080002FU1",
+      "languageVersions": [
+        "R080002FU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-8-2008",
+      "decisionNumber": "R 8/08",
+      "caseCode": "R",
+      "caseYear": "2008",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[FR] Une objection selon la Règle 106 CBE doit être expressément qualifiée telle, et ne peut être formulée prématurément et sans spécifier le prétendu vice fondamental de procédure au sens de l'article 112 bis CBE.",
+      "zenodoReference": "R080008FU1",
+      "languageVersions": [
+        "R080008FU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-9-2009",
+      "decisionNumber": "R 9/09",
+      "caseCode": "R",
+      "caseYear": "2009",
+      "language": "EN",
+      "languages": [
+        "EN"
+      ],
+      "headnote": "[EN] Petition rejected as clearly inadmissible Objection raised in respect of a procedural defect during the oral proceeedings(no)",
+      "catchword": "",
+      "zenodoReference": "R090009EU1",
+      "languageVersions": [
+        "R090009EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-10-2009",
+      "decisionNumber": "R 10/09",
+      "caseCode": "R",
+      "caseYear": "2009",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Exercise of discretion - not subject to review",
+      "zenodoReference": "R090010EU1",
+      "languageVersions": [
+        "R090010EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-16-2009",
+      "decisionNumber": "R 16/09",
+      "caseCode": "R",
+      "caseYear": "2009",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] See paragraph 2.2.13",
+      "zenodoReference": "R090016EU1",
+      "languageVersions": [
+        "R090016EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-13-2010",
+      "decisionNumber": "R 13/10",
+      "caseCode": "R",
+      "caseYear": "2010",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Petition for review clearly unallowable.",
+      "zenodoReference": "R100013EU1",
+      "languageVersions": [
+        "R100013EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-18-2010",
+      "decisionNumber": "R 18/10",
+      "caseCode": "R",
+      "caseYear": "2010",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Petition for review not deemeed to have been filed (yes).",
+      "zenodoReference": "R100018EU1",
+      "languageVersions": [
+        "R100018EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-19-2010",
+      "decisionNumber": "R 19/10",
+      "caseCode": "R",
+      "caseYear": "2010",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] It is not a procedural duty of the Boards of Appeal under Rule 104(b) EPC to analyse the submissions of the parties in order to identify potential requests which were not explicitly made by the parties (point 5.2).",
+      "zenodoReference": "R100019EU1",
+      "languageVersions": [
+        "R100019EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-2-2011",
+      "decisionNumber": "R 2/11",
+      "caseCode": "R",
+      "caseYear": "2011",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[FR] Requête en révision manifestement irrecevable.",
+      "zenodoReference": "R110002FU1",
+      "languageVersions": [
+        "R110002FU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-3-2011",
+      "decisionNumber": "R 3/11",
+      "caseCode": "R",
+      "caseYear": "2011",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Petition for review clearly inadmissible.",
+      "zenodoReference": "R110003EU1",
+      "languageVersions": [
+        "R110003EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-18-2012",
+      "decisionNumber": "R 18/12",
+      "caseCode": "R",
+      "caseYear": "2012",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Requirements for an objection to be an objection within the meaning of Rule 106 EPC  see point 19 of the Reasons",
+      "zenodoReference": "R120018EU1",
+      "languageVersions": [
+        "R120018EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-19-2012",
+      "decisionNumber": "R 19/12",
+      "caseCode": "R",
+      "caseYear": "2012",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Ablehnung des Vorsitzenden der Großen Beschwerdekammer im Überprüfungsverfahren wegen Besorgnis der Befangenheit aufgrund seiner tatsächlichen Einbindung in die Verwaltung des Amtes in seiner Funktion als Vizepräsident - begründet.",
+      "zenodoReference": "R120019DU1",
+      "languageVersions": [
+        "R120019DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-8-2013",
+      "decisionNumber": "R 8/13",
+      "caseCode": "R",
+      "caseYear": "2013",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] The potential conflicts intrinsic to the dual function of vice-president of the EPO Directorate-General 3 (VP3) and chairman of the Enlarged Board were perceived even prior to R 19/12 as is shown by the EPC's legislative history. They have been circumvented merely by means of specific organisational measures (points 6.2 and 6.3). If a single individual in the form of VP3 has the dual role of safeguarding judicial independence and at the same time of exercising management authority, this can only be interpreted to mean - as shown by the EPC's legislative history and the application of the relevant provisions - that the requirement to safeguard independence must be taken into account when exercising such management authority. In other words, Article 23 EPC limits the President's power to give instructions under Article 10(2)(f) EPC to the Enlarged Board's chairman in his capacity of VP3. Article 23 EPC can only be seen as the means to counter any influence the EPO executive might seek to exert on VP3 under Article 10(2)(f) and (3) EPC (point 6.5) In the circumstances of the present case and in view of VP3's restricted duties, there are no ascertainable facts giving objective cause to believe that Article 23 EPC can no longer fulfil its safeguard role vis-à-vis Article 10(2)(f) and (3) EPC when acting in his judicial function (point 7.2). Whether the current organisational structure remains the most appropriate one is for EPO legislator to decide (points 3.5 and 7.3).",
+      "zenodoReference": "R130008EU1",
+      "languageVersions": [
+        "R130008EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-16-2013",
+      "decisionNumber": "R 16/13",
+      "caseCode": "R",
+      "caseYear": "2013",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Das Recht nach Artikel 113 (1) EPÜ, gehört zu werden, ist verletzt, wenn eine Beschwerdekammer zur Begründung ihrer Entscheidung ex officio im Verfahren nicht vorgebrachte Gründe heranzieht, ohne der dadurch benachteiligten Partei, Gelegenheit gegeben zu haben, zu diesen Gründen Stellung zu nehmen und, soweit die Patentinhaberin betroffen ist, entsprechende neue Anträge einzureichen, es sei denn, der Partei ist es nach dem Verfahrensablauf ersichtlich möglich gewesen, aus eigenem Fachwissen sich die Argumentation der Kammer zu erschließen.",
+      "zenodoReference": "R130016DU1",
+      "languageVersions": [
+        "R130016DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-2-2014",
+      "decisionNumber": "R 2/14",
+      "caseCode": "R",
+      "caseYear": "2014",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] 1. The simultaneous entrustment of the Chairman of the Enlarged Board of Appeal with judicial tasks in his capacity as judge appointed in accordance with Article 11(3) EPC and with executive tasks in his capacity as Vice-President Appeals appointed pursuant to Article 11(2) EPC causes an inherent \"normative conflict\" between the institutional provisions of Article 10(2)(f)and (3) EPC and Article 23(3) EPC, which cannot be completely resolved without changes to the current institutional structure of the European Patent Organisation. However, in the meantime, its impact can and must be mitigated by a continuous balancing of these potentially conflicting duties (\"normative concordance\") (points 36 to 40). 2. The factual scope of an objection pursuant to Article 24(3) EPC is defined in the statement of grounds of objection initiating the interlocutory proceedings under Article 24(4) EPC. Apart from a subsequent elaboration of said objection by supporting facts, evidence and arguments, the subject-matter of the proceedings, in principle, cannot be extended or changed, whether by new facts or by a new objection (points 56.3 to 56.6).",
+      "zenodoReference": "R140002EU1",
+      "languageVersions": [
+        "R140002EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-18-2014",
+      "decisionNumber": "R 18/14",
+      "caseCode": "R",
+      "caseYear": "2014",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Substantial procedural violation  right to be heard  arguments and logic of a line of reasoning.",
+      "zenodoReference": "R140018EU1",
+      "languageVersions": [
+        "R140018EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-8-2015",
+      "decisionNumber": "R 8/15",
+      "caseCode": "R",
+      "caseYear": "2015",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] 1. Article 113(1) EPC implies that decisions of the EPO boards of appeal should adequately state the reasons on which they are based in order to show that the parties were heard. A party must be able to examine whether, in its view, the board has afforded it the right to be heard in order to be in a position to decide on whether or not to file a petition under Article 112a(2)(c) EPC (in force since 13 December 2007) for violation of Article 113(1) EPC. One aspect of the right to be heard as covered by Article 113(1) EPC requires a board to consider a partys submissions, i.e. assess the facts, evidence and arguments submitted as to their relevance and correctness. Article 113(1) EPC is infringed if the Board does not address submissions that, in its view, are relevant for the decision in a manner adequate to show that the parties were heard on them, i.e. that the Board substantively considered those submissions. (See Reasons, point 2.2.2.) 2. Assessing the completeness of a decision would usually be beyond the scope of scrutiny under Article 113(1) EPC. As to the reasons for a decision, Article 113(1) EPC must be interpreted more narrowly than, and thus is not a substitute in review proceedings for, the broader legal provisions embodied in Rule 102(g) EPC. Those provisions require a board to give reasons for its decision, but infringement thereof is not as such a ground for review. In other words: for the purpose of compliance with the right to be heard, reasons may be incomplete, but as long as they allow drawing the conclusion that the board, in the course of the appeal proceedings, substantively assessed a certain point being part of the procedure and that it found to be relevant, there will be no violation of Article 113(1) EPC. (See Reasons, point 2.2.3.)",
+      "zenodoReference": "R150008EU1",
+      "languageVersions": [
+        "R150008EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-3-2016",
+      "decisionNumber": "R 3/16",
+      "caseCode": "R",
+      "caseYear": "2016",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Inadmissibility of objections for suspected partiality directed against the rapporteur - decision by the Board in its original composition - fundamental violation of Article 113 EPC (No): points 19-23 of the Reasons.",
+      "zenodoReference": "R160003EU1",
+      "languageVersions": [
+        "R160003EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-5-2016",
+      "decisionNumber": "R 5/16",
+      "caseCode": "R",
+      "caseYear": "2016",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] A party to appeal proceedings should be aware of the methodology established in the case law of the boards of appeal for examining inventive step and should be prepared to submit its relevant arguments in this respect (Reasons, point 18). A mere subjective surprise of a party in respect of an issue in the reasoning of the decision under review, which the party objectively could have known and on which the party was given an opportunity to comment, does not in itself amount to a violation of Article 113(1) EPC (Reasons, point 19).",
+      "zenodoReference": "R160005EU1",
+      "languageVersions": [
+        "R160005EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-8-2016",
+      "decisionNumber": "R 8/16",
+      "caseCode": "R",
+      "caseYear": "2016",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] 1. Only parties adversely affected by a decision may resort to a procedure under Article 112a EPC. The term fundamental violation in Article 112a(2)(c) EPC also must be read in this light. An alleged violation cannot be fundamental, in the sense of intolerable, if it does not cause an adverse effect. (Reasons, point 23). 2. The principle of party disposition expressed in Article 113(2) EPC does not extend so as to permit a party to dictate how and in which order a deciding body of the EPO may examine the subject-matter before it. The only obligation on the EPO is not to overlook any still pending request in the final decision. A Board has no particular duty to give reasons why it chose to proceed as it did (Reasons, point 25). 3. A Board has no obligation to peruse the whole file of the first instance proceedings. It is the duty of the parties to raise issues again in the appeal proceedings, to the extent necessary, as stipulated by Articles 12(1) and (2) RPBA: Appeal proceedings shall be based on [the submissions of the parties filed in the appeal proceedings, which] ... should specify expressly all the facts, arguments and evidence relied on (Reasons, point 38).",
+      "zenodoReference": "R160008EU1",
+      "languageVersions": [
+        "R160008EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-10-2018",
+      "decisionNumber": "R 10/18",
+      "caseCode": "R",
+      "caseYear": "2018",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] 1. One aspect of the right to be heard as covered by Article 113(1) EPC requires a board to consider a party's submissions, i.e. assess the facts, evidence and arguments submitted as to their relevance and correctness. Article 113(1) EPC is infringed if the board does not address submissions that, in its view, are relevant for the decision in a manner adequate to show that the parties were heard on them, i.e. that the board substantively considered those submissions. (See Reasons, point 2.1.1, affirming the relevant part of catchword 1 of R 8/15). 2. A board is presumed to have taken into account a party's submissions that it did not address in the reasons for its decision, meaning that it, first, took note of them and, second, considered them, i.e. assessed whether they were relevant and, if so, whether they were correct. An exception may apply if there are indications to the contrary, e.g. if a board does not address in the reasons for its decision submissions by a party that, on an objective basis, are decisive for the outcome of the case, or dismisses such submissions without first assessing them as to their correctness. (See Reasons, point 2.1.1.2).",
+      "zenodoReference": "R180010EU1",
+      "languageVersions": [
+        "R180010EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-6-2019",
+      "decisionNumber": "R 6/19",
+      "caseCode": "R",
+      "caseYear": "2019",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] The basis for a board's (and opposition division's) discretion to admit or not claim requests is Article 123(1)EPC, (see Reasons points 5 to 10).",
+      "zenodoReference": "R190006EU1",
+      "languageVersions": [
+        "R190006EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-3-2020",
+      "decisionNumber": "R 3/20",
+      "caseCode": "R",
+      "caseYear": "2020",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] Fundamental violation of Article 113 and Rule 104 (b) EPC",
+      "zenodoReference": "R200003EU1",
+      "languageVersions": [
+        "R200003EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-6-2020",
+      "decisionNumber": "R 6/20",
+      "caseCode": "R",
+      "caseYear": "2020",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] 1. The Enlarged Board of Appeal affirms its previous decisions R 8/15 and R 10/18. 2. Catchword 1, second paragraph, of R 10/18 reading: \"Article 113(1) EPC is infringed if the board does not address submissions that, in its view, are relevant for the decision in a manner adequate to show that the parties were heard on them, i.e. that the board substantively considered those submissions...\" is complemented as follows: the requirement that \"the Board substantively considered those submissions\" should be given the meaning that \"the Board considered the contents of those submissions\", with this consideration comprising matters - pertaining to admittance of facts, evidence and requests, and/or - relating to substantive law, i.e. the merits of a case. (See Reasons, point 2). 3. Article 12(4) RPBA 2007 is in line with Articles 114(1) and 113(1) EPC. (See Reasons, point 3.2.2(a) in fine.)",
+      "zenodoReference": "R200006EU2",
+      "languageVersions": [
+        "R200006EU2"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-10-2020",
+      "decisionNumber": "R 10/20",
+      "caseCode": "R",
+      "caseYear": "2020",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Artikel 113(1) EPÜ verlangt, dass die Kammer Vorbringen eines Beteiligten in der Sache berücksichtigt hat, d.h. - erstens, dass sie das Vorbringen eines Beteiligten zur Kenntnis genommen und - zweitens dieses Vorbringen erwogen hat, d.h. geprüft hat, ob es relevant und ggf. richtig ist. Es wird vermutet, dass eine Kammer das Vorbringen eines Beteiligten in der Sache berücksichtigt hat, welches sie in den Entscheidungsgründen nicht behandelt hat. Denn dann ist anzunehmen, dass es aus ihrer Sicht nicht relevant war. Diese Vermutung kann widerlegt sein, wenn Anzeichen für eine Nicht-Berücksichtigung vorliegen, z.B. wenn eine Kammer in den Entscheidungsgründen das Vorbringen eines Beteiligten nicht behandelt, welches objektiv betrachtet entscheidend für den Ausgang des Falles ist, oder derartiges Vorbringen von der Hand weist, ohne es zuvor auf seine Richtigkeit zu überprüfen. (Siehe Nr. 3.2.1.1; Weiterführung von R 8/15, R 10/18 und R 6/20) Der Charakter eines Vorbringens als objektiv betrachtet entscheidend für den Ausgang des Falles muss sich aufdrängen. Das folgt daraus, dass das Überprüfungsverfahren nach Artikel 112a EPÜ grundsätzlich nicht der Überprüfung des materiellen Rechts dient, weswegen Ausnahmen von diesem Grundsatz nur unter strengen Voraussetzungen zuzulassen sind. (Siehe Nr. 3.2.1.2)",
+      "zenodoReference": "R200010DU1",
+      "languageVersions": [
+        "R200010DU1",
+        "R200010EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-12-2021",
+      "decisionNumber": "R 12/21",
+      "caseCode": "R",
+      "caseYear": "2021",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] -",
+      "zenodoReference": "R210012DU1",
+      "languageVersions": [
+        "R210012DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-4-2022",
+      "decisionNumber": "R 4/22",
+      "caseCode": "R",
+      "caseYear": "2022",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Eine Ermessensausübung durch eine Beschwerdekammer bezüglich der Zulässigkeit neuen Vorbringens kann nur überprüft werden, wenn sie willkürlich oder offensichtlich rechtswidrig ist und damit eine schwerwiegende Verletzung des Anspruchs auf rechtlichen Gehörs vorliegt (Entscheidungsgründe 2.1). Die Rechtsprechung des Europäischen Gerichtshofs für Menschenrechte (EGMR) gibt keine Anhaltspunkte dafür, einschränkende Regelungen wie die des Konvergenzansatzes grundsätzlich in Frage zu stellen oder ihrer Anwendung generell die Vereinbarkeit mit Artikel 6 EMRK abzusprechen. Nach der einschlägigen Rechtsprechung sei im Gegenteil \"die Einhaltung formalisierter Zivilprozessregeln, durch die die Parteien die Entscheidung eines Zivilstreits sicherstellen, wertvoll und wichtig, ... da sie in der Lage\" ist, \"den Ermessensspielraum zu begrenzen, die Waffengleichheit zu gewährleisten, Willkür zu verhindern, die wirksame Entscheidung einer Streitigkeit und die Entscheidung innerhalb einer angemessenen Frist zu gewährleisten und Rechtssicherheit und Achtung des Gerichts zu gewährleisten\" (Entscheidungsgründe 2.10). Das Nemo-Tenetur-Prinzip (das Recht sich nicht selbst belasten zu müssen) gilt nur im Strafverfahren (Entscheidungsgründe 2.11). Eine bewusste Zurückhaltung der Rückzugposition gemäß Hilfsantrag aus prozesstaktischen Gründen bis zur mündlichen Verhandlung scheint gerade dem Grundsatz der Waffengleichheit zu widersprechen, nachdem die Gegenseite die vermeintliche Schwachstelle des Patents ja bereits frühzeitig offengelegt hat, und damit ihrer Pflicht zur Verfahrensbeförderung nachgekommen ist (Entscheidungsgründe 2.12). Die Rechtsprechung des EKMR zur Nichtzulassung eines Antrags oder Beweismittels bezieht sich insbesondere auf die Prüfung, ob ein legitimes Ziel in verhältnismäßiger Weise verfolgt wurde oder ob ein ,,übertriebener Formalismus\" vorliegt (keine derartigen Umstände in diesem Fall) (Entscheidungsgründe 2.12). Die Regelungen nach VOBK 2007 bzw. VOBK 2020 galten für beiden Parteien gleich. Die Ausgestaltung der Übergangsbestimmungen in Artikel 25 VOBK 2020 liegt dabei im Ermessensspielraum des Gesetzgebers (Entscheidungsgründe 2.13).",
+      "zenodoReference": "R220004DU1",
+      "languageVersions": [
+        "R220004DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-6-2022",
+      "decisionNumber": "R 6/22",
+      "caseCode": "R",
+      "caseYear": "2022",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] In a situation such as the present case - where the board does not react in a recognisable and explicit manner to an intended objection under Rule 106 EPC - a diligent party should normally insist on a discernible response from the board. Failure to do so will leave the party with an indication that weighs against its case (Reasons 16).",
+      "zenodoReference": "R220006EU1",
+      "languageVersions": [
+        "R220006EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-7-2022",
+      "decisionNumber": "R 7/22",
+      "caseCode": "R",
+      "caseYear": "2022",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Der Orientierungssatz von R 10/20 wird bestätigt und wie folgt ergänzt: [Teilweise Wiederholung dieses Orientierungssatzes:] Es wird vermutet, dass eine Kammer das Vorbringen eines Beteiligten in der Sache berücksichtigt hat, welches sie in den Entscheidungsgründen nicht behandelt hat. Denn dann ist anzunehmen, dass es aus ihrer Sicht nicht relevant war. Diese Vermutung kann widerlegt sein, wenn Anzeichen für eine Nicht- Berücksichtigung vorliegen, z.B. wenn eine Kammer in den Entscheidungsgründen das Vorbringen eines Beteiligten nicht behandelt, welches objektiv betrachtet entscheidend für den Ausgang des Falles ist, oder derartiges Vorbringen von der Hand weist, ohne es zuvor auf seine Richtigkeit zu überprüfen. Der Charakter eines Vorbringens als objektiv betrachtet entscheidend für den Ausgang des Falles muss sich aufdrängen. Das folgt daraus, dass das Überprüfungsverfahren nach Artikel 112a EPÜ grundsätzlich nicht der Überprüfung des materiellen Rechts dient, weswegen Ausnahmen von diesem Grundsatz nur unter strengen Voraussetzungen zuzulassen sind.] [Ergänzung:] Daraus folgt auch, dass die Person, der sich das Vorbringen als objektiv entscheidend aufdrängen muss, der Durchschnittsleser und nicht der Fachmann ist (Entscheidungsgründe, Nr. II.2.2.2e).",
+      "zenodoReference": "R220007DU1",
+      "languageVersions": [
+        "R220007DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-12-2022",
+      "decisionNumber": "R 12/22",
+      "caseCode": "R",
+      "caseYear": "2022",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] 1. Die Begründungspflicht von Entscheidungen der Beschwerdekammern nach Regel 102 g) EPÜ ist nicht von Artikel 112a (2) d) EPÜ umfasst. Begründungsmängel sind nur unter den Voraussetzungen von Artikel 112a (2) c) i.V.m. 113 (1) EPÜ relevant. Diese Voraussetzungen sind im Orientierungssatz von R 10/20 genannt. (Entscheidungsgründe II.2.B) \"Korrelat\" zum Äußerungsrecht nach Artikel 113 (1) EPÜ ist die Pflicht zur Begründung einer Entscheidung nur unter diesen Voraussetzungen. Als \"Korrelat\" allgemein kann man das Recht auf Berücksichtigung des Geäußerten, d.h. dessen Kenntnisnahme und Erwägung (Prüfung, ob das Vorbringen relevant und ggf. richtig ist) ansehen. (Entscheidungsgründe ebenda) 2. Eine nur theoretische Möglichkeit verschlechterter Kommunikation und Austauschmöglichkeit im Rahmen einer als Videokonferenz durchgeführten mündlichen Verhandlung vor einer Beschwerdekammer stellt keinen Verstoß gegen Artikel 113 (1) EPÜ dar (Entscheidungsgründe II.B.3.2.1d)). Eine Durchführung als Videokonferenz ist grundsätzlich mit dem Recht auf rechtliches Gehör vereinbar (G 1/21, insbesondere Nr. 40 und 43). 3. Auf einen abstrakten Verstoß gegen die in G 4/95 aufgestellten Voraussetzungen für die Zulassung von Vorbringen der Begleitperson kann es bei der Prüfung eines Verstoßes gegen des Rechts auf rechtliches Gehör nicht ankommen. Denn letzteres Recht bezieht sich auf die Möglichkeit, auf den Inhalt konkreter Äußerungen angemessen reagieren zu können, nicht auf das Recht, diesen Inhalt durch eine zum umfassenden Vortrag, auch zu komplexen rechtlichen Fragen, berechtigte und von einem zugelassenen Vertreter hierbei beaufsichtigte Begleitperson präsentiert zu bekommen. (Entscheidungsgründe, Nr. II.B.3.2.2). 4. Aus dem Recht auf rechtliches Gehör folgt kein Recht eines Beteiligten auf einen Nachweis, dass ein Kammermitglied ausreichend auf eine mündliche Verhandlung vorbereitet ist, weder im Falle einer kurzfristigen Umbesetzung der Kammer nach Artikel 2 VOBK noch generell. Denn die Ausübung eines solchen Rechts würde gegen die Unabhängigkeit des betroffenen Beschwerdekammermitglieds verstoßen. (Entscheidungsgründe Nr. II.B.3.2.3b)).",
+      "zenodoReference": "R220012DU1",
+      "languageVersions": [
+        "R220012DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-16-2022",
+      "decisionNumber": "R 16/22",
+      "caseCode": "R",
+      "caseYear": "2022",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Eine Zwischenentscheidung, mit der eine Beschwerdekammer in ihrer Zusammensetzung als Ersatzkammer einen gegen die drei Mitglieder der ursprünglichen Kammerbesetzung gerichteten Ablehnungsantrag wegen Besorgnis der Befangenheit als unbegründet zurückgewiesen hat (Befangenheitszwischenentscheidung), ist keine Entscheidung, gegen die ein selbständiger bzw. gesonderter Antrag auf Überprüfung i.S.v. Artikel 112a EPÜ eingelegt werden kann.",
+      "zenodoReference": "R220016DU1",
+      "languageVersions": [
+        "R220016DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-5-2023",
+      "decisionNumber": "R 5/23",
+      "caseCode": "R",
+      "caseYear": "2023",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] Eine Zwischenentscheidung, mit der eine Beschwerdekammer in ihrer Zusammensetzung als Ersatzkammer einen gegen ihre drei Mitglieder gerichteten Ablehnungsantrag wegen Besorgnis der Befangenheit als unzulässig zurückgewiesen hat, ist keine Entscheidung, gegen die ein Antrag auf Überprüfung i.S.v. Artikel 112a EPÜ eingelegt werden kann.",
+      "zenodoReference": "R230005DU1",
+      "languageVersions": [
+        "R230005DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-9-2023",
+      "decisionNumber": "R 9/23",
+      "caseCode": "R",
+      "caseYear": "2023",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[DE] -",
+      "zenodoReference": "R230009DU1",
+      "languageVersions": [
+        "R230009DU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    },
+    {
+      "id": "epo-r-12-2023",
+      "decisionNumber": "R 12/23",
+      "caseCode": "R",
+      "caseYear": "2023",
+      "language": "None",
+      "languages": [],
+      "headnote": "",
+      "catchword": "[EN] When the EPO refuses a request, there is no need to base the refusal on multiple legal grounds for refusal that were the subject of the proceedings, as long as the party adversely affected has been heard on all of these grounds. If a request is refused and multiple factual approaches have been relied on by the requester to support a certain legal conclusion, then all those approaches must be assessed (affirming R  2/14, points 10 and 11).",
+      "zenodoReference": "R230012EU1",
+      "languageVersions": [
+        "R230012EU1"
+      ],
+      "officialUrl": "https://www.epo.org/en/case-law-appeals/decisions",
+      "source": "https://zenodo.org/records/19129523"
+    }
+  ]
+}

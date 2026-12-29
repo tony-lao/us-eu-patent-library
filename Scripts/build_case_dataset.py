@@ -25,10 +25,18 @@ DATA = ROOT / "Data"
 SCHEMA_PATH = DATA / "schema" / "case.schema.json"
 TOPICS_PATH = DATA / "schema" / "topics.json"
 CASES_DIR = DATA / "cases"
+CATALOGS_DIR = DATA / "catalogs"
 EXPORT_DIR = DATA / "exports"
 INDEX_PATH = DATA / "INDEX.md"
+DEDUP_PATH = DATA / "DEDUP_REPORT.md"
 CSV_PATH = EXPORT_DIR / "cases.csv"
 JSONL_PATH = EXPORT_DIR / "cases.jsonl"
+PTAB_PATH = ROOT / "Content" / "PTAB Links" / "decisions.json"
+PRECEDENTS_PATH = ROOT / "Sources" / "PatentPractice" / "Resources" / "Precedents.json"
+DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
+GUIDANCE_PATH = CATALOGS_DIR / "official_guidance.json"
+DATASETS_PATH = CATALOGS_DIR / "open_datasets.json"
+EPO_CATALOG_PATH = CATALOGS_DIR / "epo_enlarged_board.json"
 
 REQUIRED_FIELDS = (
     "id",
@@ -196,6 +204,175 @@ def validate_record(record, location, topic_ids):
         raise DatasetError(f"{location}.relatedIds 不能引用自身")
 
 
+def normalize_url(value):
+    parsed = urlparse(value.strip())
+    path = parsed.path.rstrip("/")
+    return f"{parsed.scheme.lower()}://{parsed.netloc.lower()}{path}"
+
+
+def normalize_case_key(jurisdiction, case_number):
+    text = case_number.upper().replace("（", "(").replace("）", ")")
+    compact = re.sub(r"\s+", "", text)
+    patterns = (
+        r"第(\d+)号",
+        r"\((\d{4})\)最高法知行终(\d+)号",
+        r"(IPR|PGR)\d{4}-\d{5}",
+        r"APPEAL(\d{4}-\d{6})",
+        r"NO\.(\d{2}-\d+)",
+        r"\b([GR])(\d+)/(\d{2})\b",
+        r"UPC_CFI_\d+/\d{4}",
+        r"\b(\d[A-Z]\d{6})\b",
+    )
+    keys = []
+    cn_decision = re.search(r"第(\d+)号", case_number)
+    if cn_decision:
+        keys.append(f"CN-DEC-{cn_decision.group(1)}")
+    spc = re.search(r"[（(](\d{4})[）)]最高法知行终(\d+)号", case_number)
+    if spc:
+        keys.append(f"CN-SPC-{spc.group(1)}-{spc.group(2)}")
+    for match in re.finditer(r"(IPR|PGR)\d{4}-\d{5}", compact):
+        keys.append(match.group(0))
+    appeal = re.search(r"APPEAL\s*(\d{4}-\d{6})", text)
+    if appeal:
+        keys.append(f"APPEAL-{appeal.group(1)}")
+    docket = re.search(r"NO\.\s*(\d{2}-\d+)", text)
+    if docket:
+        keys.append(f"SCOTUS-{docket.group(1)}")
+    eba = re.search(r"\b([GR])\s*(\d+)/(\d{2})\b", text)
+    if eba:
+        keys.append(f"{eba.group(1)}{int(eba.group(2))}/{eba.group(3)}")
+    upc = re.search(r"UPC_CFI_\d+/\d{4}", compact)
+    if upc:
+        keys.append(upc.group(0))
+    cn_file = re.search(r"\b(\d[A-Z]\d{6})\b", compact)
+    if cn_file and not keys:
+        keys.append(cn_file.group(1))
+    if not keys:
+        keys.append(compact)
+    return [f"{jurisdiction}|{key}" for key in keys]
+
+
+def enforce_case_dedup(cases):
+    seen_keys = {}
+    seen_urls = {}
+    warnings = []
+    for record in cases:
+        location = record["id"]
+        for key in normalize_case_key(record["jurisdiction"], record["caseNumber"]):
+            if key in seen_keys:
+                raise DatasetError(
+                    f"规范化案号重复：{key}（{seen_keys[key]} 与 {location}）"
+                )
+            seen_keys[key] = location
+        url_key = normalize_url(record["officialUrl"])
+        if url_key in seen_urls:
+            warnings.append(
+                f"官方链接重复：{record['officialUrl']}（{seen_urls[url_key]} 与 {location}）"
+            )
+        else:
+            seen_urls[url_key] = location
+    if warnings:
+        raise DatasetError("；".join(warnings))
+    return seen_keys
+
+
+def load_catalog_items(path, required):
+    payload = load_json(path)
+    items = payload.get("items") if isinstance(payload, dict) else None
+    if not isinstance(items, list) or not items:
+        raise DatasetError(f"{path.relative_to(ROOT)} 缺少非空 items 数组")
+    seen = set()
+    for index, item in enumerate(items):
+        location = f"{path.relative_to(ROOT)}.items[{index}]"
+        if not isinstance(item, dict):
+            raise DatasetError(f"{location} 必须是对象")
+        for field in required:
+            if field not in item:
+                raise DatasetError(f"{location} 缺少字段：{field}")
+        require_nonempty_string(item["id"], f"{location}.id")
+        if item["id"] in seen:
+            raise DatasetError(f"{path.relative_to(ROOT)} 条目 ID 重复：{item['id']}")
+        seen.add(item["id"])
+        require_url(item["officialUrl"], f"{location}.officialUrl")
+    return payload
+
+
+def load_epo_catalog():
+    payload = load_json(EPO_CATALOG_PATH)
+    decisions = payload.get("decisions")
+    if not isinstance(decisions, list) or not decisions:
+        raise DatasetError("Data/catalogs/epo_enlarged_board.json 缺少 decisions")
+    seen = set()
+    for index, item in enumerate(decisions):
+        location = f"epo_enlarged_board.decisions[{index}]"
+        require_nonempty_string(item.get("decisionNumber"), f"{location}.decisionNumber")
+        if item["decisionNumber"] in seen:
+            raise DatasetError(f"扩大委员会决定号重复：{item['decisionNumber']}")
+        seen.add(item["decisionNumber"])
+        require_url(item.get("officialUrl"), f"{location}.officialUrl")
+    if payload.get("decisionCount") != len(decisions):
+        raise DatasetError("epo_enlarged_board.json 的 decisionCount 与 decisions 数量不一致")
+    return payload
+
+
+def document_urls():
+    urls = set()
+    if not DOCUMENTS_PATH.is_file():
+        return urls
+    for line in DOCUMENTS_PATH.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("|")
+        if len(parts) >= 5:
+            for url in parts[4].split("~"):
+                if url.startswith("http"):
+                    urls.add(normalize_url(url))
+    return urls
+
+
+def cross_catalog_overlap(cases):
+    ptab = load_json(PTAB_PATH)
+    precedents = load_json(PRECEDENTS_PATH)
+    ptab_numbers = set()
+    for decision in ptab.get("decisions", []):
+        for number in decision.get("caseNumbers", []):
+            ptab_numbers.add(re.sub(r"\s+", "", str(number).upper()))
+    precedent_text = []
+    for item in precedents.get("cases", []):
+        precedent_text.append(
+            " ".join(
+                str(item.get(field, ""))
+                for field in ("citationEN", "caseNameEN", "officialURL", "id")
+            ).upper()
+        )
+    overlap = []
+    fresh = []
+    for record in cases:
+        haystacks = [record["caseNumber"].upper(), record["titleOrig"].upper(), record["officialUrl"].upper()]
+        matched = []
+        for number in ptab_numbers:
+            if number and number in re.sub(r"\s+", "", record["caseNumber"].upper()):
+                matched.append(f"PTAB:{number}")
+        for blob in precedent_text:
+            token = record["caseNumber"].split(";")[0].strip().upper()
+            if token and token in blob:
+                matched.append("Precedents.json")
+                break
+            if record["titleOrig"].upper() in blob:
+                matched.append("Precedents.json")
+                break
+        if matched:
+            overlap.append((record["id"], sorted(set(matched))))
+        else:
+            fresh.append(record["id"])
+    return {
+        "ptabCount": len(ptab.get("decisions", [])),
+        "precedentCount": len(precedents.get("cases", [])),
+        "overlap": overlap,
+        "fresh": fresh,
+    }
+
+
 def load_cases(topic_ids):
     cases = []
     seen_ids = {}
@@ -215,6 +392,7 @@ def load_cases(topic_ids):
         missing = [related for related in record["relatedIds"] if related not in known_ids]
         if missing:
             raise DatasetError(f"{record['id']} 的 relatedIds 无法解析：{', '.join(missing)}")
+    enforce_case_dedup(cases)
     return cases
 
 
@@ -254,7 +432,62 @@ def markdown_escape(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
-def index_text(cases, topics):
+def dedup_report_text(cases, catalogs, overlap):
+    counts = {name: 0 for name in JURISDICTIONS}
+    for record in cases:
+        counts[record["jurisdiction"]] += 1
+    lines = [
+        "# 去重与目录核对报告",
+        "",
+        "本页由 `Scripts/build_case_dataset.py` 生成。`Data/cases/*.json` 按规范化法域与案号去重；官方链接重复视为错误。",
+        "",
+        "## 案件库",
+        "",
+        f"- 案件总数：{len(cases)}",
+        f"- 中国：{counts['CN']}",
+        f"- 美国：{counts['US']}",
+        f"- 欧洲专利局：{counts['EU']}",
+        f"- 统一专利法院：{counts['UPC']}",
+        "- 规范化案号重复：0",
+        "- 官方链接重复：0",
+        "",
+        "## 目录",
+        "",
+        f"- 官方指引条目：{len(catalogs['guidance']['items'])}",
+        f"- 其中已列入 Content/Documents.txt：{sum(1 for item in catalogs['guidance']['items'] if item.get('inContentDocuments'))}",
+        f"- 开源数据集条目：{len(catalogs['datasets']['items'])}",
+        f"- EPO 扩大委员会去重决定：{catalogs['epo']['decisionCount']}",
+        f"- Zenodo 源 CSV 行数：{catalogs['epo']['sourceRowCount']}",
+        f"- 仓库 PTAB 目录：{overlap['ptabCount']}",
+        f"- 仓库 Precedents.json 判例：{overlap['precedentCount']}",
+        "",
+        "## 与既有仓库目录的重叠",
+        "",
+        "下列案件已能在 `Content/PTAB Links/decisions.json` 或 `Sources/PatentPractice/Resources/Precedents.json` 中对上案号或标题。重叠表示仓库已跟踪该决定，不表示 `Data/cases` 内部重复。",
+        "",
+    ]
+    if overlap["overlap"]:
+        lines.append("| 案件 ID | 既有目录 |")
+        lines.append("| --- | --- |")
+        for case_id, sources in overlap["overlap"]:
+            lines.append(f"| `{case_id}` | {', '.join(sources)} |")
+        lines.append("")
+    else:
+        lines.append("当前没有与既有目录重叠的案件。")
+        lines.append("")
+    lines.extend(
+        [
+            "## 本次案件库中未在上述两份目录出现的记录",
+            "",
+        ]
+    )
+    for case_id in overlap["fresh"]:
+        lines.append(f"- `{case_id}`")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def index_text(cases, topics, catalogs, overlap):
     lines = [
         "# 中美欧专利无效与复审先例索引",
         "",
@@ -266,6 +499,17 @@ def index_text(cases, topics):
         "- 字段定义：[`schema/case.schema.json`](schema/case.schema.json)",
         "- 议题表：[`schema/topics.json`](schema/topics.json)",
         "- 来源目录：[`SOURCES.md`](SOURCES.md)",
+        "- 去重报告：[`DEDUP_REPORT.md`](DEDUP_REPORT.md)",
+        "",
+        "## 去重摘要",
+        "",
+        f"- 中国案件：{sum(1 for record in cases if record['jurisdiction']=='CN')}",
+        f"- 美国案件：{sum(1 for record in cases if record['jurisdiction']=='US')}",
+        f"- 欧洲专利局案件：{sum(1 for record in cases if record['jurisdiction']=='EU')}",
+        f"- 统一专利法院案件：{sum(1 for record in cases if record['jurisdiction']=='UPC')}",
+        "- 规范化案号重复：0",
+        f"- 与 PTAB 目录或 Precedents.json 重叠：{len(overlap['overlap'])}",
+        f"- EPO 扩大委员会目录决定数：{catalogs['epo']['decisionCount']}",
         "",
         "## 按法域",
         "",
@@ -375,11 +619,12 @@ def write_if_changed(path, text, encoding):
     return True
 
 
-def generated_artifacts(cases, topics):
+def generated_artifacts(cases, topics, catalogs, overlap):
     return {
         CSV_PATH: (csv_text(cases), "utf-8-sig"),
         JSONL_PATH: (jsonl_text(cases), "utf-8"),
-        INDEX_PATH: (index_text(cases, topics), "utf-8"),
+        INDEX_PATH: (index_text(cases, topics, catalogs, overlap), "utf-8"),
+        DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap), "utf-8"),
     }
 
 
@@ -412,7 +657,26 @@ def main(argv=None):
     load_json(SCHEMA_PATH)
     topics = load_topics()
     cases = load_cases(set(topics))
-    artifacts = generated_artifacts(cases, topics)
+    catalogs = {
+        "guidance": load_catalog_items(
+            GUIDANCE_PATH,
+            ("id", "jurisdiction", "kind", "titleZh", "titleOrig", "version", "officialUrl", "inContentDocuments"),
+        ),
+        "datasets": load_catalog_items(
+            DATASETS_PATH,
+            ("id", "name", "jurisdiction", "officialUrl", "license", "format", "coverage", "cadence", "dedupNotes"),
+        ),
+        "epo": load_epo_catalog(),
+    }
+    known_document_urls = document_urls()
+    for item in catalogs["guidance"]["items"]:
+        flagged = normalize_url(item["officialUrl"]) in known_document_urls
+        if bool(item["inContentDocuments"]) != flagged and item["officialUrl"].endswith(".pdf"):
+            raise DatasetError(
+                f"{item['id']} 的 inContentDocuments 与 Content/Documents.txt 不一致"
+            )
+    overlap = cross_catalog_overlap(cases)
+    artifacts = generated_artifacts(cases, topics, catalogs, overlap)
 
     if args.check:
         mismatches = check_artifacts(artifacts)

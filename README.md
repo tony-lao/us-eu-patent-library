@@ -31,14 +31,14 @@ App 使用 SwiftUI 和 PDFKit。出处、文档版本、原文页码、精选判
 
 仓库另提供一套不依赖 macOS App 的中美欧专利无效与复审先例数据，便于在 Windows、macOS、Linux 和云端协作维护。按法域浏览见 [`Data/INDEX.md`](Data/INDEX.md)。字段定义见 [`Data/schema/case.schema.json`](Data/schema/case.schema.json)，跨法域议题表见 [`Data/schema/topics.json`](Data/schema/topics.json)，官方公开入口见 [`Data/SOURCES.md`](Data/SOURCES.md)。
 
-源记录按法域放在 `Data/cases/cn.json`、`Data/cases/us.json` 和 `Data/cases/eu.json`。在仓库根目录运行以下命令，可校验记录并生成 CSV 与 JSONL 导出：
+源记录按法域放在 `Data/cases/cn.json`、`Data/cases/us.json` 和 `Data/cases/eu.json`。官方法规指引、开源数据集和 EPO 扩大委员会要旨目录放在 `Data/catalogs/`。去重结果见 [`Data/DEDUP_REPORT.md`](Data/DEDUP_REPORT.md)。在仓库根目录运行以下命令，可校验记录并生成 CSV 与 JSONL 导出：
 
 ```bash
 python3 -B Scripts/build_case_dataset.py
 python3 -B Scripts/build_case_dataset.py --check
 ```
 
-CSV 使用 UTF-8 BOM，便于 Excel 显示中文。触及 `Data/` 或 `Scripts/build_case_dataset.py` 的拉取请求和推送会运行云端校验工作流。中文摘要只作检索辅助，案件内容以官方原文为准。
+CSV 使用 UTF-8 BOM，便于 Excel 显示中文。触及 `Data/`、`Scripts/build_case_dataset.py` 或 `Scripts/import_epo_headnotes.py` 的拉取请求和推送会运行云端校验工作流。中文摘要只作检索辅助，案件内容以官方原文为准。
 
 ## 许可
 

@@ -2,12 +2,23 @@
 
 本页由 `Scripts/build_case_dataset.py` 根据 `Data/cases/*.json` 生成，便于在 GitHub 上按法域和议题浏览。权威文本以各条官方链接为准。
 
-- 案件数：14
+- 案件数：33
 - 核对日期：2026-12-29
 - 机器可读导出：[`exports/cases.csv`](exports/cases.csv)、[`exports/cases.jsonl`](exports/cases.jsonl)
 - 字段定义：[`schema/case.schema.json`](schema/case.schema.json)
 - 议题表：[`schema/topics.json`](schema/topics.json)
 - 来源目录：[`SOURCES.md`](SOURCES.md)
+- 去重报告：[`DEDUP_REPORT.md`](DEDUP_REPORT.md)
+
+## 去重摘要
+
+- 中国案件：14
+- 美国案件：12
+- 欧洲专利局案件：5
+- 统一专利法院案件：2
+- 规范化案号重复：0
+- 与 PTAB 目录或 Precedents.json 重叠：12
+- EPO 扩大委员会目录决定数：145
 
 ## 按法域
 
@@ -15,9 +26,20 @@
 
 | 决定日 | 案号 | 标题 | 程序 | 议题 | 官方来源 |
 | --- | --- | --- | --- | --- | --- |
+| 2024-01-26 | 第565224号无效宣告请求审查决定；专利号 ZL201611014962.8；案件编号 4W116431 | “偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 权利要求解释、创造性/显而易见性 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207016.html) |
+| 2024-07-22 | 第580897号无效宣告请求审查决定；专利号 ZL201930691222.6；案件编号 6W128254 | “瓶子”外观设计专利权无效宣告请求案 | 外观设计专利权无效宣告 | 外观设计明显区别 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207017.html) |
+| 2024-11-29 | （2022）最高法知行终557号 | 电商平台产品页面能否构成现有设计的认定 | 外观设计专利权无效行政纠纷二审 | 现有技术公开性、外观设计明显区别 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-6070.html) |
+| 2025-01-23 | 第581571号无效宣告请求审查决定；专利号 ZL201610090398.1；案件编号 4W117759 | “光学成像系统”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 现有技术公开性 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207013.html) |
 | 2025-03-17 | 第1927206号复审请求审查决定；申请号 202010182089.3；案件编号 1F490428 | “一种钨锆合金的金相制备方法”发明专利申请复审请求案 | 发明专利申请复审 | 创造性/显而易见性、单方复审上诉程序 | [原文](https://www.cnipa.gov.cn/art/2026/7/1/art_2648_207010.html) |
+| 2025-03-27 | 第1942962号复审请求审查决定；申请号 202211416516.5；案件编号 1F598613 | “一种制备异源三倍体扇贝的方法”发明专利申请复审请求案 | 发明专利申请复审 | 创造性/显而易见性、单方复审上诉程序 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207021.html) |
+| 2025-04-26 | 第584244号无效宣告请求审查决定；专利号 ZL202410022841.6；案件编号 4W118569 | “基于音频生成动态图像的方法、装置、设备及存储介质”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 创造性/显而易见性 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207015.html) |
 | 2025-06-10 | 第581892号无效宣告请求审查决定；专利号 ZL200680045883.1；案件编号 4W118141 | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 补交实验数据、创造性/显而易见性、充分公开 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html) |
+| 2025-07-25 | 第588094号无效宣告请求审查决定；专利号 ZL200980100527.9；案件编号 4W119517 | “一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 充分公开、创造性/显而易见性、补交实验数据 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html) |
+| 2025-09-15 | 第588818号无效宣告请求审查决定；专利号 ZL200880018024.2；案件编号 4W118971 | “核苷氨基磷酸酯前药”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 权利要求解释、创造性/显而易见性、现有技术公开性 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html) |
+| 2025-12-02 | 第4W120605号无效宣告案件结案通知书；专利号 ZL201410409378.7 | “无线网络调整方法及装置”发明专利权无效宣告请求案 | 发明专利权无效宣告 | 诚实信用 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207014.html) |
 | 2025-12-08 | （2025）最高法知行终794号 | 作为专利权无效宣告理由的“违反诚信原则”之理解 | 实用新型专利权无效行政纠纷二审 | 诚实信用 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-6187.html) |
+| 2026-02-24 | （2025）最高法知行终959号 | 不宜仅凭原理相同即简单推定专利技术方案显而易见 | 发明专利权无效行政纠纷二审 | 创造性/显而易见性 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-5492.html) |
+| 2026-05-29 | （2025）最高法知行终177号 | 实用新型专利创造性评价中尤应注意克服“后见之明” | 实用新型专利权无效行政纠纷二审 | 创造性/显而易见性 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-5930.html) |
 
 ### 美国（US）
 
@@ -28,22 +50,30 @@
 | 2010-02-26 | Appeal 2009-006013 | Frye单方上诉案 | Ex parte appeal | 单方复审上诉程序、创造性/显而易见性 | [原文](https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf) |
 | 2014-06-19 | No. 13-298; 573 U.S. 208 (2014) | 爱丽丝公司诉CLS银行国际案 | Patent infringement appeal · subject-matter eligibility | 保护客体 | [原文](https://www.govinfo.gov/content/pkg/USREPORTS-573/pdf/USREPORTS-573-208.pdf) |
 | 2023-05-18 | No. 21-757; 598 U.S. 594 (2023) | 安进公司诉赛诺菲公司案 | Patent infringement appeal · enablement | 充分公开 | [原文](https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf) |
+| 2025-06-25 | IPR2025-00324, IPR2025-00325, Paper 11 | Realtek诉ParkerVision案 | Inter partes review · discretionary institution | 裁量性驳回立案、请求人资格与实际利益方 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf) |
+| 2025-07-11 | IPR2025-00454, Paper 11 | LifeVac诉DCSTAR案 | Inter partes review · discretionary institution | 裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf) |
+| 2025-07-16 | PGR2025-00025, Paper 10 | Multi-Color诉Brook & Whittle案 | Post-grant review · discretionary institution | 裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf) |
 | 2026-01-12 | IPR2025-00687, IPR2025-00688, IPR2025-00717, IPR2025-00718, Paper 40 | PacifiCorp诉Birchtech案 | Inter partes review · Director Review | 裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf) |
 | 2026-03-18 | IPR2025-01579, Paper 12 | 天马微电子诉乐金显示案 | Inter partes review · Director Review | 请求人资格与实际利益方、裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf) |
+| 2026-05-14 | IPR2026-00097, Paper 17 | Magnolia Medical诉Kurin案 | Inter partes review · Director Review | 裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf) |
+| 2026-06-22 | IPR2025-01072, IPR2025-01073, IPR2025-01078, Paper 30 | Light & Wonder诉Evolution Malta案 | Inter partes review · Director Review | 裁量性驳回立案 | [原文](https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf) |
 
 ### 欧洲专利局（EU）
 
 | 决定日 | 案号 | 标题 | 程序 | 议题 | 官方来源 |
 | --- | --- | --- | --- | --- | --- |
 | 2015-03-24 | G 3/14 | 异议程序中修改后权利要求的清楚性审查案 | Referral under Article 112 EPC | 异议与无效程序修改限制 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf) |
+| 2023-03-23 | G 2/21 | 创造性判断中技术效果与后补证据案 | Referral under Article 112 EPC | 补交实验数据、创造性/显而易见性 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf) |
 | 2025-06-18 | G 1/24 | “加热气溶胶”权利要求解释案 | Referral under Article 112 EPC | 权利要求解释 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf) |
 | 2025-07-02 | G 1/23 | “太阳能电池”现有技术公开性案 | Referral under Article 112 EPC | 现有技术公开性 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf) |
+| 2025-09-25 | G 2/24 | “皮肤清洁剂”异议上诉介入案 | Referral under Article 112 EPC | 异议与无效程序修改限制 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf) |
 
 ### 统一专利法院（UPC）
 
 | 决定日 | 案号 | 标题 | 程序 | 议题 | 官方来源 |
 | --- | --- | --- | --- | --- | --- |
 | 2024-08-27 | UPC_CFI_201/2024; ORD_47657/2024 | 先正达诉Sumi Agro临时措施案 | Application for provisional measures | 临时措施中的有效性审查、权利要求解释 | [原文](https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf) |
+| 2026-01-07 | UPC_CFI_433/2024 | 微软诉Suinno撤销反诉案 | Counterclaim for revocation | 异议与无效程序修改限制、充分公开 | [原文](https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf) |
 
 ## 按跨法域议题
 
@@ -52,21 +82,33 @@
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
 | CN | 2025-06-10 | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html) |
+| CN | 2025-07-25 | “一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html) |
 | US | 2023-05-18 | 安进公司诉赛诺菲公司案 | [原文](https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf) |
+| UPC | 2026-01-07 | 微软诉Suinno撤销反诉案 | [原文](https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf) |
 
 ### 创造性/显而易见性 · Inventive step / obviousness
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| CN | 2024-01-26 | “偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207016.html) |
 | CN | 2025-03-17 | “一种钨锆合金的金相制备方法”发明专利申请复审请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/1/art_2648_207010.html) |
+| CN | 2025-03-27 | “一种制备异源三倍体扇贝的方法”发明专利申请复审请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207021.html) |
+| CN | 2025-04-26 | “基于音频生成动态图像的方法、装置、设备及存储介质”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207015.html) |
 | CN | 2025-06-10 | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html) |
+| CN | 2025-07-25 | “一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html) |
+| CN | 2025-09-15 | “核苷氨基磷酸酯前药”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html) |
+| CN | 2026-02-24 | 不宜仅凭原理相同即简单推定专利技术方案显而易见 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-5492.html) |
+| CN | 2026-05-29 | 实用新型专利创造性评价中尤应注意克服“后见之明” | [原文](https://ipc.court.gov.cn/zh-cn/news/view-5930.html) |
 | US | 2007-04-30 | KSR国际公司诉泰利福公司案 | [原文](https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf) |
 | US | 2010-02-26 | Frye单方上诉案 | [原文](https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf) |
+| EU | 2023-03-23 | 创造性判断中技术效果与后补证据案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf) |
 
 ### 权利要求解释 · Claim construction / claim interpretation
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| CN | 2024-01-26 | “偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207016.html) |
+| CN | 2025-09-15 | “核苷氨基磷酸酯前药”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html) |
 | US | 2005-07-12 | 菲利普斯诉AWH公司案 | [原文](https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf) |
 | EU | 2025-06-18 | “加热气溶胶”权利要求解释案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g240001ex1.pdf) |
 | UPC | 2024-08-27 | 先正达诉Sumi Agro临时措施案 | [原文](https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf) |
@@ -76,19 +118,27 @@
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
 | CN | 2025-06-10 | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207018.html) |
+| CN | 2025-07-25 | “一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207020.html) |
+| EU | 2023-03-23 | 创造性判断中技术效果与后补证据案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf) |
 
 ### 诚实信用 · Good faith / honesty and credit
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| CN | 2025-12-02 | “无线网络调整方法及装置”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207014.html) |
 | CN | 2025-12-08 | 作为专利权无效宣告理由的“违反诚信原则”之理解 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-6187.html) |
 
 ### 裁量性驳回立案 · Discretionary denial of institution
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| US | 2025-06-25 | Realtek诉ParkerVision案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf) |
+| US | 2025-07-11 | LifeVac诉DCSTAR案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf) |
+| US | 2025-07-16 | Multi-Color诉Brook & Whittle案 | [原文](https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf) |
 | US | 2026-01-12 | PacifiCorp诉Birchtech案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf) |
 | US | 2026-03-18 | 天马微电子诉乐金显示案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf) |
+| US | 2026-05-14 | Magnolia Medical诉Kurin案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf) |
+| US | 2026-06-22 | Light & Wonder诉Evolution Malta案 | [原文](https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf) |
 
 ### 保护客体 · Patent-eligible / patentable subject matter
 
@@ -100,6 +150,9 @@
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| CN | 2024-11-29 | 电商平台产品页面能否构成现有设计的认定 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-6070.html) |
+| CN | 2025-01-23 | “光学成像系统”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207013.html) |
+| CN | 2025-09-15 | “核苷氨基磷酸酯前药”发明专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207019.html) |
 | EU | 2025-07-02 | “太阳能电池”现有技术公开性案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g230001ex1.pdf) |
 
 ### 单方复审上诉程序 · Ex parte reexamination and appeal procedure
@@ -107,6 +160,7 @@
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
 | CN | 2025-03-17 | “一种钨锆合金的金相制备方法”发明专利申请复审请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/1/art_2648_207010.html) |
+| CN | 2025-03-27 | “一种制备异源三倍体扇贝的方法”发明专利申请复审请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207021.html) |
 | US | 2010-02-26 | Frye单方上诉案 | [原文](https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd09006013.pdf) |
 
 ### 异议与无效程序修改限制 · Amendment limits in opposition and invalidation
@@ -114,12 +168,22 @@
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
 | EU | 2015-03-24 | 异议程序中修改后权利要求的清楚性审查案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf) |
+| EU | 2025-09-25 | “皮肤清洁剂”异议上诉介入案 | [原文](https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf) |
+| UPC | 2026-01-07 | 微软诉Suinno撤销反诉案 | [原文](https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf) |
 
 ### 请求人资格与实际利益方 · Petitioner eligibility and real parties in interest
 
 | 法域 | 决定日 | 标题 | 官方来源 |
 | --- | --- | --- | --- |
+| US | 2025-06-25 | Realtek诉ParkerVision案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf) |
 | US | 2026-03-18 | 天马微电子诉乐金显示案 | [原文](https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf) |
+
+### 外观设计明显区别 · Design distinctiveness
+
+| 法域 | 决定日 | 标题 | 官方来源 |
+| --- | --- | --- | --- |
+| CN | 2024-07-22 | “瓶子”外观设计专利权无效宣告请求案 | [原文](https://www.cnipa.gov.cn/art/2026/7/2/art_2648_207017.html) |
+| CN | 2024-11-29 | 电商平台产品页面能否构成现有设计的认定 | [原文](https://ipc.court.gov.cn/zh-cn/news/view-6070.html) |
 
 ### 临时措施中的有效性审查 · Validity assessment in provisional measures
 
@@ -131,12 +195,31 @@
 
 | 案件 | 对照案件 | 说明 |
 | --- | --- | --- |
+| “偏移解码装置、偏移编码装置、图像滤波装置”发明专利权无效宣告请求案（CN） | “加热气溶胶”权利要求解释案（EU） | 跨法域对照 |
+| 电商平台产品页面能否构成现有设计的认定（CN） | “瓶子”外观设计专利权无效宣告请求案（CN） | 同法域相关 |
 | “一种钨锆合金的金相制备方法”发明专利申请复审请求案（CN） | KSR国际公司诉泰利福公司案（US） | 跨法域对照 |
 | “一种钨锆合金的金相制备方法”发明专利申请复审请求案（CN） | Frye单方上诉案（US） | 跨法域对照 |
+| “一种制备异源三倍体扇贝的方法”发明专利申请复审请求案（CN） | “一种钨锆合金的金相制备方法”发明专利申请复审请求案（CN） | 同法域相关 |
+| “基于音频生成动态图像的方法、装置、设备及存储介质”发明专利权无效宣告请求案（CN） | “一种钨锆合金的金相制备方法”发明专利申请复审请求案（CN） | 同法域相关 |
 | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案（CN） | 安进公司诉赛诺菲公司案（US） | 跨法域对照 |
+| “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案（CN） | 创造性判断中技术效果与后补证据案（EU） | 跨法域对照 |
+| “一种药物组合物及其在制备治疗脑血管病药物中的应用”发明专利权无效宣告请求案（CN） | “C-MET/HGFR抑制剂的多晶型物”发明专利权无效宣告请求案（CN） | 同法域相关 |
+| “核苷氨基磷酸酯前药”发明专利权无效宣告请求案（CN） | 菲利普斯诉AWH公司案（US） | 跨法域对照 |
+| “无线网络调整方法及装置”发明专利权无效宣告请求案（CN） | 作为专利权无效宣告理由的“违反诚信原则”之理解（CN） | 同法域相关 |
+| 不宜仅凭原理相同即简单推定专利技术方案显而易见（CN） | 实用新型专利创造性评价中尤应注意克服“后见之明”（CN） | 同法域相关 |
+| 实用新型专利创造性评价中尤应注意克服“后见之明”（CN） | KSR国际公司诉泰利福公司案（US） | 跨法域对照 |
 | 菲利普斯诉AWH公司案（US） | “加热气溶胶”权利要求解释案（EU） | 跨法域对照 |
+| 安进公司诉赛诺菲公司案（US） | 创造性判断中技术效果与后补证据案（EU） | 跨法域对照 |
+| Realtek诉ParkerVision案（US） | Magnolia Medical诉Kurin案（US） | 同法域相关 |
+| Realtek诉ParkerVision案（US） | 天马微电子诉乐金显示案（US） | 同法域相关 |
+| LifeVac诉DCSTAR案（US） | Multi-Color诉Brook & Whittle案（US） | 同法域相关 |
 | PacifiCorp诉Birchtech案（US） | 天马微电子诉乐金显示案（US） | 同法域相关 |
+| PacifiCorp诉Birchtech案（US） | Light & Wonder诉Evolution Malta案（US） | 同法域相关 |
+| Magnolia Medical诉Kurin案（US） | Light & Wonder诉Evolution Malta案（US） | 同法域相关 |
+| 异议程序中修改后权利要求的清楚性审查案（EU） | “皮肤清洁剂”异议上诉介入案（EU） | 同法域相关 |
+| 异议程序中修改后权利要求的清楚性审查案（EU） | 微软诉Suinno撤销反诉案（UPC） | 跨法域对照 |
 | “加热气溶胶”权利要求解释案（EU） | 先正达诉Sumi Agro临时措施案（UPC） | 跨法域对照 |
+| 先正达诉Sumi Agro临时措施案（UPC） | 微软诉Suinno撤销反诉案（UPC） | 同法域相关 |
 
 ## 维护
 

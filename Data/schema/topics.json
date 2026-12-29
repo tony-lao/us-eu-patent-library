@@ -81,6 +81,13 @@
       "descriptionZh": "谁可以提出授权后复审或无效请求，以及请求书必须披露的实际利益方或其他强制通知事项。"
     },
     {
+      "id": "design-distinctiveness",
+      "titleZh": "外观设计明显区别",
+      "titleEn": "Design distinctiveness",
+      "aliasesZh": ["整体观察", "综合判断", "组合启示"],
+      "descriptionZh": "外观设计与现有设计或现有设计特征的组合相比是否具有明显区别，以及组合对比的启示判断。"
+    },
+    {
       "id": "provisional-measures-validity",
       "titleZh": "临时措施中的有效性审查",
       "titleEn": "Validity assessment in provisional measures",

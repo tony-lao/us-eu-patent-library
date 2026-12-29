@@ -5,10 +5,12 @@ on:
     paths:
       - "Data/**"
       - "Scripts/build_case_dataset.py"
+      - "Scripts/import_epo_headnotes.py"
   push:
     paths:
       - "Data/**"
       - "Scripts/build_case_dataset.py"
+      - "Scripts/import_epo_headnotes.py"
 
 jobs:
   validate-dataset:

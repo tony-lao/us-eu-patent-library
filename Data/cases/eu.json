@@ -1,7 +1,7 @@
 {
   "jurisdictionFile": "EU",
   "verifiedOn": "2026-12-29",
-  "noteZh": "欧洲样本包括 EPO 扩大上诉委员会决定和统一专利法院慕尼黑地方分庭命令。G 1/23 的决定日与要旨同时对照 EPO 上诉委员会 2025 年年度报告。",
+  "noteZh": "欧洲样本包括 EPO 扩大上诉委员会决定和统一专利法院决定。G 2/21、G 2/24 与 UPC 撤销决定均对照官方原文补入。",
   "cases": [
     {
       "id": "eu-eba-g-1-24",
@@ -28,7 +28,8 @@
       "verifiedOn": "2026-12-29",
       "relatedIds": [
         "us-phillips-v-awh",
-        "upc-cfi-201-2024-syngenta"
+        "upc-cfi-201-2024-syngenta",
+        "cn-invalidation-565224-hevc-offset"
       ]
     },
     {
@@ -53,7 +54,10 @@
       "headnoteOrig": "In considering whether, for the purposes of Article 101(3) EPC, a patent as amended meets the requirements of the EPC, the claims of the patent may be examined for compliance with the requirements of Article 84 EPC only when, and then only to the extent that the amendment introduces non-compliance with Article 84 EPC.",
       "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g140003ex1.pdf",
       "verifiedOn": "2026-12-29",
-      "relatedIds": []
+      "relatedIds": [
+        "eu-eba-g-2-24",
+        "upc-cfi-433-2024-microsoft-suinno"
+      ]
     },
     {
       "id": "eu-eba-g-1-23",
@@ -103,7 +107,90 @@
       "officialUrl": "https://www.unified-patent-court.org/sites/default/files/files/api_order/D2C8356021A081BF59CD6DA6D87C4C61_en.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
-        "eu-eba-g-1-24"
+        "eu-eba-g-1-24",
+        "upc-cfi-433-2024-microsoft-suinno"
+      ]
+    },
+    {
+      "id": "eu-eba-g-2-21",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 2/21",
+      "titleZh": "创造性判断中技术效果与后补证据案",
+      "titleOrig": "G 2/21 (Reliance on a purported technical effect for inventive step)",
+      "decisionDate": "2023-03-23",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "post-filing-data",
+        "inventive-step"
+      ],
+      "legalBasis": [
+        "EPC Article 56",
+        "EPC Article 83",
+        "EPC Article 117"
+      ],
+      "summaryZh": "扩大上诉委员会于2023年3月23日作出 G 2/21 决定。为证明创造性所依赖的技术效果而提交的证据，不得仅因该证据在申请日前未公开且在申请日后提交而被排除。专利权人可以依赖某一技术效果，条件是本领域技术人员基于原始申请和公知常识会认为该效果已被原始公开的技术教导所涵盖。",
+      "headnoteOrig": "Evidence submitted by a patent applicant or proprietor to prove a technical effect relied upon for acknowledgement of inventive step of the claimed subject-matter may not be disregarded solely on the ground that such evidence, on which the effect rests, had not been public before the filing date of the patent in suit and was filed after that date.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g210002ep1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "cn-invalidation-581892-cmet-polymorph",
+        "us-amgen-v-sanofi"
+      ]
+    },
+    {
+      "id": "eu-eba-g-2-24",
+      "jurisdiction": "EU",
+      "authority": "EPO Enlarged Board of Appeal",
+      "procedure": "Referral under Article 112 EPC",
+      "caseNumber": "G 2/24",
+      "titleZh": "“皮肤清洁剂”异议上诉介入案",
+      "titleOrig": "G 2/24 (Skin cleanser)",
+      "decisionDate": "2025-09-25",
+      "status": "Final decision · Enlarged Board of Appeal",
+      "topics": [
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "EPC Article 105",
+        "EPC Article 107",
+        "EPC Article 99"
+      ],
+      "summaryZh": "扩大上诉委员会于2025年9月25日作出 G 2/24 决定，确认 G 3/04。全部上诉撤回后，不得仅因第三方在上诉阶段介入而继续实体上诉程序；该介入方也不因此取得第107条意义上的上诉人资格。",
+      "headnoteOrig": "After withdrawal of all appeals, appeal proceedings may not be continued with a third party who intervened during the appeal proceedings in accordance with Article 105 EPC. The intervening third party does not acquire an appellant status corresponding to the status of a person entitled to appeal within the meaning of Article 107, first sentence, EPC.",
+      "officialUrl": "https://www.epo.org/boards-of-appeal/decisions/pdf/g240002ex1.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14"
+      ]
+    },
+    {
+      "id": "upc-cfi-433-2024-microsoft-suinno",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Central Division Paris seat",
+      "procedure": "Counterclaim for revocation",
+      "caseNumber": "UPC_CFI_433/2024",
+      "titleZh": "微软诉Suinno撤销反诉案",
+      "titleOrig": "Microsoft Corporation v. Suinno Mobile & AI Technologies Licensing Oy",
+      "decisionDate": "2026-01-07",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "amendment-limits",
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "UPCA Article 65",
+        "EPC Article 123(2)",
+        "UPC Rules of Procedure Rule 30"
+      ],
+      "summaryZh": "统一专利法院巴黎中央分庭于2026年1月7日就 EP 2 671 173 的撤销反诉作出决定，认定权利要求包含超出原申请内容的新增事项，并宣告该专利全部撤销。决定同时说明，修改专利的申请须符合期限、至少一项修改和使用专利官方语言等客观要求；修改文本应使法院和对方无需主观重构即可理解。",
+      "headnoteOrig": "The defendant in a counterclaim for revocation action is entitled to amend the patent, provided that the relevant application is included in the statement of defence (or, in any event, meets the filing deadline for this application) and contains the information referred to in Rule 30 RoP.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/CD%20Paris%20433-2024%20-%20Counterclaim%20for%20Rev%20-%2007.01.2026.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-3-14",
+        "upc-cfi-201-2024-syngenta"
       ]
     }
   ]

@@ -1,0 +1,116 @@
+{
+  "verifiedOn": "2026-12-29",
+  "noteZh": "公开 API 与开源数据集登记。入库个案仍须回到官方原文。Hugging Face 上的 bahrad/PTAB 在核对时返回 401，未列入本表。",
+  "items": [
+    {
+      "id": "uspto-odp-ptab",
+      "name": "USPTO Open Data Portal PTAB decisions",
+      "jurisdiction": "US",
+      "officialUrl": "https://data.uspto.gov/ptab/trials/decisions",
+      "license": "USPTO public data; reuse subject to USPTO terms",
+      "format": "Web portal and API",
+      "coverage": "PTAB trial decisions and proceeding metadata",
+      "cadence": "Continuously updated by USPTO",
+      "dedupNotes": "Match Data/cases/us.json and Content/PTAB Links/decisions.json by IPR/PGR number plus paper number. Portal records are not copied into this repository."
+    },
+    {
+      "id": "uspto-ptab-api-legacy",
+      "name": "USPTO PTAB API documentation",
+      "jurisdiction": "US",
+      "officialUrl": "https://developer.uspto.gov/ptab-api/swagger-ui.html",
+      "license": "USPTO public API terms",
+      "format": "REST API / Swagger",
+      "coverage": "PTAB trials, decisions, and documents",
+      "cadence": "USPTO developer portal",
+      "dedupNotes": "Use proceeding number and paper number. Prefer the current Open Data Portal when the legacy endpoint changes."
+    },
+    {
+      "id": "courtlistener-bulk",
+      "name": "CourtListener bulk data",
+      "jurisdiction": "US",
+      "officialUrl": "https://www.courtlistener.com/help/api/bulk-data/",
+      "license": "Free Law Project terms; court opinions are public records",
+      "format": "Bulk files and API",
+      "coverage": "U.S. federal court opinions, including Federal Circuit patent appeals",
+      "cadence": "Regular bulk snapshots",
+      "dedupNotes": "Match Supreme Court and Federal Circuit cases by docket number or reporter citation. Do not treat bulk text as a substitute for the official PDF already cited in Data/cases."
+    },
+    {
+      "id": "uspto-ptlitig",
+      "name": "USPTO Patent Litigation Docket Reports Data",
+      "jurisdiction": "US",
+      "officialUrl": "https://www.uspto.gov/ip-policy/economic-research/research-datasets/patent-litigation-docket-reports-data",
+      "license": "USPTO research dataset; citation requested",
+      "format": "CSV and Stata",
+      "coverage": "U.S. district court patent cases filed 1963-2020",
+      "cadence": "Updated through 2020; page last updated 2026-09-03",
+      "dedupNotes": "District-court litigation metadata, not PTAB invalidation decisions. Deduplicate against court dockets, not Data/cases decision numbers."
+    },
+    {
+      "id": "hf-pilot-bench",
+      "name": "PILOT-Bench",
+      "jurisdiction": "US",
+      "officialUrl": "https://huggingface.co/datasets/Yehoon/pilot-bench",
+      "license": "CC BY 4.0",
+      "format": "Compressed PTAB ex parte appeal corpus with IRAC fields",
+      "coverage": "PTAB ex parte appeal decisions aligned to USPTO patent data",
+      "cadence": "Research release",
+      "dedupNotes": "Research labels are not official holdings. Match by PTAB proceeding number before any comparison with Data/cases or the PTAB catalog."
+    },
+    {
+      "id": "hf-ptab-patents",
+      "name": "PTAB Patent Full-Text Corpus",
+      "jurisdiction": "US",
+      "officialUrl": "https://huggingface.co/datasets/Yehoon/ptab_patents",
+      "license": "CC BY 4.0",
+      "format": "Per-decision folders of applicant and prior-art patent text",
+      "coverage": "Companion patent texts for PTAB ex parte appeals in PILOT-Bench",
+      "cadence": "Research release",
+      "dedupNotes": "Patent full text, not Board holdings. Deduplicate by decision id and publication number."
+    },
+    {
+      "id": "epo-bdds-14-6",
+      "name": "EPO BDDS Product 14.6",
+      "jurisdiction": "EU",
+      "officialUrl": "https://www.epo.org/en/searching-for-patents/data/bulk-data-sets/boards-of-appeal-decisions",
+      "license": "EPO bulk data terms",
+      "format": "XML",
+      "coverage": "EPO Boards of Appeal decisions",
+      "cadence": "EPO bulk distribution",
+      "dedupNotes": "Official source behind the Zenodo headnote extract. Deduplicate by decision number such as G 2/21."
+    },
+    {
+      "id": "zenodo-epo-headnotes",
+      "name": "Headnotes and Catchwords of EPO Board of Appeal Decisions",
+      "jurisdiction": "EU",
+      "officialUrl": "https://zenodo.org/records/19129523",
+      "license": "CC BY 4.0",
+      "format": "CSV, XLSX, TXT, Markdown, DOCX",
+      "coverage": "March 2026 extract of EPO BoA headnotes and catchwords. Local count of the downloaded CSV: 5,773 data rows; 462 G/R language rows; 145 unique G/R decisions.",
+      "cadence": "Zenodo record 19129523",
+      "dedupNotes": "The full CSV is not stored in git. Scripts/import_epo_headnotes.py collapses language versions into Data/catalogs/epo_enlarged_board.json. Landmark holdings in Data/cases/eu.json remain tied to official EPO PDFs."
+    },
+    {
+      "id": "epo-caselaw-mcp",
+      "name": "EPO Case Law MCP Server",
+      "jurisdiction": "EU",
+      "officialUrl": "https://glama.ai/mcp/servers/jkleffmann/epo-caselaw-mcp",
+      "license": "Third-party listing; license not independently confirmed from a public source repository",
+      "format": "MCP server, REST API, and web search over BDDS 14.6",
+      "coverage": "Third-party search interface described as covering 50,000+ EPO Board of Appeal decisions",
+      "cadence": "Third-party project",
+      "dedupNotes": "Not an official EPO service. Use only as a discovery aid and confirm every holding on epo.org before adding a case."
+    },
+    {
+      "id": "upc-litigation-watch-revocation",
+      "name": "UPC Litigation Watch · Revocation",
+      "jurisdiction": "UPC",
+      "officialUrl": "https://www.dhenne-avocats.fr/en/upc-litigation-watch/topic/revocation/",
+      "license": "Third-party commentary",
+      "format": "Web topic index",
+      "coverage": "Public watch notes on UPC revocation matters",
+      "cadence": "Updated by the publisher",
+      "dedupNotes": "Clue source only. A UPC case enters Data/cases only after the official UPC PDF is verified."
+    }
+  ]
+}

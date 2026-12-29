@@ -1,7 +1,7 @@
 {
   "jurisdictionFile": "US",
   "verifiedOn": "2026-12-29",
-  "noteZh": "美国样本对齐仓库已核验的最高法院、联邦巡回上诉法院和 PTAB 原文链接，并补入 2026 年 USPTO 指定为先例的 Director Review 决定。",
+  "noteZh": "美国样本对齐仓库已核验的最高法院、联邦巡回上诉法院和 PTAB 原文链接，并补入已在 USPTO 先例目录核验、且尚未写入 Data/cases/us.json 的 Director Review 先例决定。",
   "cases": [
     {
       "id": "us-amgen-v-sanofi",
@@ -24,7 +24,8 @@
       "officialUrl": "https://www.supremecourt.gov/opinions/22pdf/21-757_k5g1.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
-        "cn-invalidation-581892-cmet-polymorph"
+        "cn-invalidation-581892-cmet-polymorph",
+        "eu-eba-g-2-21"
       ]
     },
     {
@@ -48,7 +49,8 @@
       "officialUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-550/pdf/USREPORTS-550-398.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
-        "cn-reexamination-1927206-wzr-metallography"
+        "cn-reexamination-1927206-wzr-metallography",
+        "cn-spc-2025-zhixingzhong-177-hindsight"
       ]
     },
     {
@@ -72,7 +74,8 @@
       "officialUrl": "https://www.cafc.uscourts.gov/opinions-orders/03-1269.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
-        "eu-eba-g-1-24"
+        "eu-eba-g-1-24",
+        "cn-invalidation-588818-sofosbuvir"
       ]
     },
     {
@@ -147,7 +150,8 @@
       "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
-        "us-pacificorp-v-birchtech"
+        "us-pacificorp-v-birchtech",
+        "us-realtek-v-parkervision"
       ]
     },
     {
@@ -171,6 +175,135 @@
       "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [
+        "us-tianma-v-lg-display",
+        "us-light-wonder-v-evolution-malta"
+      ]
+    },
+    {
+      "id": "us-light-wonder-v-evolution-malta",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2025-01072, IPR2025-01073, IPR2025-01078, Paper 30",
+      "titleZh": "Light & Wonder诉Evolution Malta案",
+      "titleOrig": "Light & Wonder, Inc. v. Evolution Malta Ltd.",
+      "decisionDate": "2026-06-22",
+      "status": "Precedential · Director Review · designated 2026-06-22",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定处理对立案决定提出 Director Review 的期限，指出可予延长的例外情形，并在地区法院已认定被挑战权利要求无效后撤销立案。该决定于2026年6月22日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — waiving deadline for filing requests for Director Review of decisions to institute to 30 days, identifying exceptional circumstances for further extending the deadline for Director Review requests of institution decisions, and vacating institution because a district court has already found the challenged claims invalid.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-magnolia-v-kurin",
+        "us-pacificorp-v-birchtech"
+      ]
+    },
+    {
+      "id": "us-magnolia-v-kurin",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director Review",
+      "procedure": "Inter partes review · Director Review",
+      "caseNumber": "IPR2026-00097, Paper 17",
+      "titleZh": "Magnolia Medical诉Kurin案",
+      "titleOrig": "Magnolia Medical Technologies, Inc. v. Kurin, Inc.",
+      "decisionDate": "2026-05-14",
+      "status": "Precedential · Director Review · designated 2026-05-14",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)"
+      ],
+      "summaryZh": "USPTO 局长复审先例性决定说明行使立案裁量的标准，包括 AIA 复审的国会意图；当请求人使用 AIA 复审与该意图相悖时，裁量驳回立案。该决定于2026年5月14日作出并同日指定为先例。",
+      "headnoteOrig": "AIA — Explaining the standard for exercising discretion, including Congressional intent behind AIA reviews, and discretionarily denying institution where Petitioner’s use of an AIA review is counter to that intent.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-light-wonder-v-evolution-malta",
+        "us-realtek-v-parkervision"
+      ]
+    },
+    {
+      "id": "us-lifevac-v-dcstar",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Inter partes review · discretionary institution",
+      "caseNumber": "IPR2025-00454, Paper 11",
+      "titleZh": "LifeVac诉DCSTAR案",
+      "titleOrig": "LifeVac LLC v. DCSTAR Inc.",
+      "decisionDate": "2025-07-11",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 325(d)"
+      ],
+      "summaryZh": "局长决定未裁量驳回 IPR 立案。请求人此前提出的 PGR 未被立案，且未产生最终书面决定。决定指出，在先前 PGR 未立案时，通常不会仅因此对后续 IPR 作裁量驳回；本案也不适用第325(d)条裁量驳回。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA - Declining to discretionarily deny institution of an IPR where Petitioner filed an earlier PGR that was denied institution.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-multicolor-v-brook-whittle"
+      ]
+    },
+    {
+      "id": "us-multicolor-v-brook-whittle",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Post-grant review · discretionary institution",
+      "caseNumber": "PGR2025-00025, Paper 10",
+      "titleZh": "Multi-Color诉Brook & Whittle案",
+      "titleOrig": "Multi-Color Corp. v. Brook & Whittle Ltd.",
+      "decisionDate": "2025-07-16",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 324(a)",
+        "35 U.S.C. § 321(c)"
+      ],
+      "summaryZh": "局长决定未裁量驳回 PGR 立案，并说明授权后复审因须在授权后九个月内提出、接近审查且权利预期尚未稳固而受到鼓励。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA – Declining to discretionarily deny institution of a PGR petition, explaining that petitions for post-grant review are favored.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-lifevac-v-dcstar"
+      ]
+    },
+    {
+      "id": "us-realtek-v-parkervision",
+      "jurisdiction": "US",
+      "authority": "USPTO Patent Trial and Appeal Board · Director",
+      "procedure": "Inter partes review · discretionary institution",
+      "caseNumber": "IPR2025-00324, IPR2025-00325, Paper 11",
+      "titleZh": "Realtek诉ParkerVision案",
+      "titleOrig": "Realtek Semiconductor Corp. v. ParkerVision, Inc.",
+      "decisionDate": "2025-06-25",
+      "status": "Precedential · designated 2026-01-09",
+      "topics": [
+        "discretionary-institution",
+        "petitioner-standing"
+      ],
+      "legalBasis": [
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 315(b)",
+        "35 U.S.C. § 315(c)"
+      ],
+      "summaryZh": "局长决定裁量驳回立案。Realtek 在一年期限届满后提交模仿已立案程序的请求并寻求加入。决定指出，尽管第315(b)条允许被时间禁止的当事人为加入而提出请求，但此类请求仅在例外情形下才应继续；本案不存在例外情形。该决定于2026年1月9日指定为先例。",
+      "headnoteOrig": "AIA – Discretionarily denying institution, explaining that Petitions filed by time-barred parties should proceed only in exceptional circumstances.",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "us-magnolia-v-kurin",
         "us-tianma-v-lg-display"
       ]
     }

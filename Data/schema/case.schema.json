@@ -73,8 +73,8 @@
     },
     "decisionDate": {
       "type": "string",
-      "pattern": "^[0-9]{4}(-[0-9]{2}-[0-9]{2})?$",
-      "description": "ISO date YYYY-MM-DD, or YYYY when only the year is officially confirmed."
+      "pattern": "^$|^[0-9]{4}(-[0-9]{2}-[0-9]{2})?$",
+      "description": "ISO date YYYY-MM-DD, or YYYY when only the year is officially confirmed. Empty when the official source does not state a date."
     },
     "status": {
       "type": "string",
@@ -83,7 +83,7 @@
     },
     "topics": {
       "type": "array",
-      "minItems": 1,
+      "minItems": 0,
       "uniqueItems": true,
       "items": {
         "type": "string",
@@ -93,12 +93,12 @@
     },
     "legalBasis": {
       "type": "array",
-      "minItems": 1,
+      "minItems": 0,
       "items": {
         "type": "string",
         "minLength": 1
       },
-      "description": "Statutory, rule, or guideline citations actually applied or discussed."
+      "description": "Statutory, rule, or guideline citations actually applied or discussed. Empty when the official text used for this record does not state them."
     },
     "summaryZh": {
       "type": "string",
@@ -169,8 +169,8 @@
     },
     "year": {
       "type": "string",
-      "pattern": "^[0-9]{4}$",
-      "description": "Decision year taken from decisionDate."
+      "pattern": "^$|^[0-9]{4}$",
+      "description": "Decision year taken from decisionDate. Empty when the decision date is unconfirmed."
     },
     "ipcField": {
       "type": "string",

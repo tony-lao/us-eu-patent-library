@@ -21,3 +21,6 @@ __pycache__/
 
 # Downloaded PDF cache for full-text extraction
 /.cache/
+
+# Merged CSV is generated on demand and by the release workflow.
+/Data/exports/all_cases_merged.csv

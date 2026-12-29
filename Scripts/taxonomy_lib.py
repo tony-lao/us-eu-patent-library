@@ -294,7 +294,7 @@ def classify_catalog(record):
             "documentType": document_type,
             "taxonomyPath": path_for(jurisdiction, authority_kind, authority_id, procedure_id, document_type),
             "effectLevel": effect_from_text(status, title),
-            "outcome": outcome_from_text(status, record.get("headnoteOrig", ""), record.get("summaryZh", "")),
+            "outcome": record.get("outcomeHint") if record.get("outcomeHint") in {"all-invalid", "partial-invalid", "maintained", "revoked-remanded"} else outcome_from_text(status, record.get("headnoteOrig", ""), record.get("summaryZh", "")),
             "patentType": patent_type_from_text(procedure, title, case_number),
             "collectionMethod": "catalog",
             "year": year_of(record.get("decisionDate") or ""),

@@ -10,6 +10,8 @@ on:
       - "Scripts/import_epo_bdds.py"
       - "Scripts/import_ptab_odp.py"
       - "Scripts/taxonomy_lib.py"
+      - "Scripts/check_storage.py"
+      - "Scripts/fulltext_format.py"
       - "Data/schema/taxonomy.json"
   push:
     paths:
@@ -20,6 +22,8 @@ on:
       - "Scripts/import_epo_bdds.py"
       - "Scripts/import_ptab_odp.py"
       - "Scripts/taxonomy_lib.py"
+      - "Scripts/check_storage.py"
+      - "Scripts/fulltext_format.py"
       - "Data/schema/taxonomy.json"
 
 jobs:
@@ -34,3 +38,5 @@ jobs:
           python-version: "3.12"
       - name: Validate case dataset
         run: python3 -B Scripts/build_case_dataset.py --check
+      - name: Check single-copy storage
+        run: python3 -B Scripts/check_storage.py

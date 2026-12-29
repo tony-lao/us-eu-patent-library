@@ -39,7 +39,7 @@ jobs:
           echo "EPO BDDS XML download is not performed here when the public file endpoint requires an authenticated session."
           echo "PTAB ODP download is reserved and is not called."
       - name: Build merged exports
-        run: python3 -B Scripts/build_case_dataset.py
+        run: python3 -B Scripts/build_case_dataset.py --csv
       - name: Package assets and checksums
         run: |
           mkdir -p dist

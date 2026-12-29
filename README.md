@@ -41,7 +41,7 @@ python3 -B Scripts/build_case_dataset.py
 python3 -B Scripts/build_case_dataset.py --check
 ```
 
-`Data/exports/cases.csv` 和 `cases.jsonl` 只导出精选案件。全量去重合并结果在 `Data/exports/all_cases_merged.csv` 与 `all_cases_merged.jsonl`。CSV 使用 UTF-8 BOM，便于 Excel 显示中文。触及 `Data/`、`Scripts/build_case_dataset.py` 或 `Scripts/import_epo_headnotes.py` 的拉取请求和推送会运行云端校验工作流。中文摘要只作检索辅助，案件内容以官方原文为准。
+`Data/exports/cases.csv` 和 `cases.jsonl` 只导出精选案件。全量去重合并结果在 `Data/exports/all_cases_merged.jsonl`。合并 CSV 不入库，需要时运行 `python3 -B Scripts/build_case_dataset.py --csv` 生成，CSV 使用 UTF-8 BOM，便于 Excel 显示中文。触及 `Data/`、`Scripts/build_case_dataset.py` 或 `Scripts/import_epo_headnotes.py` 的拉取请求和推送会运行云端校验工作流。中文摘要只作检索辅助，案件内容以官方原文为准。
 
 跨平台阅读请打开 [`Web/index.html`](Web/index.html)。更新 `Data/`、文档清单或 PTAB 目录后，在仓库根目录重新生成并校验该页：
 

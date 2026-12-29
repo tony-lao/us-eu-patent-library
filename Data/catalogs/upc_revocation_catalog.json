@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-29",
-  "noteZh": "统一专利法院撤销诉讼和撤销反诉目录。每条均核对官方决定页或官方决定 PDF。UPC Litigation Watch 只用作检索线索，不作为权威来源。精选记录优先于本目录。",
+  "noteZh": "统一专利法院撤销诉讼和撤销反诉目录。每条均核对官方决定 PDF。官方决定列表页对自动请求返回 403，因此本批只收录已下载并核对案号的官方 PDF。",
   "indexUrl": "https://www.dhenne-avocats.fr/en/upc-litigation-watch/topic/revocation/",
   "officialListUrl": "https://www.unifiedpatentcourt.org/en/decisions-and-orders",
   "records": [
@@ -17,13 +17,30 @@
       "parties": "GlaxoSmithKline Biologicals SA v. Pfizer and BioNTech",
       "patent": "EP 2 590 626",
       "outcome": "Claim 13 revoked; claims 1-12 maintained as granted",
-      "officialUrl": "https://www.unifiedpatentcourt.org/en/node/184697",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/d9a2cb7e-ba00-441e-ab2a-d644a000c792.pdf",
       "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/d9a2cb7e-ba00-441e-ab2a-d644a000c792.pdf",
       "curatedCaseId": "upc-cfi-1509-2025-gsk-pfizer",
       "topics": [
         "claim-construction",
         "sufficient-disclosure"
-      ]
+      ],
+      "legalBasis": [
+        "Art. 54.3 EPC",
+        "R.105",
+        "R.36",
+        "R.335",
+        "R.337",
+        "Rule 118",
+        "R.118",
+        "Rule 125",
+        "Article 21 UPCA",
+        "Article 34 UPCA",
+        "Rule 19",
+        "R. 19"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- The Hague - Local Division UPC_CFI_620/2025 UPC_CFI_1509/2025 UPC_CFI_1511/2025 Decision of the Court of First Instance of the Unified Patent Court delivered on 10 November 2026 HEADNOTES 1. Patent on liposomes for RNA vaccine delivery held (mostly) valid and infringed. 2. The claimed range of pKa 5.0-6.8 is not to be interpreted as containing rigid cut-off limits in the present case. The claim, which includes a specific measurement method, should be read together with the description which contains a reference to a measurement imprecision for this method of +-0.2 pKa units. 3. The patent is entitled to partial priorities. The patent may rely on P1 (US830) for the ",
+      "outcomeHint": "partial-invalid",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_1509/2025。Claim 13 revoked; claims 1-12 maintained as granted"
     },
     {
       "id": "upc-catalog-cfi-552-2025",
@@ -42,7 +59,24 @@
       "topics": [
         "inventive-step",
         "sufficient-disclosure"
-      ]
+      ],
+      "legalBasis": [
+        "Art. 56 EPC",
+        "Rule 119",
+        "R. 25",
+        "Art. 69 UPCA",
+        "R.118",
+        "R. 150",
+        "R. 108",
+        "R.30",
+        "R.49",
+        "R. 118",
+        "R.50",
+        "R.119"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- UPC_CFI_552/2025 Decision of the First Instance of the Unified Patent Court Central Division - Milan seat issued on 4 May 2026 concerning EP 3854403 Headnotes: 1. The person skilled in the art, outlined in Art. 56 EPC, is a notional figure who represents an average level of knowledge in a specific technical field and whose knowledge reflects the common general knowledge (CGK) at the priority date. This fictitious individual cannot be identified with any real person working in the technical domain of the invention. The skilled person is not required to possess (or disregard) a distinct affiliation, nor is it necessary; therefore, differentiating characteristics such",
+      "outcomeHint": "all-invalid",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_552/2025。Patent revoked in its entirety for lack of inventive step"
     },
     {
       "id": "upc-catalog-cfi-1898-2025",
@@ -61,7 +95,24 @@
         "claim-construction",
         "inventive-step",
         "sufficient-disclosure"
-      ]
+      ],
+      "legalBasis": [
+        "R. 192",
+        "R. 36",
+        "R. 105",
+        "R. 5",
+        "Art. 65 UPCA",
+        "R. 30",
+        "Art. 69 EPC",
+        "Rules 44",
+        "R. 335",
+        "R. 337",
+        "Art. 83 EPC",
+        "R. 118"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- Central Division Paris Seat DECISION of the Court of First Instance of the Unified Patent Court Central Division (Paris Seat) delivered on 17/11/2026 lodged in the Revocation action UPC-CFI 1898/2025 KEYWORDS: Revocation, claim interpretation, novelty, inventive step, added matter Claimant: WEPA NEDERLAND B.V. Boutestraat 125 6071 JR Swalmen Netherlands Representatives: UPC representatives of Withers & Rogers LLP, Kaulbachstr. 114, 80802 Munich, Germany (lead: UPC representative Ernst-Ulrich Wittmann) Defendant: Essity Hygiene and Health Aktiebolag Bäckstensgatan 5 40503 Göteborg Sweden Representatives: Clemens Tobias Steins, c/o Hoffmann Eitle PartmbB, Arabellastr",
+      "outcomeHint": "maintained",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_1898/2025。Revocation action dismissed"
     },
     {
       "id": "upc-catalog-cfi-258-2025",
@@ -79,7 +130,15 @@
       "topics": [
         "amendment-limits",
         "claim-construction"
-      ]
+      ],
+      "legalBasis": [
+        "Rule 30",
+        "Rule 43",
+        "Rules 30"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- Central Division Paris Seat DECISION of the Court of First Instance of the Unified Patent Court Central division (Paris seat) issued on 30 March 2026 in the revocation proceedings UPC_CFI_258/2025 HEADNOTES: 1. The revocation of an independent claim does not automatically affect the validity of unchallenged dependent claims, as the latter may possess autonomous patentability due to additional technical features. 2. Following the revocation of an independent claim, the patent proprietor may amend the patent to recast surviving dependent claims into independent form, provided the resulting configuration complies with the requirements of clarity and unity of invention",
+      "outcomeHint": "partial-invalid",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_258/2025。Patent revoked in part as to claims 2, 3, 7, 8, 10 and 11"
     },
     {
       "id": "upc-catalog-cfi-319-2024",
@@ -98,8 +157,168 @@
       "topics": [
         "amendment-limits",
         "claim-construction"
-      ]
+      ],
+      "legalBasis": [
+        "Art. 84 EPC",
+        "R. 19",
+        "R. 20",
+        "R. 262",
+        "R. 311",
+        "R. 295",
+        "R. 190",
+        "R. 30",
+        "R. 32",
+        "R. 206",
+        "R. 263",
+        "Article 64 UPCA"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- COURT OF FIRST INSTANCE MILAN LOCAL DIVISION UPC CFI no. 319/2024, no. 728/2024 DECISION delivered on 6 November 2026 HEADNOTES 1. Having regard to Art. 84 EPC and Art. 123(3) EPC, the requirement of legal certainty disallows the introduction of an evident lack of clarity into the patent claims if this lack is suitable to create variable scopes of protection depending on selective limiting effects that could be derived from the description without excluding a violation of Art. 123(3) EPC. 2. A document uploaded to a standardisation body’s document-management server is avail- able to the public where at least one member of the public could obtain access without bein",
+      "outcomeHint": "all-invalid",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_319/2024。Patent revoked in its entirety"
+    },
+    {
+      "id": "upc-catalog-cfi-280-2025",
+      "caseNumber": "UPC_CFI_311/2023",
+      "aliases": [],
+      "decisionDate": "2026-04-08",
+      "court": "Unified Patent Court",
+      "procedure": "Revocation action",
+      "parties": "UPC_CFI_311/2023",
+      "patent": "",
+      "outcome": "Revocation action dismissed",
+      "outcomeHint": "maintained",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/08042026%20final%20decision%20case%20UPC_CFI_280-2025_anonymized.pdf.pdf",
+      "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/08042026%20final%20decision%20case%20UPC_CFI_280-2025_anonymized.pdf.pdf",
+      "topics": [
+        "inventive-step",
+        "sufficient-disclosure",
+        "amendment-limits",
+        "claim-construction"
+      ],
+      "legalBasis": [
+        "Art. 56 EPC",
+        "Rule 17",
+        "Rule 42",
+        "Art. 43 UPCA",
+        "Art. 69 EPC",
+        "Rules 44",
+        "Rule 118",
+        "Rules 220",
+        "Art. 82 UPCA",
+        "Rules 118",
+        "Rule 69"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- Action no: UPC 280/2025 Revocation action Central Division (Section Munich) Decision of the Court of First Instance of the Unified Patent Court Central Division (Section Munich) issued on 8 April 2026 HEADNOTE: Even if a certain prior art document in the same technical field as the patent in suit is considered to be a realistic starting point, it can be relevant for the assessment of inventive step that it relates to a different kind of device and solves a different problem than the invention of the patent. KEYWORDS: Front-loaded procedural system. Claim interpretation. Physical and spatial configuration. Inventive step. Objective problem. Burden of proof and subst",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_311/2023。Revocation action dismissed"
+    },
+    {
+      "id": "upc-catalog-cfi-829-2024",
+      "caseNumber": "UPC_CFI_830/2024",
+      "aliases": [],
+      "decisionDate": "2026-02-24",
+      "court": "Unified Patent Court",
+      "procedure": "Revocation action",
+      "parties": "UPC_CFI_830/2024",
+      "patent": "",
+      "outcome": "European patent EP 2 611 800 revoked in its entirety",
+      "outcomeHint": "all-invalid",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/24022026%20case%20829-2024%20decision%20final_anonymised.pdf",
+      "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/24022026%20case%20829-2024%20decision%20final_anonymised.pdf",
+      "topics": [
+        "inventive-step",
+        "novelty",
+        "sufficient-disclosure",
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "Art. 54 EPC",
+        "Art. 56 EPC",
+        "Rule 30",
+        "Rule 17",
+        "Rule 42",
+        "Art. 69 EPC",
+        "R. 49",
+        "R. 50",
+        "R. 30",
+        "Rule 50",
+        "R. 118",
+        "R. 220"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- Action n°: UPC 829/2024 Revocation action Central Division (Section Munich) Decision of the Court of First Instance of the Unified Patent Court Central Division (Section Munich) Issued on 24 February 2026 HEADNOTES: 1. The patentee is responsible for drafting claims that adequately define the subject matter for which protection is sought. This is particularly the case for composition claims containing numerical ranges of ingredients. For such claims, the skilled person may reasonably expect that the patentee is precise and diligent in specifying the components of a claimed composi- tion. 2. Absent an inextricable link between a claimed composition and an inventive ",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_830/2024。European patent EP 2 611 800 revoked in its entirety"
+    },
+    {
+      "id": "upc-catalog-cfi-480-2025",
+      "caseNumber": "UPC_CFI_480/2025",
+      "aliases": [],
+      "decisionDate": "2026-04-10",
+      "court": "Unified Patent Court",
+      "procedure": "Revocation action",
+      "parties": "UPC_CFI_480/2025",
+      "patent": "",
+      "outcome": "European patent EP 4 185 356 revoked in its entirety",
+      "outcomeHint": "all-invalid",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR-checked_480-2025%20Final%20Decision.pdf",
+      "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR-checked_480-2025%20Final%20Decision.pdf",
+      "topics": [
+        "inventive-step",
+        "novelty",
+        "sufficient-disclosure",
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "Art. 69 EPC",
+        "Art. 54 EPC",
+        "Art. 54.2 EPC",
+        "Rule 30",
+        "Art. 84 EPC",
+        "Rule 50",
+        "Art.69.1 UPCA",
+        "R. 220",
+        "Art. 82 UPCA",
+        "R. 118",
+        "R. 69",
+        "R. 33"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- UPC_CFI_480/2025 Decision of the Court of First Instance of the Unified Patent Court Central Division Milan issued on 10 April 2026 concerning EP4185356 HEADNOTE: When assessing novelty, the Court will examine the disclosure of the prior art document overall and will compare this disclosure to the scope of the patent in suit. If one way of “mapping” leads to the assessment that a piece of prior art is novelty destroying, this leads to the result that the patent must be revoked. KEYWORDS: Claim interpretation. Admissibility of auxiliary requests. Lack of clarity. 1 ----- 第 2 页 / page 2 ----- CLAIMANT: Fisher & Paykel Healthcare Limited, 15 Maurice Paykel Place, East",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_480/2025。European patent EP 4 185 356 revoked in its entirety"
+    },
+    {
+      "id": "upc-catalog-cfi-337-2025",
+      "caseNumber": "UPC_CFI_248/2024",
+      "aliases": [],
+      "decisionDate": "2026-02-24",
+      "court": "Unified Patent Court",
+      "procedure": "Revocation action",
+      "parties": "UPC_CFI_248/2024",
+      "patent": "",
+      "outcome": "Revocation action dismissed",
+      "outcomeHint": "maintained",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/24022026%20case%20337-2025%20decision_final-anonymised-1.pdf",
+      "documentUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/24022026%20case%20337-2025%20decision_final-anonymised-1.pdf",
+      "topics": [
+        "inventive-step",
+        "novelty",
+        "sufficient-disclosure",
+        "amendment-limits"
+      ],
+      "legalBasis": [
+        "Art. 54 EPC",
+        "Art. 56 EPC",
+        "Art. 83 EPC",
+        "R. 17",
+        "Rule 42",
+        "Art. 69 EPC",
+        "Article 54 EPC",
+        "R. 118",
+        "R. 220",
+        "Art. 82 UPCA",
+        "R. 69",
+        "R. 44"
+      ],
+      "headnoteOrig": "----- 第 1 页 / page 1 ----- Action n°: UPC 337/2025 Revocation action Central Division (Section Munich) Decision of the Court of First Instance of the Unified Patent Court Central Division (Section Munich) issued on 24 February 2026 HEADNOTES: 1. A realistic starting point is typically a prior art disclosure as a whole. Absent a specific reason or pointer in the disclosure itself (or based on common general knowledge) to do so, the selection of a particular example composition as a “starting point”, merely because it happens to come “closest” to the claimed subject matter in terms of structural components, bears the risk that such selection itself already involves hindsight. 2. Where the feat",
+      "summaryZh": "机器摘要，以官方原文为准。UPC_CFI_248/2024。Revocation action dismissed"
     }
   ],
-  "recordCount": 5
+  "recordCount": 9
 }

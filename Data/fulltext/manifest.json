@@ -1,6 +1,6 @@
 {
   "noteZh": "全文均保存在仓库 Data/fulltext/。超过 5 MB 的文档按页拆成多个部分。OCR 文本标注“OCR识别，以原文为准”。",
-  "documentCount": 553,
+  "documentCount": 590,
   "skipped": [
     {
       "id": "cn-invalidation-581892-cmet-polymorph",
@@ -113,12 +113,12 @@
       "source": "https://www.cnipa.gov.cn/art/2022/5/27/art_2648_175770.html"
     }
   ],
-  "totalSize": 46925440,
+  "totalSize": 49475320,
   "methods": {
-    "pdftotext": 79,
-    "ocr": 2,
-    "mixed": 15,
-    "html": 142
+    "pdftotext": 387,
+    "mixed": 40,
+    "ocr": 5,
+    "html": 158
   },
   "documents": [
     {
@@ -9780,6 +9780,635 @@
         }
       ],
       "size": 7731
+    },
+    {
+      "id": "us-mpep-1200",
+      "title": "MPEP Chapter 1200 · Appeal",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-1200.pdf",
+      "pages": 77,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-mpep-1200.md",
+          "size": 425057,
+          "sha256": "682cf78d62c44f6f3f3cb8900becedf220851bbedc9855eb7a3916a3ac7e6c56"
+        }
+      ],
+      "size": 425057
+    },
+    {
+      "id": "us-mpep-2200",
+      "title": "MPEP Chapter 2200 · Citation of Prior Art and Ex Parte Reexamination",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2200.pdf",
+      "pages": 199,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-mpep-2200.md",
+          "size": 940792,
+          "sha256": "355e34292bec1e88905436f51c9e06f7abaee89b10157da98037763f705c026d"
+        }
+      ],
+      "size": 940792
+    },
+    {
+      "id": "us-mpep-2600",
+      "title": "MPEP Chapter 2600 · Optional Inter Partes Reexamination",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2600.pdf",
+      "pages": 14,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-mpep-2600.md",
+          "size": 54900,
+          "sha256": "a0fff0127f0cf81af7c89a16091b208d39a2f456fedd4493293ef70c1d4ae3be"
+        }
+      ],
+      "size": 54900
+    },
+    {
+      "id": "us-mpep-2800",
+      "title": "MPEP Chapter 2800 · Supplemental Examination",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/web/offices/pac/mpep/mpep-2800.pdf",
+      "pages": 65,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-mpep-2800.md",
+          "size": 280610,
+          "sha256": "a1315b5f3eb1a75be64d4f1446868b07bce9b563a9c7a753aae407d2197b7ac9"
+        }
+      ],
+      "size": 280610
+    },
+    {
+      "id": "us-ptab-sop-1",
+      "title": "SOP 1 (rev. 17): Assignment of judges to panels",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/SOP_1_R17.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-sop-1.md",
+          "size": 19219,
+          "sha256": "cca93c046645078ed3c991e007491a17b48a23746d5f9a4460278d92f768a955"
+        }
+      ],
+      "size": 19219
+    },
+    {
+      "id": "us-ptab-sop-2",
+      "title": "SOP 2 (rev. 11): Designation or de-designation of decisions as precedential or informative",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/20230724_ptab_sop2_rev11_.pdf",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-sop-2.md",
+          "size": 18321,
+          "sha256": "4543cd70bb4296365bb1d2e7c51b98719fe282627b55a38857fc1c28a7a68aea"
+        }
+      ],
+      "size": 18321
+    },
+    {
+      "id": "us-ptab-sop-2-addendum",
+      "title": "SOP 2 (rev. 11) Addendum",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/SOP2_Rev_11_Addendum_August_2025.pdf",
+      "pages": 1,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-sop-2-addendum.md",
+          "size": 1304,
+          "sha256": "861c9b635652c30ee4d9843af87286306b7ed3b49e9487364d7e7a077e4d7744"
+        }
+      ],
+      "size": 1304
+    },
+    {
+      "id": "us-ptab-sop-3",
+      "title": "SOP 3 (rev. 2): Procedure for Decisions Remanded from the Federal Circuit",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/ptab_sop_3-2023-oct.pdf",
+      "pages": 11,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-sop-3.md",
+          "size": 30764,
+          "sha256": "b33d57d9dc3e5b9563cdb9f9807a3fde45d63d0d959f8d58916f277a60a7eb77"
+        }
+      ],
+      "size": 30764
+    },
+    {
+      "id": "us-ptab-sop-4",
+      "title": "SOP 4 (rev. 1): Pre-Issuance Optional Decision Review and Post-Issuance Decision Review",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/ptab_sop_4-2023-oct.pdf",
+      "pages": 5,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-sop-4.md",
+          "size": 15007,
+          "sha256": "dd8f05f190ddf3173f5612407fe36cc1c1728f4a6380e1cea0114aabe2fc7361"
+        }
+      ],
+      "size": 15007
+    },
+    {
+      "id": "us-trial-practice-guide",
+      "title": "Consolidated Trial Practice Guide",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/trial_practice_guide_nov2019_oct2025_web.pdf",
+      "pages": 77,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-trial-practice-guide.md",
+          "size": 229769,
+          "sha256": "6c6e07cb9340946da3b0fb29a98254b2d8a6120590c3aad3a3e7e4d41b27caea"
+        }
+      ],
+      "size": 229769
+    },
+    {
+      "id": "us-director-institution-2025",
+      "title": "Director Institution of AIA Trial Proceedings",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/Director_Institution_of_AIA_Trial_Proceedings.pdf",
+      "pages": 2,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-director-institution-2025.md",
+          "size": 4948,
+          "sha256": "7cac84679c4c65c4ea0160bf3813cae43256b35ceb395db8699c99e096458db9"
+        }
+      ],
+      "size": 4948
+    },
+    {
+      "id": "us-manufacturing-institution-2026",
+      "title": "Additional Discretionary Institution Considerations – U.S. Manufacturing and Small Business Use of AIA Proceedings",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/Additional_Discretionary_Institution_Considerations_US_Manufacturing_and_Small_Business_Use_of_AIA_Proceedings.pdf",
+      "pages": 3,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-manufacturing-institution-2026.md",
+          "size": 6180,
+          "sha256": "951b9fee4204877bcffe004ff71ec93594ba0633fddc5466ecdc1476ea76d008"
+        }
+      ],
+      "size": 6180
+    },
+    {
+      "id": "us-vsdd-institution-2025",
+      "title": "Voluntary Search Disclosure Declarations as a Favorable Factor in Institution Decisions",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/vsdd_as_a_favorable_factor_in_institution_decisions.pdf",
+      "pages": 2,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-vsdd-institution-2025.md",
+          "size": 3546,
+          "sha256": "1032211f9b91cb8345b9f6e36f03f97fcbaab03fa76e59e9487124c2e41a0566"
+        }
+      ],
+      "size": 3546
+    },
+    {
+      "id": "us-prior-findings-2025",
+      "title": "PTAB consideration of prior findings of fact and conclusions of law",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/Memo_re_prior_findings_of_fact_and_conclusions_of_law_9_16_25.pdf",
+      "pages": 1,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-prior-findings-2025.md",
+          "size": 1852,
+          "sha256": "83ff353ecac5a1d56c3b2135d947d6b153d4e3c85a61288ee69d9031f1583e01"
+        }
+      ],
+      "size": 1852
+    },
+    {
+      "id": "us-workload-interim-2025",
+      "title": "Interim Processes for PTAB Workload Management",
+      "kind": "guidance",
+      "source": "https://www.uspto.gov/sites/default/files/documents/InterimProcesses-PTABWorkloadMgmt-20250326.pdf",
+      "pages": 3,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-workload-interim-2025.md",
+          "size": 5526,
+          "sha256": "b0aec76f934f0fbf346d15a7314576a5c2a20e8cc156988ade5411fdbf93233c"
+        }
+      ],
+      "size": 5526
+    },
+    {
+      "id": "us-ptab-e4bb168eb66deb23",
+      "title": "Longi Green Energy Tech. Co., v. Hanwha Solutions Corp.",
+      "kind": "ptab-catalog",
+      "source": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1526001/download-documents?artifactId=Lfd6xCndmqXK2dU29lzGaBdjF6U7qgw0OlD5SLmToGXAWuTZcgqu_RE",
+      "pages": 8,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-e4bb168eb66deb23.md",
+          "size": 11065,
+          "sha256": "eb00ae3219ce9f151d82c2be729d84593021f51d64b34f48039fc9eb9d99b4b4"
+        }
+      ],
+      "size": 11065
+    },
+    {
+      "id": "us-ptab-d26995b2371ffbb1",
+      "title": "Ex parte Bayer Cropscience, LP",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd2011-005039_ex_parte_bayer_cropscience.pdf",
+      "pages": 19,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-d26995b2371ffbb1.md",
+          "size": 29681,
+          "sha256": "204e2b9fea1ccff57120348383f7b525b145e64beb9981ef30f497c6b96db2b1"
+        }
+      ],
+      "size": 29681
+    },
+    {
+      "id": "us-ptab-320de59472f6cdae",
+      "title": "Ex parte Antor Media Corp.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd2010007531_1.pdf",
+      "pages": 31,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-320de59472f6cdae.md",
+          "size": 51915,
+          "sha256": "74ab3e3f92e8612055c7bc1c54e33071b25ff501d89879aae84916092225e692"
+        }
+      ],
+      "size": 51915
+    },
+    {
+      "id": "us-ptab-0b004a4aabb0dc1b",
+      "title": "Bronshtein v. Roser",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/104727-029.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-0b004a4aabb0dc1b.md",
+          "size": 10769,
+          "sha256": "96964dcf45e4167d562f1db71dae4e01fbcb29729e83b8b51baea458e2bd96e8"
+        }
+      ],
+      "size": 10769
+    },
+    {
+      "id": "cn-spc-2025-zhixingzhong-794-good-faith",
+      "title": "作为专利权无效宣告理由的“违反诚信原则”之理解——（2025）最高法知行终794号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-6187.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2025-zhixingzhong-794-good-faith.md",
+          "size": 4659,
+          "sha256": "809cc485406c44478fe315010c251eb26d951a31bb4d40e1ffa95815c557b313"
+        }
+      ],
+      "size": 4659
+    },
+    {
+      "id": "cn-spc-2025-zhixingzhong-177-hindsight",
+      "title": "实用新型专利创造性评价中尤应注意克服“后见之明”——（2025）最高法知行终177号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-5930.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2025-zhixingzhong-177-hindsight.md",
+          "size": 8083,
+          "sha256": "be1a812bbb844fcbfbec27fc67c541d22b7912cc5f583bbb88da028ca547e8b7"
+        }
+      ],
+      "size": 8083
+    },
+    {
+      "id": "cn-spc-2025-zhixingzhong-959-repeated-invalidation",
+      "title": "不宜仅凭原理相同即简单推定专利技术方案显而易见 专利权被反复提起无效宣告时更需审慎对待在先决定——（2025）最高法知行终959号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-5492.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2025-zhixingzhong-959-repeated-invalidation.md",
+          "size": 7648,
+          "sha256": "24185b1cb7dfe913f1db69e671e0a563e4b9e486ac6abce9a6b94629e4d299c6"
+        }
+      ],
+      "size": 7648
+    },
+    {
+      "id": "cn-spc-2022-zhixingzhong-557-ecommerce-prior-design",
+      "title": "（2022）最高法知行终557号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-6070.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2022-zhixingzhong-557-ecommerce-prior-design.md",
+          "size": 35403,
+          "sha256": "92ad525f943c8b1ec6766ff2dc388d92fbceab61844b542e0dadee3b4ddb1374"
+        }
+      ],
+      "size": 35403
+    },
+    {
+      "id": "cn-spc-2020-zhixingzhong-279-combination",
+      "title": "（2020）最高法知行终279号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-1255.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2020-zhixingzhong-279-combination.md",
+          "size": 40350,
+          "sha256": "cd8be3d05bec4671249e60fe7f83bfb26c070ae6ffc10d25447c7559ecf1bb88"
+        }
+      ],
+      "size": 40350
+    },
+    {
+      "id": "cn-spc-2023-zhixingzhong-801-adaptation",
+      "title": "创造性评价中对位置限定和功能适配关系的整体考虑——（2023）最高法知行终801号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-5731.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2023-zhixingzhong-801-adaptation.md",
+          "size": 10940,
+          "sha256": "659002325971eb2cd17fffdc02b07e3f664d6aff30787ed40879a6ffadebe042"
+        }
+      ],
+      "size": 10940
+    },
+    {
+      "id": "cn-spc-2021-zhixingzhong-1226-motivation",
+      "title": "区别技术特征与其他技术特征的协调配合关系对改进动机判断的影响——（2021）最高法知行终1226号",
+      "kind": "spc-page",
+      "source": "https://ipc.court.gov.cn/zh-cn/news/view-3943.html",
+      "pages": 1,
+      "method": "html",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "cn-spc-2021-zhixingzhong-1226-motivation.md",
+          "size": 5515,
+          "sha256": "273bb5200701b4a8cc08d431f94082e21a024ea63f096fa226b3fc678cdab601"
+        }
+      ],
+      "size": 5515
+    },
+    {
+      "id": "us-ptab-78fba467d9544579",
+      "title": "Proppant Express Investments, LLC v. Oren Techs., LLC",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2018-00914%20POP%20Decision%20-%20Paper%2038.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-78fba467d9544579.md",
+          "size": 43015,
+          "sha256": "56b2c593f81b533a0154a2e27869677af8073c74c6fb5eef18610f5444e9155d"
+        }
+      ],
+      "size": 43015
+    },
+    {
+      "id": "us-ptab-ac8dcae392ec03a4",
+      "title": "SharkNinja Operating LLC v. iRobot Corp.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR202000734Paper11SharkNinja.pdf",
+      "pages": 22,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-ac8dcae392ec03a4.md",
+          "size": 39216,
+          "sha256": "3751d4473cb11505ade2338466ef43b45671e61c80dc23fb5876383c0f4bba91"
+        }
+      ],
+      "size": 39216
+    },
+    {
+      "id": "us-ptab-1a5f20075b4554ca",
+      "title": "Hunting Titan, Inc. v. DynaEnergetics Europe GmbH",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/Hunting%20Titan%20-%20Decision%20on%20POP%20Review%20%28final%29%287-6-2020%29.pdf",
+      "pages": 27,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-1a5f20075b4554ca.md",
+          "size": 50765,
+          "sha256": "9d689ed74e2a46a90ac8a534cae15822b02f42230d984259d908476e8c70c960"
+        }
+      ],
+      "size": 50765
+    },
+    {
+      "id": "us-ptab-cda39f0a6d025332",
+      "title": "Adello Biologics LLC v. Amgen Inc.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/adello-biologics-llc-v-amgen-inc-PGR2019-00001.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-cda39f0a6d025332.md",
+          "size": 10972,
+          "sha256": "d78fc97baacdb56cdbc8ffaeb35cd69341917f3bd374079333fe74fa6eef45c8"
+        }
+      ],
+      "size": 10972
+    },
+    {
+      "id": "us-ptab-d4d97b2d600b74f5",
+      "title": "MasterImage 3D, Inc. v. RealD Inc.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/MasterImage%203D%20v%20RealD%20IPR2015-00040_Paper%2042.pdf",
+      "pages": 6,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-d4d97b2d600b74f5.md",
+          "size": 7664,
+          "sha256": "b7a61e059588569e11a30ac60ad2d718a1a52032bd1eac9f05b5045f9c5c7b03"
+        }
+      ],
+      "size": 7664
+    },
+    {
+      "id": "us-ptab-d63edb4b24dca17b",
+      "title": "Western Digital Corp. v. SPEX Techs., Inc.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/IPR2018-00082%20Order%20-%20Information%20and%20Guidance%20on%20Motions%20to%20Amend.pdf",
+      "pages": 10,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-d63edb4b24dca17b.md",
+          "size": 17195,
+          "sha256": "015983f698903625602e4d5df827685713eb7a5a59fd670598c3d9d4c70aea66"
+        }
+      ],
+      "size": 17195
+    },
+    {
+      "id": "us-ptab-12c76f8bb63433cc",
+      "title": "Conopco, Inc. v. Procter & Gamble Co.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/ipr2014_00506_conopco_inc_v_procter_and_gamble_co_12_10_2014_p25.pdf",
+      "pages": 7,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-12c76f8bb63433cc.md",
+          "size": 11789,
+          "sha256": "a4c088c950a38d0d09b1b5bcdcf71131ad7d4d12679c5eaa6c391d8011d0b77a"
+        }
+      ],
+      "size": 11789
+    },
+    {
+      "id": "us-ptab-5da0337b86f6c771",
+      "title": "Idle Free Sys., Inc. v. Bergstrom, Inc.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/ipr2012-00027_idle_free_system_v_bergstrom_paper_26.pdf",
+      "pages": 12,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-5da0337b86f6c771.md",
+          "size": 21166,
+          "sha256": "5becd11851915c759406b7b845624e62071e8ea6af2b6a1d833943526671f5e9"
+        }
+      ],
+      "size": 21166
+    },
+    {
+      "id": "us-ptab-4f4962e85684d321",
+      "title": "Conopco, Inc. v. Procter & Gamble Co.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/ipr2014_00506_conopco_inc_v_procter_and_gamble_co_07_07_2014_p17.pdf",
+      "pages": 9,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-4f4962e85684d321.md",
+          "size": 14465,
+          "sha256": "9690561c1d4b4b34b30a3e588d0449e2ed2f5f4603e25cac84c024d4d59ea598"
+        }
+      ],
+      "size": 14465
+    },
+    {
+      "id": "us-ptab-681c0d02a35146e0",
+      "title": "Oracle Corp. v. Click-to-Call Techs, LP.",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/Oracle%20Corp%20v.%20Click-to-Call%20Techs%20LP%20IPR2013-00312_Paper%2026.pdf",
+      "pages": 32,
+      "method": "pdftotext",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-681c0d02a35146e0.md",
+          "size": 51546,
+          "sha256": "7b456f720272717f59ec59cee9221b324735c963830d6c0eeae3106f6ae1b421"
+        }
+      ],
+      "size": 51546
+    },
+    {
+      "id": "us-ptab-83b8d6ded64b8b68",
+      "title": "Proppant Express Investments, LLC, v. Oren Techs., LLC",
+      "kind": "ptab-catalog",
+      "source": "https://www.uspto.gov/sites/default/files/documents/proppant-express-investments-llc-v-oren-technologies-llc-IPR2017-01917.pdf",
+      "pages": 17,
+      "method": "ocr",
+      "ocrPages": [],
+      "parts": [
+        {
+          "file": "us-ptab-83b8d6ded64b8b68.md",
+          "size": 28264,
+          "sha256": "01cbe8df8ad714e7f2918dfe3ef87c4e3f9093b2d8f7bb564a4ab8b35d0fd4b1"
+        }
+      ],
+      "size": 28264
     }
   ]
 }

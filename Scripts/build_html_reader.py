@@ -154,6 +154,25 @@ def load_documents():
                 document["githubUrl"] = url
     if len(documents) != 34:
         raise ReaderError(f"Documents.txt 应列出 34 份 PDF，实际为 {len(documents)}")
+    guidance_path = DATA / "catalogs" / "official_guidance.json"
+    if guidance_path.is_file():
+        guidance = load_json(guidance_path)
+        known = {item["id"] for item in documents}
+        issuers = {"US": "USPTO", "EU": "EPO", "UPC": "Unified Patent Court", "CN": "CNIPA"}
+        for item in guidance.get("items") or []:
+            if item["id"] in known or item.get("inContentDocuments"):
+                continue
+            documents.append(
+                {
+                    "id": item["id"],
+                    "title": item.get("titleZh") or item.get("titleOrig") or item["id"],
+                    "issuer": issuers.get(item.get("jurisdiction"), item.get("jurisdiction") or ""),
+                    "edition": item.get("version") or "",
+                    "officialUrls": [item["officialUrl"]] if item.get("officialUrl") else [],
+                    "pageCount": None,
+                    "githubUrl": None,
+                }
+            )
     return documents
 
 
@@ -782,7 +801,7 @@ def render_html(payload):
     if (["usc35", "usc28", "epc", "paris", "pct", "patg", "frcp", "frap"].indexOf(id) !== -1) return "statute";
     if (["cfr", "epc-rules", "upr"].indexOf(id) !== -1) return "implementing-rules";
     if (id === "epo-guidelines") return "examination-guidelines";
-    if (id.indexOf("mpep") === 0 || id === "epo-case-law" || id === "wiposcope" || id === "depath") return "manual";
+    if (id.indexOf("mpep") !== -1 || id === "epo-case-law" || id === "wiposcope" || id === "depath") return "manual";
     return "guidance";
   }}
 

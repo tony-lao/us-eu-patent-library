@@ -44,9 +44,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "revoked-remanded",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-a4542d0b56dbd578",
@@ -79,9 +80,10 @@
       ],
       "archived": false,
       "paper": 30,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-dbbb32af578a8f1e",
@@ -141,9 +143,10 @@
       ],
       "archived": false,
       "paper": 17,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-6fa148f57c560d82",
@@ -171,9 +174,10 @@
       ],
       "archived": false,
       "paper": 27,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-ce7661268fc996cc",
@@ -205,9 +209,10 @@
       ],
       "archived": false,
       "paper": 20,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-2008b94af59084a2",
@@ -238,9 +243,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-0fc25a19ac913856",
@@ -309,7 +315,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-15348a7b5179c512",
@@ -339,9 +347,10 @@
       ],
       "archived": false,
       "paper": 13,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-8d56b42283674368",
@@ -377,9 +386,10 @@
       ],
       "archived": false,
       "paper": 38,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-d6238f0efb2c4e61",
@@ -410,7 +420,9 @@
       "archived": false,
       "paper": 40,
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "revoked-remanded",
+      "outcomePhrase": "reversed or vacated and remanded"
     },
     {
       "id": "us-ptab-df7916b17a026d7c",
@@ -438,7 +450,6 @@
       ],
       "archived": false,
       "paper": 18,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -470,9 +481,10 @@
       ],
       "archived": false,
       "paper": 18,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-ed1937363c1804ff",
@@ -504,7 +516,9 @@
       "archived": false,
       "paper": 20,
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "revoked-remanded",
+      "outcomePhrase": "reversed or vacated and remanded"
     },
     {
       "id": "us-ptab-4861c1256219360a",
@@ -537,7 +551,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -569,9 +582,10 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-96d6ea7932f32134",
@@ -601,9 +615,10 @@
       ],
       "archived": false,
       "paper": 18,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-0ae28dcbecf9b3b8",
@@ -631,7 +646,6 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -661,7 +675,6 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -693,9 +706,10 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-a320e64aa9228529",
@@ -726,7 +740,6 @@
       ],
       "archived": false,
       "paper": 10,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -756,9 +769,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-2643c8c7565181a6",
@@ -789,7 +803,6 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -822,7 +835,9 @@
       "archived": false,
       "paper": 25,
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "revoked-remanded",
+      "outcomePhrase": "reversed or vacated and remanded"
     },
     {
       "id": "us-ptab-2d11965359733552",
@@ -853,9 +868,10 @@
       ],
       "archived": false,
       "paper": 16,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-7319507121750d90",
@@ -886,9 +902,10 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-8b883cb7df68c609",
@@ -922,9 +939,10 @@
       ],
       "archived": false,
       "paper": 21,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-1ca2cf510892cd5e",
@@ -952,7 +970,6 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -982,7 +999,6 @@
       ],
       "archived": false,
       "paper": 16,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
       "documentTypeHint": "director-review-decision"
     },
@@ -1018,7 +1034,8 @@
       "paper": 13,
       "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-2fee4d8217af04b9",
@@ -1048,9 +1065,10 @@
       ],
       "archived": false,
       "paper": 27,
-      "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-689da8fb93790f2b",
@@ -1090,9 +1108,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-c6ba3f193d0d3ae2",
@@ -1133,9 +1152,10 @@
       ],
       "archived": false,
       "paper": 34,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "ipr-final-written-decision"
+      "documentTypeHint": "ipr-final-written-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-3dc8489077da0deb",
@@ -1166,9 +1186,10 @@
       ],
       "archived": false,
       "paper": 23,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-a4500abb2ce49183",
@@ -1203,9 +1224,10 @@
       ],
       "archived": false,
       "paper": 42,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-9ba61ae93ee1a659",
@@ -1246,9 +1268,10 @@
       ],
       "archived": false,
       "paper": 102,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-49b3a93251fc6501",
@@ -1280,9 +1303,10 @@
       ],
       "archived": false,
       "paper": 14,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-f08325e188659ec4",
@@ -1323,9 +1347,10 @@
       ],
       "archived": false,
       "paper": 102,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-438f6fcfb1f195e8",
@@ -1361,9 +1386,10 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-741c9f1fab6f4f8a",
@@ -1398,7 +1424,8 @@
       "paper": 18,
       "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-a5ff30d87252e6f5",
@@ -1439,9 +1466,10 @@
       ],
       "archived": false,
       "paper": 20,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-4171c25016748111",
@@ -1482,9 +1510,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-1922816a7d74c6a5",
@@ -1525,7 +1554,8 @@
       "paper": 9,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-fe37cca8cf817c5c",
@@ -1565,9 +1595,10 @@
       ],
       "archived": false,
       "paper": 15,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-0c40ea9f9ceee1da",
@@ -1605,7 +1636,8 @@
       "paper": 128,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-e4bb168eb66deb23",
@@ -1621,10 +1653,10 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "37 C.F.R. § 42.70"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Longi Green Energy Tech. Co., v. Hanwha Solutions Corp.. Designation: informative.",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：ORDER Setting Oral Argument 37 C.F.R. § 42.70 ----- 第 2 页 / page 2 ----- IPR2019-01072 Patent 9,893,215 B2 I. ORAL ARGUMENT A. Time and Format Oral arguments will commence at 1:00 PM ET on September 9, 2020, by video.1 The Board will provide a court reporter for the hearing, and ",
+      "headnoteOrig": "ORDER Setting Oral Argument 37 C.F.R. § 42.70 ----- 第 2 页 / page 2 ----- IPR2019-01072 Patent 9,893,215 B2 I. ORAL ARGUMENT A. Time and Format Oral arguments will commence at 1:00 PM ET on September 9, 2020, by video.1 The Board will provide a court reporter for the hearing, and the reporter’s transcript will constitute the official record of the hearing. Petitioner will have a total of sixty (60) minutes to present argument in this case and Patent Owner will have a total of sixty (60) minutes to respond. Petitioner will open the hearing by presenting its case regarding the challenged claims for which the Board instituted trial. Thereafter, Patent Owner will respond to Petitioner’s argument.",
       "officialUrl": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1526001/download-documents?artifactId=Lfd6xCndmqXK2dU29lzGaBdjF6U7qgw0OlD5SLmToGXAWuTZcgqu_RE",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
@@ -1675,9 +1707,10 @@
       ],
       "archived": false,
       "paper": 24,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-fa32f512f78a0642",
@@ -1714,7 +1747,8 @@
       "paper": 15,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-fcfc45189ce54d2a",
@@ -1752,7 +1786,6 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -1791,9 +1824,10 @@
       ],
       "archived": false,
       "paper": 6,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-ffb82f2b11557628",
@@ -1869,9 +1903,10 @@
       ],
       "archived": false,
       "paper": 33,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-355717343c9bc7a2",
@@ -1912,7 +1947,6 @@
       ],
       "archived": false,
       "paper": 29,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -1956,7 +1990,8 @@
       "paper": 10,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-e57af8a01cc172af",
@@ -1996,9 +2031,10 @@
       ],
       "archived": false,
       "paper": 15,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-1bdb737139565477",
@@ -2039,7 +2075,8 @@
       "paper": 14,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-6578d697ff91a7d7",
@@ -2071,9 +2108,10 @@
       ],
       "archived": false,
       "paper": 38,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-1680c29af92dd355",
@@ -2114,7 +2152,6 @@
       ],
       "archived": false,
       "paper": 38,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
       "documentTypeHint": "ipr-final-written-decision"
     },
@@ -2159,7 +2196,8 @@
       "paper": 34,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-da5eec77442010cb",
@@ -2197,8 +2235,9 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "partial-invalid",
-      "procedureIdHint": "pgr"
+      "outcomeHint": "all-invalid",
+      "procedureIdHint": "pgr",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-2764783c4f2402c4",
@@ -2273,7 +2312,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-e18aab52a7eb8153",
@@ -2347,7 +2388,8 @@
       "paper": 10,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-24c589daf7d0ac64",
@@ -2383,7 +2425,8 @@
       "paper": 11,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-0dfc144d4c69388e",
@@ -2417,9 +2460,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-601179e1347778e6",
@@ -2490,9 +2534,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "maintained",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-6e21226fbd09d4fc",
@@ -2534,9 +2579,10 @@
       ],
       "archived": false,
       "paper": 20,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-3986a04ebbf36c48",
@@ -2577,8 +2623,9 @@
       ],
       "archived": false,
       "paper": 15,
-      "outcomeHint": "partial-invalid",
-      "procedureIdHint": "ipr"
+      "outcomeHint": "all-invalid",
+      "procedureIdHint": "ipr",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-11523028216b236a",
@@ -2611,7 +2658,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -2647,7 +2693,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-4db55bbccf1c83c4",
@@ -2682,7 +2730,8 @@
       "paper": 11,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-a37e499c372496e2",
@@ -2725,7 +2774,8 @@
       "paper": 7,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-6fc4471e524cd8e9",
@@ -2766,7 +2816,8 @@
       "paper": 152,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-5bcff62bb81734f9",
@@ -2836,7 +2887,8 @@
       "paper": 34,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-0e625c2cd3db3512",
@@ -2867,7 +2919,6 @@
       ],
       "archived": false,
       "paper": 19,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -2904,9 +2955,10 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-73308f399bd8b4b6",
@@ -2943,7 +2995,8 @@
       "paper": 9,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-a2ab24facc3e87e2",
@@ -3016,7 +3069,8 @@
       "paper": 8,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-3fadf23fb38800ea",
@@ -3058,7 +3112,8 @@
       "paper": 11,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-61ca9595079fd81b",
@@ -3094,9 +3149,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-e4cba831d0541181",
@@ -3134,9 +3190,10 @@
       ],
       "archived": false,
       "paper": 9,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-96369387af68804a",
@@ -3209,9 +3266,10 @@
       ],
       "archived": false,
       "paper": 8,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-11de5d27abd889c3",
@@ -3254,7 +3312,8 @@
       "paper": 12,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-f61bdeba1f060ad5",
@@ -3295,7 +3354,6 @@
       ],
       "archived": false,
       "paper": 13,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -3339,9 +3397,10 @@
       ],
       "archived": false,
       "paper": 19,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-42c03635338c1788",
@@ -3379,7 +3438,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -3420,7 +3478,6 @@
       ],
       "archived": false,
       "paper": 7,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -3459,7 +3516,8 @@
       "paper": 16,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-8b552d0ba44e6802",
@@ -3569,9 +3627,10 @@
       ],
       "archived": false,
       "paper": 16,
-      "outcomeHint": "maintained",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-5c1fbae3f29942bc",
@@ -3608,9 +3667,10 @@
       ],
       "archived": false,
       "paper": 10,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-9cc85657d20f03bd",
@@ -3650,9 +3710,10 @@
       ],
       "archived": false,
       "paper": 11,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-bb49720c4f787f4f",
@@ -3694,7 +3755,8 @@
       "paper": 19,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-44aab8e15f452b90",
@@ -3732,7 +3794,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-3b8967cc5b2c0c59",
@@ -3801,9 +3864,10 @@
       ],
       "archived": false,
       "paper": 8,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-10a9d58a94675a4f",
@@ -3886,7 +3950,6 @@
       ],
       "archived": false,
       "paper": 28,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -3960,7 +4023,8 @@
       "paper": 12,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-2819c8b99f97e301",
@@ -3995,7 +4059,8 @@
       "paper": 8,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-dfe42306c0c85505",
@@ -4034,9 +4099,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "maintained",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-67daf874e6bdbb43",
@@ -4073,7 +4139,8 @@
       "paper": 13,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-a0601e1b77f89484",
@@ -4139,7 +4206,6 @@
       ],
       "archived": false,
       "paper": 14,
-      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -4277,7 +4343,8 @@
       "paper": 12,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-3bd0b911d7a91279",
@@ -4308,9 +4375,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-f62982d5f8d5d1ac",
@@ -4352,7 +4420,8 @@
       "paper": 19,
       "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-b3ecdf89648166c8",
@@ -4387,9 +4456,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "maintained",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-a0b99a33fc09e885",
@@ -4429,7 +4499,8 @@
       "paper": 18,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-0986ac78afd74121",
@@ -4467,9 +4538,10 @@
       ],
       "archived": false,
       "paper": 12,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "maintained",
       "procedureIdHint": "ipr",
-      "documentTypeHint": "institution-decision"
+      "documentTypeHint": "institution-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-4ad8f8fc4ebe370e",
@@ -4601,7 +4673,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-9c4502a5a0e44213",
@@ -4641,7 +4714,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -4826,9 +4898,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "maintained",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-0fa52942853e1e67",
@@ -4866,7 +4939,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -4903,7 +4975,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -4946,9 +5017,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "partial-invalid",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-b9a079c552bb96b7",
@@ -4981,7 +5053,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-ee95621568e2dc7b",
@@ -5016,9 +5089,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-531ae496d68bedc3",
@@ -5055,7 +5129,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-155921064217c980",
@@ -5096,9 +5172,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-a93e302e1e539f72",
@@ -5139,9 +5216,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-0f815dd75253a32d",
@@ -5178,7 +5256,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-4e6766ce99fe5754",
@@ -5254,9 +5334,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-cfcd4cdff68834cb",
@@ -5293,7 +5374,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-769e24c3bdd1ce70",
@@ -5329,7 +5412,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-574aa4727a24264f",
@@ -5363,9 +5448,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-cb8a01c213015f3f",
@@ -5406,9 +5492,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-025a6f149af135b4",
@@ -5440,7 +5527,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -5478,7 +5564,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-c4fd77de6d6b6bc9",
@@ -5543,7 +5630,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-e2ab01969767c508",
@@ -5605,7 +5694,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-8afe9d0501fb44ba",
@@ -5636,7 +5727,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-95556cb882512a84",
@@ -5669,7 +5762,6 @@
       ],
       "archived": false,
       "paper": 79,
-      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ipr",
       "documentTypeHint": "institution-decision"
     },
@@ -5701,9 +5793,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-d9a8ff1a359e717a",
@@ -5742,7 +5835,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-e0c8d945ede16d49",
@@ -5815,7 +5909,8 @@
       "paper": 59,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-e522bf5457835219",
@@ -5847,7 +5942,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-fb34114c156ef4fc",
@@ -5877,7 +5973,8 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-0246f75980dc530c",
@@ -5920,7 +6017,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-a279704940f3fb80",
@@ -5983,7 +6081,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -6046,7 +6143,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-7d984e43faabbb6c",
@@ -6082,7 +6181,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-823d022a1a3ca7a3",
@@ -6117,7 +6218,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-670502a089063923",
@@ -6148,9 +6251,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-78b8cafbc495e08a",
@@ -6182,7 +6286,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-7d8bff7c28eb67f4",
@@ -6216,7 +6321,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-d99a3f38f96589cd",
@@ -6253,9 +6359,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "partial-invalid",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-9e0f6e1168044dba",
@@ -6289,7 +6396,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "revoked-remanded",
+      "outcomePhrase": "reversed or vacated and remanded"
     },
     {
       "id": "us-ptab-c03b0d7c53e64d8c",
@@ -6320,7 +6429,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -6423,7 +6531,8 @@
       "paper": 116,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-e338e8d6b44c0d22",
@@ -6500,7 +6609,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-6b21c2a5dfe71d7c",
@@ -6567,7 +6677,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-0d8334054b86f62c",
@@ -6596,7 +6708,9 @@
         "informative"
       ],
       "archived": false,
-      "paper": null
+      "paper": null,
+      "outcomeHint": "maintained",
+      "outcomePhrase": "rejection reversed"
     },
     {
       "id": "us-ptab-27de5a8756ebfb1f",
@@ -6627,9 +6741,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-683e89c06e170fc8",
@@ -6703,7 +6818,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -6739,7 +6853,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -6777,7 +6890,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -6815,9 +6927,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-b41419d22ab3ec9f",
@@ -6859,7 +6972,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-d7daed72ae92640e",
@@ -6897,7 +7012,9 @@
       "archived": false,
       "paper": null,
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomeHint": "partial-invalid",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-8f1a1d361a161e90",
@@ -6935,7 +7052,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -7066,7 +7182,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-5142aec33d5afa21",
@@ -7163,7 +7280,8 @@
       "paper": 99,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-a87c5eed2d257d4e",
@@ -7233,7 +7351,8 @@
       "paper": 52,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-2117a94a85ecb700",
@@ -7302,7 +7421,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -7347,7 +7465,8 @@
       "paper": 50,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-ff454b01aa48c86b",
@@ -7382,9 +7501,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "affirmed in part and reversed in part"
     },
     {
       "id": "us-ptab-c93d74d8c0607dff",
@@ -7458,7 +7578,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -7494,7 +7613,6 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -7605,7 +7723,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-3deb965752877ea5",
@@ -7640,8 +7759,7 @@
         "informative"
       ],
       "archived": false,
-      "paper": 41,
-      "outcomeHint": "all-invalid"
+      "paper": 41
     },
     {
       "id": "us-ptab-f4d5d5f1df7503d0",
@@ -7720,9 +7838,10 @@
       ],
       "archived": false,
       "paper": 92,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-cecc233a10fac025",
@@ -7763,9 +7882,10 @@
       ],
       "archived": false,
       "paper": 89,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-dda6b359c59f7d9c",
@@ -7804,7 +7924,8 @@
       ],
       "archived": false,
       "paper": 66,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-0ec3c8c620c45f0d",
@@ -7871,7 +7992,8 @@
       ],
       "archived": false,
       "paper": 39,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-820edda4ab772456",
@@ -7903,7 +8025,8 @@
       ],
       "archived": false,
       "paper": 21,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "partial-invalid",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-0de03623e6473b72",
@@ -7937,7 +8060,8 @@
       ],
       "archived": false,
       "paper": 88,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-2d5cfb9cfea83acf",
@@ -8076,7 +8200,8 @@
       "paper": 73,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-80607b79c1fd8899",
@@ -8178,7 +8303,8 @@
       ],
       "archived": false,
       "paper": 45,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-02324a084f9af39d",
@@ -8210,7 +8336,8 @@
       ],
       "archived": false,
       "paper": 26,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-edee8540de414ae5",
@@ -8381,7 +8508,8 @@
       "paper": 68,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-a1d9700390e8cdaa",
@@ -8416,7 +8544,8 @@
       ],
       "archived": false,
       "paper": 81,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-d0535dd639b2b816",
@@ -8592,7 +8721,8 @@
       "paper": 60,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-016c47f4dbc88ad7",
@@ -8632,7 +8762,6 @@
       ],
       "archived": false,
       "paper": 292,
-      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -8670,7 +8799,8 @@
       ],
       "archived": false,
       "paper": 92,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-bce1f44e7b305355",
@@ -8765,8 +8895,7 @@
         "informative"
       ],
       "archived": false,
-      "paper": 54,
-      "outcomeHint": "all-invalid"
+      "paper": 54
     },
     {
       "id": "us-ptab-8a839d217852baa1",
@@ -8908,7 +9037,8 @@
       ],
       "archived": false,
       "paper": 135,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-724629a21d8dbd71",
@@ -8975,7 +9105,8 @@
       ],
       "archived": false,
       "paper": 14,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-94381877ba844504",
@@ -9150,8 +9281,7 @@
         "informative"
       ],
       "archived": false,
-      "paper": 58,
-      "outcomeHint": "all-invalid"
+      "paper": 58
     },
     {
       "id": "us-ptab-0362023faf9666f4",
@@ -9188,7 +9318,8 @@
       ],
       "archived": false,
       "paper": 171,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-043f90a5b437bee0",
@@ -9328,7 +9459,8 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-a6c4c0c447a021e6",
@@ -9406,9 +9538,10 @@
       ],
       "archived": false,
       "paper": 240,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-82f453933507db0a",
@@ -9449,7 +9582,6 @@
       ],
       "archived": false,
       "paper": 241,
-      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -9522,9 +9654,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "partial-invalid",
+      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-1edc96fa051f3149",
@@ -9688,8 +9821,7 @@
         "precedential"
       ],
       "archived": false,
-      "paper": 45,
-      "outcomeHint": "partial-invalid"
+      "paper": 45
     },
     {
       "id": "us-ptab-563f705792854314",
@@ -9760,8 +9892,7 @@
         "precedential"
       ],
       "archived": false,
-      "paper": 29,
-      "outcomeHint": "all-invalid"
+      "paper": 29
     },
     {
       "id": "us-ptab-5c5d03495ba17d2d",
@@ -9800,7 +9931,8 @@
       ],
       "archived": false,
       "paper": 56,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-041ae73a0c988026",
@@ -9910,8 +10042,7 @@
         "precedential"
       ],
       "archived": false,
-      "paper": 29,
-      "outcomeHint": "partial-invalid"
+      "paper": 29
     },
     {
       "id": "us-ptab-a3c2afdd35232af5",
@@ -9954,7 +10085,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-52b673cc13b0617c",
@@ -9995,7 +10127,8 @@
       ],
       "archived": false,
       "paper": 45,
-      "outcomeHint": "partial-invalid"
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-4c2b55c704dd28aa",
@@ -10292,7 +10425,8 @@
       "paper": 12,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-5d92df8169c720ca",
@@ -10461,7 +10595,8 @@
       "paper": 409,
       "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-91fd45de344236b8",
@@ -10502,7 +10637,6 @@
       ],
       "archived": false,
       "paper": 22,
-      "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
       "documentTypeHint": "ex-parte-appeal-decision"
     },
@@ -10541,9 +10675,10 @@
       ],
       "archived": false,
       "paper": null,
-      "outcomeHint": "all-invalid",
+      "outcomeHint": "partial-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "some challenged claims unpatentable"
     },
     {
       "id": "us-ptab-eab7c23ed8e10c1b",
@@ -10586,7 +10721,8 @@
       "paper": null,
       "outcomeHint": "all-invalid",
       "procedureIdHint": "ex-parte-appeal",
-      "documentTypeHint": "ex-parte-appeal-decision"
+      "documentTypeHint": "ex-parte-appeal-decision",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-b42b15bbfeb298b0",
@@ -10619,7 +10755,8 @@
       "paper": 13,
       "outcomeHint": "maintained",
       "procedureIdHint": "director-review",
-      "documentTypeHint": "director-review-decision"
+      "documentTypeHint": "director-review-decision",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-ac8dcae392ec03a4",
@@ -10635,11 +10772,21 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 314",
+        "35 U.S.C. § 314(a).",
+        "35 U.S.C. 282(b).",
+        "35 U.S.C. § 312(a)(2)",
+        "35 U.S.C. § 315.",
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 314(c)",
+        "37 C.F.R. § 42.4",
+        "37 C.F.R. § 42.100",
+        "37 C.F.R. § 42.11",
+        "37 C.F.R. § 42.1"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "SharkNinja Operating LLC v. iRobot Corp.. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION Granting Institution of Inter Partes Review 35 U.S.C. § 314 ----- 第 2 页 / page 2 ----- IPR2020-00734 Patent 9,921,586 B2 I. INTRODUCTION SharkNinja Operating LLC, SharkNinja Management LLC, and SharkNinja Sales Company (“Petitioner”) filed a Petition (Paper 1, “Pet.”) re",
+      "headnoteOrig": "DECISION Granting Institution of Inter Partes Review 35 U.S.C. § 314 ----- 第 2 页 / page 2 ----- IPR2020-00734 Patent 9,921,586 B2 I. INTRODUCTION SharkNinja Operating LLC, SharkNinja Management LLC, and SharkNinja Sales Company (“Petitioner”) filed a Petition (Paper 1, “Pet.”) requesting institution of inter partes review of claims 1–19 of U.S. Patent No. 9,921,586 B2 (Ex. 1001, “the ’586 patent”). iRobot Corporation (“Patent Owner”) filed a Preliminary Response. Paper 6. After our email authorization, Petitioner filed a Preliminary Reply (Paper 7) and Patent Owner filed a Preliminary Sur-Reply (Paper 9). Pursuant to 35 U.S.C. § 314 and 37 C.F.R. § 42.4(a), we have authority to determine whe",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR202000734Paper11SharkNinja.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10664,11 +10811,15 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 316(d)(1)",
+        "35 U.S.C. § 318",
+        "35 U.S.C. § 318(a).",
+        "35 U.S.C. § 315(e)",
+        "37 C.F.R. § 42.71"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Hunting Titan, Inc. v. DynaEnergetics Europe GmbH. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：Final Written Decision finding the original claims are anticipated by Schacherer. Paper 42 (“Decision”). The Final Written Decision further denied Patent Owner’s Motion to Amend because the proposed substitute claims also were anticipated by Schacherer. Id. Specifically, the Fina",
+      "headnoteOrig": "Final Written Decision finding the original claims are anticipated by Schacherer. Paper 42 (“Decision”). The Final Written Decision further denied Patent Owner’s Motion to Amend because the proposed substitute claims also were anticipated by Schacherer. Id. Specifically, the Final Written Decision determined that “Hunting Titan has carried its burden in demonstrating that th[e] proposed amendment does not overcome the anticipatory nature of Schacherer,” and noted that it “addresses only Hunting Titan’s anticipation challenge based on Schacherer, while rendering no findings or conclusions as to Hunting Titan’s numerous obviousness challenges.”2 Id. at 28, 30. Patent Owner requested rehearing ",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/Hunting%20Titan%20-%20Decision%20on%20POP%20Review%20%28final%29%287-6-2020%29.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10677,7 +10828,9 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 67
+      "paper": 67,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-78fba467d9544579",
@@ -10693,11 +10846,21 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 315(c)",
+        "35 U.S.C. § 315(b)",
+        "35 U.S.C. § 315(c).",
+        "35 U.S.C. § 311(a)",
+        "35 U.S.C. § 315(d)",
+        "35 U.S.C. § 315(d).",
+        "35 U.S.C. § 311(b).",
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 315(b).",
+        "37 C.F.R. § 42.71",
+        "37 C.F.R. § 42.122"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Proppant Express Investments, LLC v. Oren Techs., LLC. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：final written decision within the one-year statutory timeframe. 20 page 20 ----- 第 21 页 / page 21 ----- IPR2018-00914 Patent 9,511,929 B2 for Joinder is denied in this case, the exception to § 315(b) does not apply. Therefore, the Petition is denied as untimely under § 315(b). II",
+      "headnoteOrig": "final written decision within the one-year statutory timeframe. 20 page 20 ----- 第 21 页 / page 21 ----- IPR2018-00914 Patent 9,511,929 B2 for Joinder is denied in this case, the exception to § 315(b) does not apply. Therefore, the Petition is denied as untimely under § 315(b). III. CONCLUSION Section 315(c) provides discretion to grant same party and issue joinder, but the Board will exercise its discretion only in limited circumstances where fairness requires it and to avoid undue prejudice to a party. In this case, we decline to exercise our discretion under § 315(c) because Petitioner’s own conduct created the need for it to request joinder. Therefore, the Motion for Joinder is denied. Th",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2018-00914%20POP%20Decision%20-%20Paper%2038.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10706,7 +10869,9 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 38
+      "paper": 38,
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-cda39f0a6d025332",
@@ -10722,11 +10887,18 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 322(a)(2)",
+        "35 U.S.C. § 321(c).",
+        "37 C.F.R. §§ 42.5",
+        "37 C.F.R. § 42.206",
+        "37 C.F.R. § 11.18",
+        "37 C.F.R. § 42.11",
+        "37 C.F.R. § 42.1",
+        "37 C.F.R. § 42.5"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Adello Biologics LLC v. Amgen Inc.. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：decision is made––add Amneal LLC as an RPI serves exactly this “core function.” Patent Owner emphasizes that “Amneal LLC’s role and connections to the ’287 [patent], the accused biosimilar product and infringement litigation leading to this PGR, and the other named Petitioners an",
+      "headnoteOrig": "decision is made––add Amneal LLC as an RPI serves exactly this “core function.” Patent Owner emphasizes that “Amneal LLC’s role and connections to the ’287 [patent], the accused biosimilar product and infringement litigation leading to this PGR, and the other named Petitioners and RPIs, was being actively discussed with named Petitioner Adello precisely when this PGR Petition was being finalized.” Opp. 4. Even so, we decline to infer, as Patent Owner would have us do, that the omission of Amneal LLC suggests “gamesmanship or bad faith.” See id. at 5–6. After all, by filing the Motion, Petitioners and their counsel certify “[a]ll statements made therein of [Petitioners’] own knowledge are tru",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/adello-biologics-llc-v-amgen-inc-PGR2019-00001.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10751,11 +10923,21 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 315(b).",
+        "35 U.S.C. § 315(e).",
+        "35 U.S.C. § 315(e)",
+        "35 U.S.C. § 312",
+        "35 U.S.C. § 312(a)(2).",
+        "35 U.S.C. § 312(a)",
+        "35 U.S.C. § 315(b)",
+        "35 U.S.C. § 312(a)(2)",
+        "37 C.F.R. §§ 42.5",
+        "37 C.F.R. §§ 42.106",
+        "37 C.F.R. § 42.73"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Proppant Express Investments, LLC, v. Oren Techs., LLC. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：Decision on Institution in this case. See Paper 19 (“Institution Decision” or “Inst. Dec.”’). In the Institution Decision, we declined to deny institution of the Petition based on Patent Owner’s argument that the Petition failed to name all of the real parties in interest. Inst. ",
+      "headnoteOrig": "Decision on Institution in this case. See Paper 19 (“Institution Decision” or “Inst. Dec.”’). In the Institution Decision, we declined to deny institution of the Petition based on Patent Owner’s argument that the Petition failed to name all of the real parties in interest. Inst. Dec. 15—20. In particular, we determined that, on the record before us at institution, the evidence failed to show that Liberty Oilfield Services, LLC (“Liberty”) had controlled or was capable of controlling this proceeding, and therefore, on that record, was not shown to be an unnamed real party in interest. See id. at 20. Patent Owner filed a Patent Owner Response on June 22, 2018. Paper 31 (“Patent Owner Response”",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/proppant-express-investments-llc-v-oren-technologies-llc-IPR2017-01917.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10780,11 +10962,22 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 316(d)",
+        "35 U.S.C. § 316(a)(9).",
+        "35 U.S.C. § 316(d)(1)",
+        "35 U.S.C. § 316(d)(1)(B).",
+        "35 U.S.C. § 316(d)(1)(B)",
+        "35 U.S.C. § 101",
+        "35 U.S.C. § 102",
+        "35 U.S.C. § 316(d)(3)",
+        "35 U.S.C. § 112",
+        "37 C.F.R. § 42.5",
+        "37 C.F.R. § 42.121",
+        "37 C.F.R. § 42.1"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Western Digital Corp. v. SPEX Techs., Inc.. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：decision in Aqua Products, Inc. v. Matal, 872 F.3d 1290 (Fed. Cir. 2017) (“Aqua Products”), addressing the burden of persuasion that the Board applies when considering the patentability of substitute claims presented in a motion to amend. In November 2017, the Board issued a memo",
+      "headnoteOrig": "decision in Aqua Products, Inc. v. Matal, 872 F.3d 1290 (Fed. Cir. 2017) (“Aqua Products”), addressing the burden of persuasion that the Board applies when considering the patentability of substitute claims presented in a motion to amend. In November 2017, the Board issued a memorandum providing further guidance on motions to amend in view of that decision. See Memorandum “Guidance on Motions to Amend in view of Aqua Products” (Nov. 21, 2017) (https://www.uspto.gov/sites/default/ files/documents/guidance_on_motions_to_amend_11_2017.pdf) (“Board’s Memorandum”). Subsequent to the issuance of Aqua Products and the Board’s Memorandum, the Federal Circuit issued a decision in Bosch Automotive Ser",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/IPR2018-00082%20Order%20-%20Information%20and%20Guidance%20on%20Motions%20to%20Amend.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10793,7 +10986,9 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 13
+      "paper": 13,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-d4d97b2d600b74f5",
@@ -10809,11 +11004,13 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "37 C.F.R. § 42.5",
+        "37 C.F.R. § 42.121",
+        "37 C.F.R. § 42.11"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "MasterImage 3D, Inc. v. RealD Inc.. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：Order Conduct of Proceedings 37 C.F.R. § 42.5 ----- 第 2 页 / page 2 ----- IPR2015-00040 Patent 8,220,934 B2 INTRODUCTION On July 14, 2015, a conference call was held to discuss Patent Owner’s intent to file a Motion to Amend, pursuant to 37 C.F.R. § 42.121(a). Judges Lee, Arpin, a",
+      "headnoteOrig": "Order Conduct of Proceedings 37 C.F.R. § 42.5 ----- 第 2 页 / page 2 ----- IPR2015-00040 Patent 8,220,934 B2 INTRODUCTION On July 14, 2015, a conference call was held to discuss Patent Owner’s intent to file a Motion to Amend, pursuant to 37 C.F.R. § 42.121(a). Judges Lee, Arpin, and Gerstenblith, and respective counsel for the parties participated in the conference call. Patent Owner requested the conference call a mere two business days prior to the due date of its Motion to Amend. We suggest that, in the future, such a conference call be requested at least ten business days ahead of the due date of the motion. DISCUSSION With regard to its Motion to Amend, Patent Owner still should follow a",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/MasterImage%203D%20v%20RealD%20IPR2015-00040_Paper%2042.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10838,11 +11035,14 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 325(d)",
+        "35 U.S.C. § 325(d).",
+        "35 U.S.C. § 314(a)",
+        "37 C.F.R. § 42.71"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Conopco, Inc. v. Procter & Gamble Co.. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION Denying Petitioner’s Request for Rehearing and Panel Expansion 37 C.F.R. § 42.71 ----- 第 2 页 / page 2 ----- IPR2014-00506 Patent 6,974,569 B2 Petitioner, Conopco dba Unilever (“Unilever”), requests a rehearing of the Decision on Institution (Paper 17, “Dec.”) by an expan",
+      "headnoteOrig": "DECISION Denying Petitioner’s Request for Rehearing and Panel Expansion 37 C.F.R. § 42.71 ----- 第 2 页 / page 2 ----- IPR2014-00506 Patent 6,974,569 B2 Petitioner, Conopco dba Unilever (“Unilever”), requests a rehearing of the Decision on Institution (Paper 17, “Dec.”) by an expanded panel that includes the Chief Administrative Patent Judge (“Chief Judge”).1 Paper 19, “Rehearing Req.” Specifically, Unilever seeks rehearing of our decision declining to institute an inter partes review of claims 13–14, 16, 20–22, 24–25, 27, 31, and 33 of U.S. Patent No. 6,974,569 B2 (Ex. 1001, “the ’569 patent”). Paper 17. At the parties’ request, we authorized additional briefing, limited to whether (1) the re",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ipr2014_00506_conopco_inc_v_procter_and_gamble_co_12_10_2014_p25.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10867,11 +11067,15 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 314.",
+        "35 U.S.C. § 325(d).",
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 325(d)",
+        "37 C.F.R. § 42.108"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Conopco, Inc. v. Procter & Gamble Co.. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION Denying Institution of Inter Partes Review 37 C.F.R. § 42.108 ----- 第 2 页 / page 2 ----- Case IPR2014-00506 Patent 6,974,569 B2 I. INTRODUCTION Unilever filed a Petition for an inter partes review of claims 13, 14, 16, 20- 22, 24, 25, 27, 31, and 33 of U.S. Patent No. 6,",
+      "headnoteOrig": "DECISION Denying Institution of Inter Partes Review 37 C.F.R. § 42.108 ----- 第 2 页 / page 2 ----- Case IPR2014-00506 Patent 6,974,569 B2 I. INTRODUCTION Unilever filed a Petition for an inter partes review of claims 13, 14, 16, 20- 22, 24, 25, 27, 31, and 33 of U.S. Patent No. 6,974,569 B2 (Ex. 1001, “the ’569 patent”). Paper 2 (“the Petition” or “Pet.”). The Procter & Gamble Company (“P&G”), the owner of the ’569 patent, timely filed a Preliminary Response. Paper 8 (“Prelim. Resp.”). We have jurisdiction under 35 U.S.C. § 314. Based on the specific facts presented, we exercise our discretion, and deny review under 35 U.S.C. § 325(d). A. Related Matter: Case IPR2013-00505 (“the 505 proceedin",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/ipr2014_00506_conopco_inc_v_procter_and_gamble_co_07_07_2014_p17.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10880,7 +11084,9 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 17
+      "paper": 17,
+      "outcomeHint": "maintained",
+      "outcomePhrase": "institution or petition denied"
     },
     {
       "id": "us-ptab-6a5db8bed3551d66",
@@ -10925,11 +11131,22 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 314.",
+        "35 U.S.C. § 314(a)",
+        "35 U.S.C. § 314",
+        "35 U.S.C. § 102(e)",
+        "35 U.S.C. § 315(b)",
+        "35 U.S.C. § 315(b).",
+        "35 U.S.C. § 103(a)",
+        "35 U.S.C. § 314(c)",
+        "37 C.F.R. § 42.108",
+        "37 C.F.R. § 42.100",
+        "37 C.F.R. § 1.131",
+        "37 C.F.R. § 42.4"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Oracle Corp. v. Click-to-Call Techs, LP.. Designation: former-precedential.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：Decision on Institution in Oracle Corp. v. Click-to-Call Techs. LP, IPR2013-00312, Paper 26 (PTAB Oct. 30, 2013) Precedential only as to Section III.A. ----- 第 2 页 / page 2 ----- Trials@uspto.gov Paper 26 571-272-7822 Entered: October 30, 2013 UNITED STATES PATENT AND TRADEMARK O",
+      "headnoteOrig": "Decision on Institution in Oracle Corp. v. Click-to-Call Techs. LP, IPR2013-00312, Paper 26 (PTAB Oct. 30, 2013) Precedential only as to Section III.A. ----- 第 2 页 / page 2 ----- Trials@uspto.gov Paper 26 571-272-7822 Entered: October 30, 2013 UNITED STATES PATENT AND TRADEMARK OFFICE ____________ BEFORE THE PATENT TRIAL AND APPEAL BOARD ____________ ORACLE CORPORATION, ORACLE OTC SUBSIDIARY LLC, INGENIO LLC, and YELLOWPAGES.COM LLC Petitioners v. CLICK-TO-CALL TECHNOLOGIES LP Patent Owner ____________ Case IPR2013-00312 US Patent No. 5,818,836 ____________ Before MICHAEL R. ZECHER, THOMAS L. GIANNETTI, and TRENTON A. WARD, Administrative Patent Judges. ZECHER, Administrative Patent Judge. D",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/documents/Oracle%20Corp%20v.%20Click-to-Call%20Techs%20LP%20IPR2013-00312_Paper%2026.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10938,7 +11155,9 @@
         "former-precedential"
       ],
       "archived": true,
-      "paper": 26
+      "paper": 26,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-5da0337b86f6c771",
@@ -10954,11 +11173,20 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. § 316(d)",
+        "35 U.S.C. § 316(a)(9).",
+        "35 U.S.C. § 316(a)(11)",
+        "35 U.S.C. § 316(d)(1)(B)",
+        "35 U.S.C. § 316(d)(3)",
+        "37 C.F.R. § 42.121",
+        "37 C.F.R. § 42.100",
+        "37 C.F.R. § 42.1",
+        "37 C.F.R. § 42.20",
+        "37 C.F.R. §§ 42.121"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Idle Free Sys., Inc. v. Bergstrom, Inc.. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION Motion to Amend Claims 37 C.F.R. § 42.121 ----- 第 2 页 / page 2 ----- IPR2012-00027 Patent 7,591,303 INTRODUCTON Counsel for Petitioner (“Idle Free Systems”) initiated a conference call on May 20, 2013, with Judges Lee, Giannetti, and Fitzpatrick. Counsel for Patent Owner",
+      "headnoteOrig": "DECISION Motion to Amend Claims 37 C.F.R. § 42.121 ----- 第 2 页 / page 2 ----- IPR2012-00027 Patent 7,591,303 INTRODUCTON Counsel for Petitioner (“Idle Free Systems”) initiated a conference call on May 20, 2013, with Judges Lee, Giannetti, and Fitzpatrick. Counsel for Patent Owner (“Bergstrom”) were present on the call. Idle Free Systems requested the call to discuss what it believes to be an unreasonable number of proposed substitute claims in Bergstrom Motion to Amend Claims (“Motion to Amend”) (Paper 22). Idle Free Systems also inquired whether its reply needs to address challenged claims 1-4, 8, 10, and 17-19. According to Idle Free Systems, Bergstrom did not address the unpatentability o",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/ipr2012-00027_idle_free_system_v_bergstrom_paper_26.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -10967,7 +11195,9 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": 26
+      "paper": 26,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "claims unpatentable"
     },
     {
       "id": "us-ptab-1dc0644786613998",
@@ -11128,11 +11358,17 @@
         "ex-parte-appeal"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. §§ 6(b)",
+        "35 U.S.C. §§ 302",
+        "35 U.S.C. § 102(b)",
+        "37 C.F.R. § 1.510",
+        "37 C.F.R. § 41.37",
+        "37 C.F.R. § 1.550",
+        "37 C.F.R. § 41.50"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Ex parte Bayer Cropscience, LP. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION ON APPEAL ----- 第 3 页 / page 3 ----- Appeal 2011-005039 Reexamination Control 90/008,317 Patent 5,700,460 This is a decision on the appeal by the Patent Owner of U.S. Patent No. 5,700,460 from the Patent Examiner’s rejections in an ex parte reexamination proceeding. The ",
+      "headnoteOrig": "DECISION ON APPEAL ----- 第 3 页 / page 3 ----- Appeal 2011-005039 Reexamination Control 90/008,317 Patent 5,700,460 This is a decision on the appeal by the Patent Owner of U.S. Patent No. 5,700,460 from the Patent Examiner’s rejections in an ex parte reexamination proceeding. The Board’s jurisdiction in this appeal is based on 35 U.S.C. §§ 6(b), 134, and 306. We affirm the Examiner. STATEMENT OF THE CASE U.S. Patent No. 5,700,460 (hereinafter “the ‘460 patent”) issued December 23, 1997. A Request for ex Parte reexamination of the claims of the ‘460 patent was filed by Third-Party Requester (“Requester”) pursuant to 35 U.S.C. §§ 302-307 and 37 C.F.R. § 1.510. In a final office action dated Jun",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd2011-005039_ex_parte_bayer_cropscience.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -11141,7 +11377,9 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-c648cf14902d300f",
@@ -11186,11 +11424,19 @@
         "ex-parte-appeal"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "35 U.S.C. §§ 134(b)",
+        "35 U.S.C. § 102(a)",
+        "35 U.S.C. § 103(a)",
+        "35 U.S.C. § 102(b)",
+        "37 C.F.R. § 1.304",
+        "37 C.F.R. § 41.52",
+        "37 C.F.R. § 41.37",
+        "37 C.F.R. § 1.550",
+        "37 C.F.R. § 41.50"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Ex parte Antor Media Corp.. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：DECISION ON APPEAL1 Antor Media Corporation2 appeals under 35 U.S.C. §§ 134(b) and 306 from a final rejection of claims 1-29. We have jurisdiction under 35 U.S.C. §§ 134(b) and 306. STATEMENT OF THE CASE 1 The two-month time period for filing an appeal or commencing a civil actio",
+      "headnoteOrig": "DECISION ON APPEAL1 Antor Media Corporation2 appeals under 35 U.S.C. §§ 134(b) and 306 from a final rejection of claims 1-29. We have jurisdiction under 35 U.S.C. §§ 134(b) and 306. STATEMENT OF THE CASE 1 The two-month time period for filing an appeal or commencing a civil action, as recited in 37 C.F.R. § 1.304, or for filing a request for rehearing, as recited in 37 C.F.R. § 41.52, begins to run from the “MAIL DATE” shown on the PTOL-90A cover letter attached to this decision. 2 Antor Media Corporation is the real party in interest. ----- 第 7 页 / page 7 ----- Appeal 2010-007531 Reexamination Control 90/007,839; 90/007,936; 90/007,942; 90/007,957; and 90/009,261 United States Patent 5,734,",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd2010007531_1.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -11199,7 +11445,9 @@
         "former-informative"
       ],
       "archived": true,
-      "paper": null
+      "paper": null,
+      "outcomeHint": "all-invalid",
+      "outcomePhrase": "reexamination rejection affirmed"
     },
     {
       "id": "us-ptab-f8f699b2a7b0db30",
@@ -11882,11 +12130,12 @@
         "discretionary-institution"
       ],
       "legalBasis": [
-        "See official PTAB decision"
+        "37 CFR § 1.672",
+        "37 CFR § 1.671"
       ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "Bronshtein v. Roser. Designation: former-informative.",
-      "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
+      "summaryZh": "机器摘要，以官方原文为准。以下内容摘自已下载的官方决定文本：decision being entered today is not binding precedent of the Board. Paper 29 Filed by: Fred E. McKelvey Senior Administrative Patent Judge Box Interference Filed Washington, D.C. 20231 15 October 2001 Tel: 703-308-9797 Fax: 703-305-0942 UNITED STATES PATENT AND TRADEMARK OFFICE _",
+      "headnoteOrig": "decision being entered today is not binding precedent of the Board. Paper 29 Filed by: Fred E. McKelvey Senior Administrative Patent Judge Box Interference Filed Washington, D.C. 20231 15 October 2001 Tel: 703-308-9797 Fax: 703-305-0942 UNITED STATES PATENT AND TRADEMARK OFFICE _______________ BEFORE THE BOARD OF PATENT APPEALS AND INTERFERENCES _______________ VICTOR BRONSHTEIN, Junior Party, (Patent 5,766,520), v. BRUCE ROSER and ENDA MARTIN GRIBBON, Senior Party (Application 08/923,783). _______________ Patent Interference 104,727 (McK) _______________ ORDER AUTHORIZING CROSS-EXAMINATION IN ENGLAND A. Introduction Following a conference call on 12 October 2001, Roser has filed an unoppose",
+      "officialUrl": "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/104727-029.pdf",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],
       "sourceCatalog": "Content/PTAB Links/decisions.json",
@@ -11993,15 +12242,13 @@
       "titleZh": "XX v. YY",
       "titleOrig": "XX v. YY",
       "decisionDate": "1999-04-01",
-      "status": "former-informative · archived",
+      "status": "待核验",
       "topics": [
         "discretionary-institution"
       ],
-      "legalBasis": [
-        "See official PTAB decision"
-      ],
-      "summaryZh": "本条由仓库既有 PTAB 目录导入，保留案名、案号、Paper 号、决定日和指定状态。中文说明只作检索辅助，裁决内容以 USPTO 官方文本为准。",
-      "headnoteOrig": "XX v. YY. Designation: former-informative.",
+      "legalBasis": [],
+      "summaryZh": "本条由 PTAB 先例与指导性决定目录导入。官方目录未提供可核对的决定书 PDF，摘要待核验。",
+      "headnoteOrig": "XX v. YY",
       "officialUrl": "https://www.uspto.gov/patents/ptab/precedential-informative-decisions",
       "verifiedOn": "2026-12-29",
       "relatedIds": [],

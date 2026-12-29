@@ -725,8 +725,10 @@ def catalog_case(record, jurisdiction, authority, procedure):
             "officialUrl": record["officialUrl"],
             "verifiedOn": record.get("verifiedOn") or "2026-12-29",
             "relatedIds": [],
+            "outcomeHint": record.get("outcomeHint") or "",
         }
     )
+    classified.pop("outcomeHint", None)
     return classified
 
 

@@ -284,10 +284,6 @@ def load_fulltext_index():
         documents.append(
             {
                 "id": item["id"],
-                "title": item.get("title") or item["id"],
-                "kind": item.get("kind"),
-                "method": item.get("method"),
-                "pages": item.get("pages"),
                 "href": f"docs/{item['id']}.html",
             }
         )

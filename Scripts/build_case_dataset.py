@@ -929,7 +929,7 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
             procedure,
             "待核验",
             "",
-            [],
+            item.get("legalBasis") or [],
             item.get("topics") or [],
             related,
         )
@@ -952,7 +952,7 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
             procedure,
             "待核验",
             "",
-            [],
+            item.get("legalBasis") or [],
             [],
             related,
         )

@@ -63,9 +63,9 @@ def html_text(html):
 def write_html_fulltext(doc_id, title, source, body):
     text = f"# {title}\n\n- id: `{doc_id}`\n- source: {source}\n- pages: 1\n- method: html\n\n{body.strip()}\n"
     FULLTEXT.mkdir(parents=True, exist_ok=True)
-    path = FULLTEXT / f"{doc_id}.md"
-    path.write_text(text, encoding="utf-8")
-    data = path.read_bytes()
+    from fulltext_format import write_packed
+
+    written, size, _normalized = write_packed(FULLTEXT, doc_id, text)
     return {
         "id": doc_id,
         "title": title,
@@ -74,15 +74,20 @@ def write_html_fulltext(doc_id, title, source, body):
         "pages": 1,
         "method": "html",
         "ocrPages": [],
-        "parts": [{"file": path.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}],
-        "size": len(data),
+        "parts": written,
+        "size": size,
     }
 
 
 def read_fulltext(doc):
     chunks = []
     for part in doc.get("parts") or []:
-        chunks.append((FULLTEXT / part["file"]).read_text(encoding="utf-8"))
+        raw = (FULLTEXT / part["file"]).read_text(encoding="utf-8")
+        if part["file"].endswith(".js"):
+            from fulltext_format import unpack_js
+            chunks.append(unpack_js(raw))
+        else:
+            chunks.append(raw)
     return "\n".join(chunks)
 
 

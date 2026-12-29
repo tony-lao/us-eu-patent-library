@@ -215,7 +215,7 @@ def extract_pdf(pdf_path):
     methods = set()
     for page in range(1, pages + 1):
         result = subprocess.run(
-            ["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
+            ["pdftotext", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
             capture_output=True,
         )
         text = result.stdout.decode("utf-8", "ignore")
@@ -245,40 +245,11 @@ def extract_pdf(pdf_path):
 
 
 def write_fulltext(doc_id, title, source, body, pages, method):
+    from fulltext_format import write_packed
+
     header = f"# {title}\n\n- id: `{doc_id}`\n- source: {source}\n- pages: {pages}\n- method: {method}\n\n"
     text = header + body
-    FULLTEXT.mkdir(parents=True, exist_ok=True)
-    encoded = text.encode("utf-8")
-    parts = []
-    if len(encoded) <= MAX_PART:
-        path = FULLTEXT / f"{doc_id}.md"
-        path.write_text(text, encoding="utf-8")
-        parts.append(path)
-    else:
-        chunks = re.split(r"(?=\n\n----- 第 \d+ 页)", text)
-        current = []
-        size = 0
-        index = 1
-        for chunk in chunks:
-            chunk_size = len(chunk.encode("utf-8"))
-            if current and size + chunk_size > MAX_PART:
-                path = FULLTEXT / f"{doc_id}.part{index:02d}.md"
-                path.write_text("".join(current).lstrip() + "\n", encoding="utf-8")
-                parts.append(path)
-                index += 1
-                current = [chunk]
-                size = chunk_size
-            else:
-                current.append(chunk)
-                size += chunk_size
-        if current:
-            path = FULLTEXT / f"{doc_id}.part{index:02d}.md"
-            path.write_text("".join(current).lstrip() + "\n", encoding="utf-8")
-            parts.append(path)
-    written = []
-    for path in parts:
-        data = path.read_bytes()
-        written.append({"file": path.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    written, size, _normalized = write_packed(FULLTEXT, doc_id, text)
     return {
         "id": doc_id,
         "title": title,
@@ -288,7 +259,7 @@ def write_fulltext(doc_id, title, source, body, pages, method):
         "method": method,
         "ocrPages": [],
         "parts": written,
-        "size": sum(item["size"] for item in written),
+        "size": size,
     }
 
 

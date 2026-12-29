@@ -100,7 +100,7 @@ cp "Data/schema/taxonomy.json" "$resources/InvalidationData/taxonomy.json"
 mkdir -p "$resources/Fulltext"
 if [[ -f Data/fulltext/manifest.json ]]; then
     cp Data/fulltext/manifest.json "$resources/Fulltext/manifest.json"
-    cp Data/fulltext/*.md "$resources/Fulltext/"
+    cp Data/fulltext/*.js "$resources/Fulltext/"
 fi
 python3 -B - "$resources" <<'PY'
 import hashlib

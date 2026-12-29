@@ -173,6 +173,26 @@ def load_documents():
                     "githubUrl": None,
                 }
             )
+    points_path = DATA / "catalogs" / "cn_decision_points.json"
+    if points_path.is_file():
+        points = load_json(points_path)
+        known = {item["id"] for item in documents}
+        for source in points.get("sources") or []:
+            doc_id = f"cn-decision-points-{source['year']}"
+            if doc_id in known:
+                continue
+            official = source.get("officialUrl") or ""
+            documents.append(
+                {
+                    "id": doc_id,
+                    "title": f"{source['year']}年度专利复审无效典型案件决定要点汇编",
+                    "issuer": "CNIPA",
+                    "edition": source.get("source") or source.get("publishedOn") or "",
+                    "officialUrls": [official] if official.startswith("http") else [],
+                    "pageCount": None,
+                    "githubUrl": None,
+                }
+            )
     return documents
 
 
@@ -789,6 +809,7 @@ def render_html(payload):
 
   function regulationRegion(doc) {{
     const issuer = (doc.issuer || "").toUpperCase();
+    if (issuer.indexOf("CNIPA") !== -1 || issuer.indexOf("国家知识产权局") !== -1) return "CN";
     if (issuer.indexOf("USPTO") !== -1 || issuer.indexOf("U.S.") !== -1 || issuer.indexOf("UNITED STATES") !== -1 || issuer.indexOf("COURT") !== -1) return "US";
     if (issuer.indexOf("EPO") !== -1) return doc.id === "unitary" || doc.id === "upr" ? "UPC" : "EU";
     if (issuer.indexOf("WIPO") !== -1) return "INT";
@@ -858,16 +879,21 @@ def html_escape(value):
 
 
 def render_doc_page(document):
-    parts = []
+    scripts = []
     for part in document.get("parts") or []:
         path = DATA / "fulltext" / part["file"]
         if not path.is_file():
             raise ReaderError(f"缺少全文文件：{path.relative_to(ROOT)}")
-        parts.append(path.read_text(encoding="utf-8"))
-    body = "\n\n".join(parts)
+        scripts.append(f'<script src="../../Data/fulltext/{html_escape(part["file"])}"></script>')
     note = ""
     if document.get("method") in {"ocr", "mixed"}:
         note = "<p>本文含 OCR 识别文本，OCR识别，以原文为准。</p>"
+    source = document.get("source") or ""
+    source_html = (
+        f'<a href="{html_escape(source)}">{html_escape(source)}</a>'
+        if source.startswith("http://") or source.startswith("https://")
+        else html_escape(source)
+    )
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -887,11 +913,15 @@ def render_doc_page(document):
 <main>
 <p><a href="../index.html">返回目录</a></p>
 <h1>{html_escape(document.get("title") or document["id"])}</h1>
-<p>来源：<a href="{html_escape(document.get("source") or "")}">{html_escape(document.get("source") or "")}</a></p>
+<p>来源：{source_html}</p>
 <p>页数：{document.get("pages") or ""} · 提取方式：{html_escape(document.get("method") or "")}</p>
 {note}
-<pre>{html_escape(body)}</pre>
+<pre id="fulltext">正在载入全文…</pre>
 </main>
+{''.join(scripts)}
+<script>
+document.getElementById("fulltext").textContent = (window.__PATENT_FULLTEXT_PARTS__ || []).join("\\n\\n");
+</script>
 </body>
 </html>
 """

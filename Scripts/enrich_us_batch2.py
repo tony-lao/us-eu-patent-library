@@ -42,7 +42,7 @@ def extract_pdf(pdf_path):
     methods = set()
     for page in range(1, pages + 1):
         result = subprocess.run(
-            ["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
+            ["pdftotext", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
             capture_output=True,
         )
         text = result.stdout.decode("utf-8", "ignore")
@@ -125,39 +125,12 @@ def excerpt(text):
 
 
 def write_fulltext(doc_id, title, source, body, pages, method):
+    from fulltext_format import write_packed
+
     text = f"# {title}\n\n- id: `{doc_id}`\n- source: {source}\n- pages: {pages}\n- method: {method}\n\n{body}"
-    FULLTEXT.mkdir(parents=True, exist_ok=True)
-    path = FULLTEXT / f"{doc_id}.md"
-    if len(text.encode("utf-8")) <= MAX_PART:
-        path.write_text(text, encoding="utf-8")
-        parts = [path]
-    else:
-        parts = []
-        chunks = re.split(r"(?=\n\n----- 第 \d+ 页)", text)
-        current, size, index = [], 0, 1
-        for chunk in chunks:
-            chunk_size = len(chunk.encode("utf-8"))
-            if current and size + chunk_size > MAX_PART:
-                part = FULLTEXT / f"{doc_id}.part{index:02d}.md"
-                part.write_text("".join(current).lstrip() + "\n", encoding="utf-8")
-                parts.append(part)
-                index += 1
-                current, size = [chunk], chunk_size
-            else:
-                current.append(chunk)
-                size += chunk_size
-        if current:
-            part = FULLTEXT / f"{doc_id}.part{index:02d}.md"
-            part.write_text("".join(current).lstrip() + "\n", encoding="utf-8")
-            parts.append(part)
-        if path.exists() and path not in parts:
-            path.unlink()
-    written = []
-    for part in parts:
-        data = part.read_bytes()
-        written.append({"file": part.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    written, size, _normalized = write_packed(FULLTEXT, doc_id, text)
     return {"id": doc_id, "title": title, "kind": "ptab-catalog", "source": source, "pages": pages,
-            "method": method, "ocrPages": [], "parts": written, "size": sum(i["size"] for i in written)}
+            "method": method, "ocrPages": [], "parts": written, "size": size}
 
 
 def main():

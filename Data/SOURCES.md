@@ -53,7 +53,7 @@
 | `ep_appeal_decisions.csv` | EPO 上诉委员会要旨与关键词 CSV | [Zenodo 19129523](https://zenodo.org/records/19129523) | CC BY 4.0 | 工作流下载；目录由 `Scripts/import_epo_headnotes.py` 生成 |
 | `epo-bdds-product-21.json` | BDDS Product 14.6 公开产品元数据 | [BDDS product 21](https://publication-bdds.apps.epo.org/raw-data/products/public/product/21) | EPO raw data terms | `Scripts/import_epo_bdds.py --probe` |
 | EPO BDDS XML | 上诉委员会决定全文 XML | 同上，2026 年 9 月交付约 304.1 MB | EPO raw data terms | 取得交付文件后运行 `Scripts/import_epo_bdds.py --zip`。公开文件下载在未认证会话中未成功，因此当前仓库目录仍以 Zenodo 要旨为主 |
-| `all_cases_merged.csv` / `.jsonl` | 合并主库 | 本仓库生成 | 摘要为检索辅助，原文权利归原发布机构 | `Scripts/build_case_dataset.py` |
+| `all_cases_merged.jsonl` | 合并主库 | 本仓库生成 | 摘要为检索辅助，原文权利归原发布机构 | `Scripts/build_case_dataset.py`；CSV 仅按需生成，不入库 |
 | `cases.csv` / `.jsonl` | 精选案件 | 本仓库生成 | 同上 | 同上 |
 | `SHA256SUMS` | 上述资产的 SHA-256 | 工作流生成 | 无 | 打包步骤 |
 | PTAB ODP 全量 | 预留，本批不下载 | [ODP PTAB API](https://data.uspto.gov/apis/ptab-trials/search-decisions) | USPTO terms；需要 API key | 接口启用前不要运行 `import_ptab_odp.py --execute` |

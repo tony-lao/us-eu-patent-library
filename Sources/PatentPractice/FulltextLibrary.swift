@@ -35,11 +35,25 @@ enum FulltextLibrary {
             let name = (part.file as NSString).deletingPathExtension
             let ext = (part.file as NSString).pathExtension
             guard let url = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Fulltext"),
-                  let text = try? String(contentsOf: url, encoding: .utf8) else {
+                  let raw = try? String(contentsOf: url, encoding: .utf8) else {
                 return nil
             }
-            return text
+            return Self.decodePart(raw)
         }
         .joined(separator: "\n\n")
+    }
+
+    static func decodePart(_ raw: String) -> String? {
+        guard let start = raw.firstIndex(of: "\""),
+              let end = raw.lastIndex(of: "\""),
+              start < end else {
+            return nil
+        }
+        let slice = String(raw[start...end])
+        guard let data = slice.data(using: .utf8),
+              let value = try? JSONSerialization.jsonObject(with: data, options: [.fragmentsAllowed]) as? String else {
+            return nil
+        }
+        return value
     }
 }

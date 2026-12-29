@@ -595,7 +595,7 @@ def index_text(cases, topics, catalogs, overlap, stats):
         f"- 与 PTAB 目录或 Precedents.json 重叠：{len(overlap['overlap'])}",
         f"- EPO 扩大委员会目录决定数：{catalogs['epo']['decisionCount']}",
         f"- 合并主库记录数：{stats['final']}",
-        "- 合并导出：[`exports/all_cases_merged.csv`](exports/all_cases_merged.csv)、[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)",
+        "- 合并导出：[`exports/all_cases_merged.jsonl`](exports/all_cases_merged.jsonl)。CSV 不入库，需要时运行 `python3 -B Scripts/build_case_dataset.py --csv`。",
         "",
         "## 按法域",
         "",
@@ -844,9 +844,13 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
                 "id": item["id"],
                 "decisionNumber": item["decisionNumber"],
                 "caseYear": item["caseYear"],
-                "headnote": item.get("headnote"),
+                "headnote": item.get("headnoteOrig") or item.get("headnote") or item.get("catchword"),
+                "headnoteOrig": item.get("headnoteOrig") or item.get("headnote") or item.get("catchword"),
+                "summaryZh": item.get("summaryZh"),
+                "legalBasis": item.get("legalBasis") if "legalBasis" in item else [],
+                "outcomeHint": item.get("outcomeHint") or "",
                 "officialUrl": item["officialUrl"],
-                "topics": ["ex-parte-appeal"] if item["caseCode"] in {"T", "J", "D", "W"} else ["amendment-limits"],
+                "topics": item.get("topics") or (["ex-parte-appeal"] if item["caseCode"] in {"T", "J", "D", "W"} else ["amendment-limits"]),
             },
             "EU",
             "EPO Boards of Appeal",
@@ -863,11 +867,14 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
                 "decisionDate": item["decisionDate"],
                 "titleZh": item.get("parties") or item["caseNumber"],
                 "titleOrig": item.get("parties") or item["caseNumber"],
-                "headnote": item.get("outcome") or item.get("procedure"),
-                "officialUrl": item["officialUrl"],
+                "headnote": item.get("headnoteOrig") or item.get("outcome") or item.get("procedure"),
+                "headnoteOrig": item.get("headnoteOrig") or item.get("outcome") or item.get("procedure"),
+                "officialUrl": item.get("documentUrl") or item["officialUrl"],
                 "topics": item.get("topics") or ["claim-construction"],
                 "status": item.get("outcome") or "UPC revocation catalog record",
-                "summaryZh": "本条由统一专利法院撤销目录导入。权威文本以官方决定为准。",
+                "summaryZh": item.get("summaryZh") or "本条由统一专利法院撤销目录导入。权威文本以官方决定为准。",
+                "legalBasis": item.get("legalBasis") if "legalBasis" in item else [],
+                "outcomeHint": item.get("outcomeHint") or "",
             },
             "UPC",
             item.get("court") or "Unified Patent Court",
@@ -894,10 +901,24 @@ def merge_master(curated, ptab, epo_rows, upc, decision_points, pending, officia
 
     for item in decision_points.get("items") or []:
         file_number = item.get("caseFileNumber") or ""
-        procedure = "发明专利申请复审" if file_number.startswith("1F") else "专利权无效宣告"
+        wording = " ".join(
+            part for part in (item.get("titleZh"), item.get("caseTitle"), item.get("decisionPoint"), item.get("topicHeading")) if part
+        )
+        if "复审" in wording and "无效" not in wording:
+            procedure = "外观设计专利申请复审" if file_number.startswith("3F") else "发明专利申请复审"
+        elif "无效" in wording:
+            procedure = "专利权无效宣告"
+        elif file_number.startswith("3F"):
+            procedure = "外观设计专利申请复审"
+        elif file_number.startswith("1F"):
+            procedure = "发明专利申请复审"
+        else:
+            procedure = "专利权无效宣告"
         related = related_for([file_number] + ([item["curatedCaseId"]] if item.get("curatedCaseId") else []))
-        if item.get("curatedCaseId"):
-            related = [item["curatedCaseId"]]
+        if item.get("curatedCaseId") and item["curatedCaseId"] not in related:
+            related.append(item["curatedCaseId"])
+        if related:
+            stats["cnOverlap"] += 1
         record = cn_catalog_record(
             item["id"],
             item.get("titleZh") or item.get("caseTitle") or item["id"],
@@ -985,7 +1006,6 @@ def generated_artifacts(cases, topics, catalogs, overlap, merged, stats, pending
     return {
         CSV_PATH: (csv_text(cases), "utf-8-sig"),
         JSONL_PATH: (jsonl_text(cases), "utf-8"),
-        MERGED_CSV_PATH: (merged_csv_text(merged), "utf-8-sig"),
         MERGED_JSONL_PATH: (merged_jsonl_text(merged), "utf-8"),
         INDEX_PATH: (index_text(cases, topics, catalogs, overlap, stats), "utf-8"),
         DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap, stats, pending, decision_points), "utf-8"),
@@ -1016,6 +1036,11 @@ def parse_args(argv):
         "--check",
         action="store_true",
         help="Validate sources and confirm generated files match; do not rewrite outputs.",
+    )
+    parser.add_argument(
+        "--csv",
+        action="store_true",
+        help="Also write Data/exports/all_cases_merged.csv. The CSV is not kept in the repository.",
     )
     return parser.parse_args(argv)
 
@@ -1070,6 +1095,9 @@ def main(argv=None):
             changed.append(str(path.relative_to(ROOT)))
     print(f"OK · {len(cases)} curated cases · {len(merged)} merged cases")
     print_coverage(merged_coverage, len(merged))
+    if args.csv:
+        if write_if_changed(MERGED_CSV_PATH, merged_csv_text(merged), "utf-8-sig"):
+            changed.append(str(MERGED_CSV_PATH.relative_to(ROOT)))
     if changed:
         print("updated: " + ", ".join(changed))
     else:

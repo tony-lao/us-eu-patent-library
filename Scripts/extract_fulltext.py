@@ -203,7 +203,7 @@ def pdf_page_count(pdf_path):
 
 def page_text(pdf_path, page):
     result = subprocess.run(
-        ["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
+        ["pdftotext", "-f", str(page), "-l", str(page), str(pdf_path), "-"],
         capture_output=True, timeout=60,
     )
     if result.returncode != 0:
@@ -297,19 +297,9 @@ def write_document(job, pdf_path):
         header.append(f"- note: {OCR_NOTE}")
     header.append("")
     full = "\n".join(header) + "\n" + text
-    parts = split_parts(job["id"], full)
-    written = []
-    for name, content in parts:
-        path = FULLTEXT / name
-        path.write_text(content, encoding="utf-8")
-        data = path.read_bytes()
-        written.append(
-            {
-                "file": name,
-                "size": len(data),
-                "sha256": sha256_bytes(data),
-            }
-        )
+    from fulltext_format import write_packed
+
+    written, packed_size, _normalized = write_packed(FULLTEXT, job["id"], full)
     pdf_bytes = pdf_path.read_bytes()
     return {
         "id": job["id"],
@@ -322,7 +312,7 @@ def write_document(job, pdf_path):
         "pdfSha256": sha256_bytes(pdf_bytes),
         "pdfSize": len(pdf_bytes),
         "parts": written,
-        "size": sum(item["size"] for item in written),
+        "size": packed_size,
     }
 
 
@@ -358,8 +348,9 @@ def collect_jobs():
 
 def build():
     FULLTEXT.mkdir(parents=True, exist_ok=True)
-    for path in FULLTEXT.glob("*.md"):
-        path.unlink()
+    for job in collect_jobs():
+        for path in list(FULLTEXT.glob(f"{job['id']}.js")) + list(FULLTEXT.glob(f"{job['id']}.part*.js")) + list(FULLTEXT.glob(f"{job['id']}.md")) + list(FULLTEXT.glob(f"{job['id']}.part*.md")):
+            path.unlink()
     records = []
     skipped = []
     for job in collect_jobs():
@@ -428,6 +419,9 @@ def main(argv=None):
     try:
         if args.check:
             manifest = check()
+            from check_storage import check_storage
+
+            check_storage()
             print(
                 f"OK · {manifest['documentCount']} fulltext documents · "
                 f"{manifest['totalSize']} bytes"

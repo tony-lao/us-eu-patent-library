@@ -8,6 +8,8 @@ on:
       - "Content/Originals/Index.json"
       - "Content/PTAB Links/decisions.json"
       - "Scripts/build_html_reader.py"
+      - "Scripts/check_storage.py"
+      - "Scripts/fulltext_format.py"
       - "Web/index.html"
       - "Web/docs/**"
       - "Data/fulltext/**"
@@ -20,6 +22,8 @@ on:
       - "Content/Originals/Index.json"
       - "Content/PTAB Links/decisions.json"
       - "Scripts/build_html_reader.py"
+      - "Scripts/check_storage.py"
+      - "Scripts/fulltext_format.py"
       - "Web/index.html"
       - "Web/docs/**"
       - "Data/fulltext/**"
@@ -38,3 +42,5 @@ jobs:
           python-version: "3.12"
       - name: Check HTML reader is current
         run: python3 -B Scripts/build_html_reader.py --check
+      - name: Check single-copy storage
+        run: python3 -B Scripts/check_storage.py

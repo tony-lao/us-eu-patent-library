@@ -249,6 +249,64 @@
         "eu-eba-g-3-14",
         "upc-cfi-433-2024-microsoft-suinno"
       ]
+    },
+    {
+      "id": "upc-cfi-1509-2025-gsk-pfizer",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, The Hague Local Division",
+      "procedure": "Counterclaim for revocation",
+      "caseNumber": "UPC_CFI_1509/2025; UPC_CFI_1511/2025",
+      "titleZh": "葛兰素史克诉辉瑞、BioNTech撤销反诉案",
+      "titleOrig": "GlaxoSmithKline Biologicals SA v. Pfizer and BioNTech",
+      "decisionDate": "2026-11-10",
+      "status": "Claim 13 revoked; claims 1-12 maintained as granted",
+      "topics": [
+        "claim-construction",
+        "sufficient-disclosure",
+        "prior-art-availability"
+      ],
+      "legalBasis": [
+        "EPC Article 54",
+        "EPC Article 83",
+        "EPC Article 87",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院海牙地方分庭于2026年11月10日就 EP 2 590 626 的撤销反诉作出决定。法院认定权利要求1至12有效，权利要求13因在权利要求全部范围内公开不充分而无效，并在《统一专利法院协定》适用地域内撤销权利要求13。决定还讨论了权利要求中 pKa 范围应结合说明书所载测量误差理解，以及部分优先权的认定。2026年12月16日的更正命令将主文中的专利号由 EP 2 590 526 更正为 EP 2 590 626。",
+      "headnoteOrig": "The claimed range of pKa 5.0-6.8 is not to be interpreted as containing rigid cut-off limits in the present case. The claim, which includes a specific measurement method, should be read together with the description which contains a reference to a measurement imprecision for this method of +-0.2 pKa units.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/en/node/184697",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-1-24",
+        "upc-cfi-201-2024-syngenta"
+      ]
+    },
+    {
+      "id": "upc-cfi-552-2025-gilead-remdesivir",
+      "jurisdiction": "UPC",
+      "authority": "Unified Patent Court, Central Division Milan seat",
+      "procedure": "Revocation action",
+      "caseNumber": "UPC_CFI_552/2025",
+      "titleZh": "吉利德诉中国人民解放军军事科学院撤销案",
+      "titleOrig": "Gilead Sciences, Inc. v. Academy of Military Sciences",
+      "decisionDate": "2026-05-04",
+      "status": "Patent revoked in its entirety",
+      "topics": [
+        "inventive-step",
+        "sufficient-disclosure"
+      ],
+      "legalBasis": [
+        "EPC Article 56",
+        "EPC Article 83",
+        "UPCA Article 65"
+      ],
+      "summaryZh": "统一专利法院米兰中央分庭于2026年5月4日就 EP 3 854 403 作出撤销决定。法院认定撤销请求成立，专利不具备创造性；公开不充分的攻击被驳回，并因创造性结论而不再影响结果。专利在《统一专利法院协定》全体缔约成员国地域内被全部撤销，修改申请被驳回。",
+      "headnoteOrig": "The Central Division concludes that the action for revocation is well-founded. The patent lacks inventive step. The attack based on insufficient disclosure is dismissed and, moreover, irrelevant following the outcome of the inventive step attack.",
+      "officialUrl": "https://www.unifiedpatentcourt.org/sites/default/files/files/api_order/GDPR_checked_552_2025_final%20decision.pdf",
+      "verifiedOn": "2026-12-29",
+      "relatedIds": [
+        "eu-eba-g-2-21",
+        "us-ksr-v-teleflex"
+      ]
     }
   ]
 }

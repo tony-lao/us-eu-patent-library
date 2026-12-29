@@ -25,7 +25,7 @@
 | USPTO Director Review | 局长复审程序与决定 | [Director Review process](https://www.uspto.gov/patents/ptab/decisions/director-review-process) |
 | PTAB Resources、SOP 与备忘录 | 审理实务与程序指引 | [PTAB resources](https://www.uspto.gov/patents/ptab/resources) |
 | MPEP | 审查与上诉手册 | [第 1200 章](https://www.uspto.gov/web/offices/pac/mpep/mpep-1200.pdf) · [第 2200 章](https://www.uspto.gov/web/offices/pac/mpep/mpep-2200.pdf) · [第 2600 章](https://www.uspto.gov/web/offices/pac/mpep/mpep-2600.pdf) · [第 2800 章](https://www.uspto.gov/web/offices/pac/mpep/mpep-2800.pdf) |
-| USPTO Open Data Portal 与 PTAB API | 公开裁决与案件数据 | [USPTO Data](https://www.uspto.gov/Data) · [PTAB trials decisions](https://data.uspto.gov/ptab/trials/decisions) |
+| USPTO Open Data Portal 与 PTAB API | 公开裁决与案件数据。ODP API v3 需要免费密钥，请求头为 `x-api-key`。本批只预留接口，尚未启用，不调用线上 API，也不写入 ODP 数据。脚本：`Scripts/import_ptab_odp.py`，环境变量：`USPTO_ODP_API_KEY`。手动工作流：`.github/workflows/import-ptab-odp.yml`，当前在发出请求前停止。 | [USPTO Data](https://www.uspto.gov/Data) · [PTAB trials decisions](https://data.uspto.gov/ptab/trials/decisions) · [Search decisions](https://data.uspto.gov/apis/ptab-trials/search-decisions) · [API key](https://data.uspto.gov/apikey) |
 | CourtListener Bulk Data | 美国法院裁判批量数据 | [Bulk data](https://www.courtlistener.com/help/api/bulk-data/) |
 | Hugging Face PILOT-Bench | 公开研究数据集，仅作对照，不替代官方原文 | [Yehoon/pilot-bench](https://huggingface.co/datasets/Yehoon/pilot-bench) · [Yehoon/ptab_patents](https://huggingface.co/datasets/Yehoon/ptab_patents) |
 | USPTO PTLITIG | 地区法院专利诉讼卷宗数据，覆盖 1963–2020 | [Patent Litigation Docket Reports Data](https://www.uspto.gov/ip-policy/economic-research/research-datasets/patent-litigation-docket-reports-data) |
@@ -43,6 +43,22 @@
 | 机器可读目录 | 官方法规指引、开源数据集、PTAB 目录和上诉委员会要旨 | [`catalogs/official_guidance.json`](catalogs/official_guidance.json) · [`catalogs/open_datasets.json`](catalogs/open_datasets.json) · [`catalogs/us_ptab_catalog.json`](catalogs/us_ptab_catalog.json) · [`catalogs/epo_enlarged_board.json`](catalogs/epo_enlarged_board.json) · [`catalogs/epo_boa_catalog.jsonl`](catalogs/epo_boa_catalog.jsonl) |
 | UPC Decisions & Orders | 统一专利法院决定与命令 | [UPC decisions and orders](https://www.unifiedpatentcourt.org/en/decisions-and-orders) |
 | UPC Litigation Watch · Revocation | 撤销相关公开观察，仅作线索，入库前须回到 UPC 原文 | [Revocation topic](https://www.dhenne-avocats.fr/en/upc-litigation-watch/topic/revocation/) |
+
+## 原始数据发布包
+
+手动工作流 [`.github/workflows/release-raw-data.yml`](../.github/workflows/release-raw-data.yml) 用于准备 `data-YYYY-MM` 发布包。默认 `publish` 为 false，只生成压缩包和校验和。
+
+| 资产 | 内容 | 来源 | 许可或使用条件 | 复现方式 |
+| --- | --- | --- | --- | --- |
+| `ep_appeal_decisions.csv` | EPO 上诉委员会要旨与关键词 CSV | [Zenodo 19129523](https://zenodo.org/records/19129523) | CC BY 4.0 | 工作流下载；目录由 `Scripts/import_epo_headnotes.py` 生成 |
+| `epo-bdds-product-21.json` | BDDS Product 14.6 公开产品元数据 | [BDDS product 21](https://publication-bdds.apps.epo.org/raw-data/products/public/product/21) | EPO raw data terms | `Scripts/import_epo_bdds.py --probe` |
+| EPO BDDS XML | 上诉委员会决定全文 XML | 同上，2026 年 9 月交付约 304.1 MB | EPO raw data terms | 取得交付文件后运行 `Scripts/import_epo_bdds.py --zip`。公开文件下载在未认证会话中未成功，因此当前仓库目录仍以 Zenodo 要旨为主 |
+| `all_cases_merged.csv` / `.jsonl` | 合并主库 | 本仓库生成 | 摘要为检索辅助，原文权利归原发布机构 | `Scripts/build_case_dataset.py` |
+| `cases.csv` / `.jsonl` | 精选案件 | 本仓库生成 | 同上 | 同上 |
+| `SHA256SUMS` | 上述资产的 SHA-256 | 工作流生成 | 无 | 打包步骤 |
+| PTAB ODP 全量 | 预留，本批不下载 | [ODP PTAB API](https://data.uspto.gov/apis/ptab-trials/search-decisions) | USPTO terms；需要 API key | 接口启用前不要运行 `import_ptab_odp.py --execute` |
+
+CourtListener、PILOT-Bench 和 PTLITIG 仍只列在 `catalogs/open_datasets.json`，不进入合并主库。
 
 ## 新增批次时的最低核对项
 

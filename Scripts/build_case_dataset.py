@@ -41,6 +41,17 @@ DOCUMENTS_PATH = ROOT / "Content" / "Documents.txt"
 GUIDANCE_PATH = CATALOGS_DIR / "official_guidance.json"
 DATASETS_PATH = CATALOGS_DIR / "open_datasets.json"
 EPO_CATALOG_PATH = CATALOGS_DIR / "epo_enlarged_board.json"
+CN_DECISION_POINTS_PATH = CATALOGS_DIR / "cn_decision_points.json"
+CN_PENDING_PATH = CATALOGS_DIR / "cn_pending.json"
+UPC_CATALOG_PATH = CATALOGS_DIR / "upc_revocation_catalog.json"
+BATCH_BASELINE = {
+    "CN": 25,
+    "US": 15,
+    "EU": 6,
+    "UPC": 3,
+    "curated": 49,
+    "merged": 3469,
+}
 
 REQUIRED_FIELDS = (
     "id",
@@ -250,6 +261,8 @@ def normalize_case_key(jurisdiction, case_number):
     compact_eba = re.search(r"\b([GRTJDW])0*(\d{1,4})/(\d{2})\b", compact)
     if compact_eba:
         keys.append(f"{compact_eba.group(1)}{int(compact_eba.group(2))}/{compact_eba.group(3)}")
+    for match in re.finditer(r"UPC[-_]?CFI[-_]?0*(\d+)[-_/](\d{4})", compact):
+        keys.append(f"UPC_CFI_{int(match.group(1))}/{match.group(2)}")
     upc = re.search(r"UPC_CFI_\d+/\d{4}", compact)
     if upc:
         keys.append(upc.group(0))
@@ -446,7 +459,7 @@ def markdown_escape(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
-def dedup_report_text(cases, catalogs, overlap, stats):
+def dedup_report_text(cases, catalogs, overlap, stats, pending, decision_points):
     counts = {name: 0 for name in JURISDICTIONS}
     for record in cases:
         counts[record["jurisdiction"]] += 1
@@ -473,12 +486,28 @@ def dedup_report_text(cases, catalogs, overlap, stats):
         f"- EPO 扩大委员会去重决定：{catalogs['epo']['decisionCount']}",
         f"- EPO 全委员会去重决定：{stats['epoCatalog']}",
         f"- PTAB 目录记录：{stats['ptabCatalog']}",
+        f"- 中国决定要点：{decision_points['itemCount']}",
+        f"- 中国待核验：{pending['itemCount']}",
+        f"- UPC 撤销目录：{stats['upcCatalog']}",
+        "- PTAB ODP 全量导入：预留，尚未启用，本批未写入任何 ODP 记录",
+        "",
+        "## 本批前后对照",
+        "",
+        "| 法域 | 本批前精选 | 本批后精选 |",
+        "| --- | --- | --- |",
+        f"| 中国 | {BATCH_BASELINE['CN']} | {counts['CN']} |",
+        f"| 美国 | {BATCH_BASELINE['US']} | {counts['US']} |",
+        f"| 欧洲专利局 | {BATCH_BASELINE['EU']} | {counts['EU']} |",
+        f"| 统一专利法院 | {BATCH_BASELINE['UPC']} | {counts['UPC']} |",
+        f"| 精选合计 | {BATCH_BASELINE['curated']} | {len(cases)} |",
+        f"| 合并主库 | {BATCH_BASELINE['merged']} | {stats['final']} |",
         "",
         "## 合并流水线",
         "",
         f"- 精选案件：{stats['curated']}",
         f"- PTAB 源记录：{stats['ptabRaw']} → 目录保留 {stats['ptabCatalog']} → 合并时因案号与决定日重复而跳过 {stats['ptabOverlap']} → 并入 {stats['ptabMerged']}",
         f"- EPO 目录决定：{stats['epoCatalog']} → 合并时因案号与决定日重复而跳过 {stats['epoOverlap']} → 并入 {stats['epoMerged']}",
+        f"- UPC 撤销目录：{stats['upcCatalog']} → 合并时因案号重复而跳过 {stats['upcOverlap']} → 并入 {stats['upcMerged']}",
         f"- 合并后唯一记录：{stats['final']}",
         f"- Zenodo 源 CSV 行数：{catalogs['epo']['sourceRowCount']}",
         f"- 仓库 PTAB 目录：{overlap['ptabCount']}",
@@ -506,6 +535,18 @@ def dedup_report_text(cases, catalogs, overlap, stats):
     )
     for case_id in overlap["fresh"]:
         lines.append(f"- `{case_id}`")
+    lines.append("")
+    lines.extend(
+        [
+            "## 待核验（未进入精选库）",
+            "",
+            pending.get("noteZh") or "待核验记录不进入精选库。",
+            "",
+        ]
+    )
+    for item in pending.get("items") or []:
+        numbers = "、".join(item.get("decisionNumbers") or []) or "决定号未确认"
+        lines.append(f"- {item['titleZh']}（{numbers}）：{item['reasonZh']} [来源]({item['officialUrl']})")
     lines.append("")
     return "\n".join(lines)
 
@@ -681,10 +722,22 @@ def load_bulk_catalogs():
         if item["decisionNumber"] in seen:
             raise DatasetError(f"EPO 目录决定号重复：{item['decisionNumber']}")
         seen.add(item["decisionNumber"])
-    return ptab, epo_rows
+    upc = load_json(UPC_CATALOG_PATH)
+    if upc.get("recordCount") != len(upc.get("records") or []):
+        raise DatasetError("upc_revocation_catalog.json 的 recordCount 与 records 数量不一致")
+    for item in upc["records"]:
+        require_url(item.get("officialUrl"), f"{item.get('id')}.officialUrl")
+        require_iso_date(item.get("decisionDate"), f"{item.get('id')}.decisionDate", False)
+    decision_points = load_json(CN_DECISION_POINTS_PATH)
+    if decision_points.get("itemCount") != len(decision_points.get("items") or []):
+        raise DatasetError("cn_decision_points.json 的 itemCount 与 items 数量不一致")
+    pending = load_json(CN_PENDING_PATH)
+    if pending.get("itemCount") != len(pending.get("items") or []):
+        raise DatasetError("cn_pending.json 的 itemCount 与 items 数量不一致")
+    return ptab, epo_rows, upc, decision_points, pending
 
 
-def merge_master(curated, ptab, epo_rows):
+def merge_master(curated, ptab, epo_rows, upc):
     merged = []
     occupied = {}
     stats = {
@@ -697,6 +750,9 @@ def merge_master(curated, ptab, epo_rows):
         "epoMerged": 0,
         "ptabOverlap": 0,
         "epoOverlap": 0,
+        "upcCatalog": len(upc.get("records") or []),
+        "upcMerged": 0,
+        "upcOverlap": 0,
     }
 
     def keys_for(record):
@@ -744,6 +800,27 @@ def merge_master(curated, ptab, epo_rows):
             f"EPO {item['caseCode']} decision headnote catalog",
         )
         absorb(record, "epoOverlap", "epoMerged")
+    for item in upc.get("records") or []:
+        aliases = "；".join(item.get("aliases") or [])
+        case_number = item["caseNumber"] if not aliases else f"{item['caseNumber']}；{aliases}"
+        record = catalog_case(
+            {
+                "id": item["id"],
+                "caseNumber": case_number,
+                "decisionDate": item["decisionDate"],
+                "titleZh": item.get("parties") or item["caseNumber"],
+                "titleOrig": item.get("parties") or item["caseNumber"],
+                "headnote": item.get("outcome") or item.get("procedure"),
+                "officialUrl": item["officialUrl"],
+                "topics": item.get("topics") or ["claim-construction"],
+                "status": item.get("outcome") or "UPC revocation catalog record",
+                "summaryZh": "本条由统一专利法院撤销目录导入。权威文本以官方决定为准。",
+            },
+            "UPC",
+            item.get("court") or "Unified Patent Court",
+            item.get("procedure") or "Revocation",
+        )
+        absorb(record, "upcOverlap", "upcMerged")
     stats["final"] = len(merged)
     return merged, stats
 
@@ -766,14 +843,14 @@ def merged_jsonl_text(cases):
     return "\n".join(lines) + ("\n" if lines else "")
 
 
-def generated_artifacts(cases, topics, catalogs, overlap, merged, stats):
+def generated_artifacts(cases, topics, catalogs, overlap, merged, stats, pending, decision_points):
     return {
         CSV_PATH: (csv_text(cases), "utf-8-sig"),
         JSONL_PATH: (jsonl_text(cases), "utf-8"),
         MERGED_CSV_PATH: (merged_csv_text(merged), "utf-8-sig"),
         MERGED_JSONL_PATH: (merged_jsonl_text(merged), "utf-8"),
         INDEX_PATH: (index_text(cases, topics, catalogs, overlap, stats), "utf-8"),
-        DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap, stats), "utf-8"),
+        DEDUP_PATH: (dedup_report_text(cases, catalogs, overlap, stats, pending, decision_points), "utf-8"),
     }
 
 
@@ -817,8 +894,8 @@ def main(argv=None):
         ),
         "epo": load_epo_catalog(),
     }
-    ptab_catalog, epo_rows = load_bulk_catalogs()
-    merged, stats = merge_master(cases, ptab_catalog, epo_rows)
+    ptab_catalog, epo_rows, upc_catalog, decision_points, pending = load_bulk_catalogs()
+    merged, stats = merge_master(cases, ptab_catalog, epo_rows, upc_catalog)
     stats["epoRaw"] = catalogs["epo"]["sourceRowCount"]
     known_document_urls = document_urls()
     for item in catalogs["guidance"]["items"]:
@@ -828,7 +905,7 @@ def main(argv=None):
                 f"{item['id']} 的 inContentDocuments 与 Content/Documents.txt 不一致"
             )
     overlap = cross_catalog_overlap(cases)
-    artifacts = generated_artifacts(cases, topics, catalogs, overlap, merged, stats)
+    artifacts = generated_artifacts(cases, topics, catalogs, overlap, merged, stats, pending, decision_points)
 
     if args.check:
         mismatches = check_artifacts(artifacts)

@@ -1,0 +1,63 @@
+name: Package raw data release
+
+# Manual only. This workflow prepares a data-YYYY-MM release when a maintainer
+# dispatches it. Do not treat a successful package step as a published release
+# unless the publish step also runs.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example data-2026-12
+        required: true
+        default: data-2026-12
+      publish:
+        description: Create the GitHub release after packaging
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download public raw sources
+        run: |
+          mkdir -p /tmp/raw-data
+          curl -fsSL -o /tmp/raw-data/ep_appeal_decisions.csv \
+            "https://zenodo.org/api/records/19129523/files/ep_appeal_decisions.csv/content"
+          python3 -B Scripts/import_epo_bdds.py --probe > /tmp/raw-data/epo-bdds-product-21.json
+          echo "EPO BDDS XML download is not performed here when the public file endpoint requires an authenticated session."
+          echo "PTAB ODP download is reserved and is not called."
+      - name: Build merged exports
+        run: python3 -B Scripts/build_case_dataset.py
+      - name: Package assets and checksums
+        run: |
+          mkdir -p dist
+          cp /tmp/raw-data/ep_appeal_decisions.csv dist/
+          cp /tmp/raw-data/epo-bdds-product-21.json dist/
+          cp Data/exports/all_cases_merged.csv dist/
+          cp Data/exports/all_cases_merged.jsonl dist/
+          cp Data/exports/cases.csv dist/
+          cp Data/exports/cases.jsonl dist/
+          (cd dist && sha256sum * > SHA256SUMS)
+          tar -C dist -czf "raw-data-${{ inputs.tag }}.tar.gz" .
+      - name: Publish release
+        if: ${{ inputs.publish }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ inputs.tag }}" \
+            "raw-data-${{ inputs.tag }}.tar.gz" \
+            dist/SHA256SUMS \
+            --title "Raw data ${{ inputs.tag }}" \
+            --notes "Raw Zenodo CSV, BDDS product metadata, checksums, and merged exports. PTAB ODP data is not included while that importer remains reserved. EPO BDDS XML is included only when a later run can download the authenticated delivery."
